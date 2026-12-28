@@ -33,10 +33,12 @@ for each file, `identical` (same bytes), `same values` (same content, numbers eq
 `DIFFERENT`. The exact commands are the list at the top of `run_all.py`; the logs go to `logs/`.
 `python3 run_all.py --jobs=4` limits the number of processes.
 
-Our own run of these four commands, on 28 December 2026, from a copy of this package and a new environment, ended with
-77 files compared: 67 identical, 10 with the same values, none different, also with `python3 check_outputs.py --tol=0`.
-The ten are the four label spreadsheets, which store the time at which they were written, and six network files, which
-list their runs in the order in which the parallel processes finish.
+Our own runs of these four commands, on 28 December 2026, each in a new environment (one from a copy of this package,
+one from a clone of this repository), ended with 77 files compared and none different, also with
+`python3 check_outputs.py --tol=0`: 67 identical and 10 with the same values in the first run, 66 and 11 in the second.
+The files reported as `same values` are the four label spreadsheets, which store the time at which they were written,
+and network files (`r2_network_*.json`, `r2_validation_*.json`), which list their runs in the order in which the
+parallel processes finish; that order, and so the number of such files, changes from one run to the next.
 
 The last step, `text_numbers.py`, recomputes the numbers that the text quotes and that no result file stores as such
 (counts read off the act and document files, exact tests, the rows of S5.2 and S9.5). It prints, for each one, the place
