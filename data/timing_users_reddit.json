@@ -1,0 +1,965 @@
+{
+ "label": "reddit",
+ "n_docs_all": 1929,
+ "quarterly": [
+  {
+   "q": "2019Q1",
+   "n": 2,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 0,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 0,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2019Q2",
+   "n": 3,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 0,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 0,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2019Q3",
+   "n": 4,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 0,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 0,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2019Q4",
+   "n": 10,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 3,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 0,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2020Q1",
+   "n": 5,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 3,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 1,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2020Q2",
+   "n": 8,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 4,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 1,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2021Q1",
+   "n": 8,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 12,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 4,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2021Q2",
+   "n": 16,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 11,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 4,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2021Q3",
+   "n": 19,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 21,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 7,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2021Q4",
+   "n": 42,
+   "mentions_ai": 0.023809523809523808,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 40,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 11,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2022Q1",
+   "n": 18,
+   "mentions_ai": 0.05555555555555555,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 23,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 5,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2022Q2",
+   "n": 15,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 29,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 9,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2022Q3",
+   "n": 47,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 68,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 11,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2022Q4",
+   "n": 50,
+   "mentions_ai": 0.02,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 62,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 19,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q1",
+   "n": 62,
+   "mentions_ai": 0.08064516129032258,
+   "ai_doc": 0.016129032258064516,
+   "tool_doc": 0.0,
+   "acts": 83,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 19,
+   "ai_act_share": 0.012048192771084338,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q2",
+   "n": 66,
+   "mentions_ai": 0.19696969696969696,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 79,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 33,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q3",
+   "n": 80,
+   "mentions_ai": 0.1875,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 149,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 36,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q4",
+   "n": 97,
+   "mentions_ai": 0.14432989690721648,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 173,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 38,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2024Q1",
+   "n": 113,
+   "mentions_ai": 0.23893805309734514,
+   "ai_doc": 0.008849557522123894,
+   "tool_doc": 0.0,
+   "acts": 230,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 47,
+   "ai_act_share": 0.004347826086956522,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2024Q2",
+   "n": 215,
+   "mentions_ai": 0.16279069767441862,
+   "ai_doc": 0.013953488372093023,
+   "tool_doc": 0.0,
+   "acts": 313,
+   "ai_acts": 3,
+   "tool_acts": 0,
+   "self_acts": 71,
+   "ai_act_share": 0.009584664536741214,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2024Q3",
+   "n": 428,
+   "mentions_ai": 0.16355140186915887,
+   "ai_doc": 0.004672897196261682,
+   "tool_doc": 0.0,
+   "acts": 663,
+   "ai_acts": 2,
+   "tool_acts": 0,
+   "self_acts": 189,
+   "ai_act_share": 0.0030165912518853697,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2024Q4",
+   "n": 601,
+   "mentions_ai": 0.15307820299500832,
+   "ai_doc": 0.014975041597337771,
+   "tool_doc": 0.0,
+   "acts": 1150,
+   "ai_acts": 12,
+   "tool_acts": 0,
+   "self_acts": 277,
+   "ai_act_share": 0.010434782608695653,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2025Q1",
+   "n": 4,
+   "mentions_ai": 0.25,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 5,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 2,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2025Q2",
+   "n": 5,
+   "mentions_ai": 0.4,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 3,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 0,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  }
+ ],
+ "first_ai_acts": [
+  [
+   "2023-02-22",
+   "[text removed]"
+  ],
+  [
+   "2024-01-19",
+   "[text removed]"
+  ],
+  [
+   "2024-05-09",
+   "[text removed]"
+  ],
+  [
+   "2024-06-10",
+   "[text removed]"
+  ],
+  [
+   "2024-06-18",
+   "[text removed]"
+  ],
+  [
+   "2024-07-18",
+   "[text removed]"
+  ],
+  [
+   "2024-09-04",
+   "[text removed]"
+  ],
+  [
+   "2024-10-05",
+   "[text removed]"
+  ]
+ ],
+ "its": {
+  "mentions_ai": {
+   "model": {
+    "break": "2022-11-30",
+    "n": 1918,
+    "pre_n": 226,
+    "post_n": 1692,
+    "pre_pos": 2,
+    "post_pos": 275,
+    "t": {
+     "coef": 0.006790398587514034,
+     "se": 0.010796880501453408,
+     "p": 0.5293999459607361,
+     "OR": 1.006813505616372
+    },
+    "post": {
+     "coef": 2.90642554630356,
+     "se": 0.7549852949671637,
+     "p": 0.0001182890263255085,
+     "OR": 18.29130017075543
+    },
+    "tpost": {
+     "coef": -0.0019739029914639453,
+     "se": 0.015123848684984032,
+     "p": 0.896158261293768,
+     "OR": 0.9980280438738609
+    },
+    "aic": 1532.6265234339558,
+    "deviance": 1524.6265234339558,
+    "separation": false
+   },
+   "pretrend": {
+    "n": 226,
+    "pos": 2,
+    "coef_per_year": 0.0814780908045095,
+    "p": 0.530953120614655,
+    "OR_per_year": 1.0848894482686096
+   }
+  },
+  "ai_doc": {
+   "model": {
+    "break": "2022-11-30",
+    "n": 1918,
+    "pre_n": 226,
+    "post_n": 1692,
+    "pre_pos": 0,
+    "post_pos": 16,
+    "separation": true
+   },
+   "pretrend": {
+    "n": 226,
+    "pos": 0,
+    "flat_zero": true
+   }
+  },
+  "tool_doc": {
+   "model": {
+    "break": "2022-11-30",
+    "n": 1918,
+    "pre_n": 226,
+    "post_n": 1692,
+    "pre_pos": 0,
+    "post_pos": 0,
+    "separation": true
+   },
+   "pretrend": {
+    "n": 226,
+    "pos": 0,
+    "flat_zero": true
+   }
+  }
+ },
+ "breaks": {
+  "copilot_preview": {
+   "its_mentions": {
+    "break": "2021-06-29",
+    "n": 1918,
+    "pre_n": 56,
+    "post_n": 1862,
+    "pre_pos": 0,
+    "post_pos": 277,
+    "separation": true
+   },
+   "ai_acts_6m_before": 0,
+   "ai_acts_6m_after": 0,
+   "docs_6m_before": 24,
+   "docs_6m_after": 60
+  },
+  "copilot_ga": {
+   "its_mentions": {
+    "break": "2022-06-21",
+    "n": 1918,
+    "pre_n": 146,
+    "post_n": 1772,
+    "pre_pos": 2,
+    "post_pos": 275,
+    "t": {
+     "coef": 0.12083761097709048,
+     "se": 0.04232273356714429,
+     "p": 0.004301696068180328,
+     "OR": 1.1284416509508173
+    },
+    "post": {
+     "coef": 0.9106675047169229,
+     "se": 0.8175182221847999,
+     "p": 0.26530426844233046,
+     "OR": 2.4859813839779132
+    },
+    "tpost": {
+     "coef": -0.09597002543634311,
+     "se": 0.043277509742452716,
+     "p": 0.026585555982699134,
+     "OR": 0.9084912472893057
+    },
+    "aic": 1550.2808010827057,
+    "deviance": 1542.2808010827057,
+    "separation": false
+   },
+   "ai_acts_6m_before": 0,
+   "ai_acts_6m_after": 0,
+   "docs_6m_before": 32,
+   "docs_6m_after": 96
+  },
+  "chatgpt": {
+   "its_mentions": {
+    "break": "2022-11-30",
+    "n": 1918,
+    "pre_n": 226,
+    "post_n": 1692,
+    "pre_pos": 2,
+    "post_pos": 275,
+    "t": {
+     "coef": 0.006790398587514034,
+     "se": 0.010796880501453408,
+     "p": 0.5293999459607361,
+     "OR": 1.006813505616372
+    },
+    "post": {
+     "coef": 2.90642554630356,
+     "se": 0.7549852949671637,
+     "p": 0.0001182890263255085,
+     "OR": 18.29130017075543
+    },
+    "tpost": {
+     "coef": -0.0019739029914639453,
+     "se": 0.015123848684984032,
+     "p": 0.896158261293768,
+     "OR": 0.9980280438738609
+    },
+    "aic": 1532.6265234339558,
+    "deviance": 1524.6265234339558,
+    "separation": false
+   },
+   "ai_acts_6m_before": 0,
+   "ai_acts_6m_after": 1,
+   "docs_6m_before": 84,
+   "docs_6m_after": 122
+  },
+  "gpt4": {
+   "its_mentions": {
+    "break": "2023-03-14",
+    "n": 1918,
+    "pre_n": 297,
+    "post_n": 1621,
+    "pre_pos": 6,
+    "post_pos": 271,
+    "t": {
+     "coef": 0.09061885235548707,
+     "se": 0.07224721534767933,
+     "p": 0.20973715737707765,
+     "OR": 1.0948516256036922
+    },
+    "post": {
+     "coef": 1.6798966374980981,
+     "se": 0.6461679291214978,
+     "p": 0.009328262614285168,
+     "OR": 5.365001402493999
+    },
+    "tpost": {
+     "coef": -0.10359233679893662,
+     "se": 0.07330732435215115,
+     "p": 0.15761927816354404,
+     "OR": 0.9015927687080022
+    },
+    "aic": 1526.1065218606059,
+    "deviance": 1518.1065218606059,
+    "separation": false
+   },
+   "ai_acts_6m_before": 1,
+   "ai_acts_6m_after": 0,
+   "docs_6m_before": 110,
+   "docs_6m_after": 135
+  },
+  "agents_2024": {
+   "its_mentions": {
+    "break": "2024-01-01",
+    "n": 1918,
+    "pre_n": 552,
+    "post_n": 1366,
+    "pre_pos": 50,
+    "post_pos": 227,
+    "t": {
+     "coef": 0.11934411504317478,
+     "se": 0.024620145997309023,
+     "p": 1.250793149607451e-06,
+     "OR": 1.1267575858187044
+    },
+    "post": {
+     "coef": -0.1624843047771636,
+     "se": 0.33193704728335816,
+     "p": 0.6244853660514069,
+     "OR": 0.8500294315220458
+    },
+    "tpost": {
+     "coef": -0.15067589606835247,
+     "se": 0.037627730426094616,
+     "p": 6.217919204787504e-05,
+     "OR": 0.8601264238444833
+    },
+    "aic": 1535.0247282392538,
+    "deviance": 1527.0247282392538,
+    "separation": false
+   },
+   "ai_acts_6m_before": 0,
+   "ai_acts_6m_after": 4,
+   "docs_6m_before": 177,
+   "docs_6m_after": 334
+  }
+ },
+ "nw": {
+  "mentions_ai": {
+   "t": {
+    "coef": 0.001613465899180174,
+    "p": 0.10168094169306145
+   },
+   "post": {
+    "coef": 0.05438699370010414,
+    "p": 0.054065257308934564
+   },
+   "tpost": {
+    "coef": 0.020352974804639493,
+    "p": 0.0015352454921841465
+   }
+  },
+  "ai_act_share": {
+   "t": {
+    "coef": -1.9933159345831791e-19,
+    "p": NaN
+   },
+   "post": {
+    "coef": 0.003642485942202941,
+    "p": 0.042736151768158405
+   },
+   "tpost": {
+    "coef": -1.1550692888531201e-05,
+    "p": 0.971009332095448
+   }
+  },
+  "tool_act_share": {
+   "t": {
+    "coef": 0.0,
+    "p": NaN
+   },
+   "post": {
+    "coef": 0.0,
+    "p": NaN
+   },
+   "tpost": {
+    "coef": 0.0,
+    "p": NaN
+   }
+  }
+ },
+ "users": {
+  "PRE": {
+   "docs": 198,
+   "authors": 161,
+   "docs_per_author_mean": 1.2298136645962734,
+   "docs_per_author_median": 1.0,
+   "docs_per_author_max": 10,
+   "authors_with_2plus": 18,
+   "top10_authors_doc_share": 0.19696969696969696,
+   "ai_acts": 0,
+   "ai_docs": 0,
+   "ai_authors": 0,
+   "ai_top_author_acts": 0,
+   "ai_top3_authors_share": 0.0,
+   "tool_acts": 0,
+   "tool_docs": 0,
+   "tool_authors": 0
+  },
+  "POS": {
+   "docs": 1692,
+   "authors": 1155,
+   "docs_per_author_mean": 1.464935064935065,
+   "docs_per_author_median": 1.0,
+   "docs_per_author_max": 19,
+   "authors_with_2plus": 264,
+   "top10_authors_doc_share": 0.0715130023640662,
+   "ai_acts": 19,
+   "ai_docs": 16,
+   "ai_authors": 16,
+   "ai_top_author_acts": 2,
+   "ai_top3_authors_share": 0.3157894736842105,
+   "tool_acts": 0,
+   "tool_docs": 0,
+   "tool_authors": 0
+  },
+  "continuing_authors": 16,
+  "continuing_docs": {
+   "PRE": 37,
+   "POS": 35
+  },
+  "continuing_ai_acts_POS": 0
+ },
+ "continuing": {
+  "PRE": {
+   "min_w2": {
+    "V": 68,
+    "E": 53,
+    "strength": {
+     "<SELF>": 47,
+     "<AI>": 0,
+     "<TOOL>": 2
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "learn": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "prototype": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "architect": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "code": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "write": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "craft": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "deploy": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "ship": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "create": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 0,
+     "prototype": 0,
+     "architect": 0,
+     "code": 20,
+     "write": 0,
+     "craft": 0,
+     "deploy": 0,
+     "ship": 0,
+     "create": 0
+    }
+   },
+   "min_w1": {
+    "V": 295,
+    "E": 314,
+    "strength": {
+     "<SELF>": 87,
+     "<AI>": 0,
+     "<TOOL>": 2
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "learn": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "prototype": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "architect": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "code": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "write": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "craft": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "deploy": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "ship": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "create": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 20,
+     "prototype": 0,
+     "architect": 0,
+     "code": 20,
+     "write": 20,
+     "craft": 20,
+     "deploy": 0,
+     "ship": 0,
+     "create": 20
+    }
+   }
+  },
+  "POS": {
+   "min_w2": {
+    "V": 70,
+    "E": 58,
+    "strength": {
+     "<SELF>": 82,
+     "<AI>": 0,
+     "<TOOL>": 0
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.3,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "learn": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "prototype": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "architect": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "code": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "write": {
+      "<SELF>": 0.85,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "craft": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "deploy": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "ship": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "create": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 0,
+     "prototype": 0,
+     "architect": 0,
+     "code": 0,
+     "write": 20,
+     "craft": 0,
+     "deploy": 0,
+     "ship": 0,
+     "create": 20
+    }
+   },
+   "min_w1": {
+    "V": 329,
+    "E": 360,
+    "strength": {
+     "<SELF>": 114,
+     "<AI>": 2,
+     "<TOOL>": 0
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.3,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "learn": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "prototype": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "architect": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "code": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "write": {
+      "<SELF>": 0.8,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "craft": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "deploy": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "ship": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "create": {
+      "<SELF>": 0.6,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 20,
+     "prototype": 0,
+     "architect": 0,
+     "code": 0,
+     "write": 20,
+     "craft": 20,
+     "deploy": 0,
+     "ship": 20,
+     "create": 20
+    }
+   }
+  }
+ }
+}

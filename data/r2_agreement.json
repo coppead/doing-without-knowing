@@ -1,0 +1,566 @@
+{
+ "V": {
+  "repetidas": {
+   "n": 6,
+   "cod1": 4,
+   "cod2": 5
+  },
+  "V_concepcao.concepcao": {
+   "n": 50,
+   "kappa": 0.25053533190578153,
+   "agree": 0.58,
+   "ci": [
+    0.0013315579227696785,
+    0.47722180731889463
+   ],
+   "table": {
+    "no|no": 11,
+    "no|unclear": 3,
+    "no|yes": 9,
+    "unclear|unclear": 1,
+    "unclear|yes": 1,
+    "yes|no": 7,
+    "yes|unclear": 1,
+    "yes|yes": 17
+   }
+  },
+  "V_concepcao.n_na_conversa": 21,
+  "V_atos.agente": {
+   "n": 168,
+   "kappa": 0.5412342981977062,
+   "agree": 0.6428571428571429,
+   "ci": [
+    0.45640978899876944,
+    0.6194174757281553
+   ],
+   "table": {
+    "ai|ai": 41,
+    "ai|other": 3,
+    "ai|self": 1,
+    "not_act|ai": 10,
+    "not_act|not_act": 2,
+    "not_act|other": 8,
+    "not_act|self": 1,
+    "not_act|tool": 3,
+    "other|ai": 1,
+    "other|other": 11,
+    "self|ai": 7,
+    "self|not_act": 1,
+    "self|other": 2,
+    "self|self": 38,
+    "self|tool": 7,
+    "self|unclear": 2,
+    "tool|ai": 2,
+    "tool|not_act": 1,
+    "tool|other": 2,
+    "tool|self": 1,
+    "tool|tool": 15,
+    "unclear|ai": 1,
+    "unclear|other": 2,
+    "unclear|self": 1,
+    "unclear|tool": 4,
+    "unclear|unclear": 1
+   }
+  },
+  "V_atos.escopo": {
+   "n": 168,
+   "kappa": 0.3047945205479452,
+   "agree": 0.48214285714285715,
+   "ci": [
+    0.22032627039189948,
+    0.3926540055914393
+   ],
+   "table": {
+    "general|general": 34,
+    "general|own": 4,
+    "general|product": 7,
+    "other|general": 7,
+    "other|own": 9,
+    "other|product": 1,
+    "own|general": 1,
+    "own|own": 17,
+    "own|product": 2,
+    "product|general": 6,
+    "product|own": 50,
+    "product|product": 30
+   }
+  },
+  "V_atos.n_na_conversa": 86,
+  "V_escrita.agente": {
+   "n": 60,
+   "kappa": 0.6413896152409413,
+   "agree": 0.7333333333333333,
+   "ci": [
+    0.5007564296520424,
+    0.7738409347908031
+   ],
+   "table": {
+    "ai|ai": 7,
+    "ai|tool": 1,
+    "ai|unclear": 1,
+    "not_act|not_act": 1,
+    "other|other": 17,
+    "self|ai": 3,
+    "self|other": 1,
+    "self|self": 17,
+    "self|tool": 6,
+    "self|unclear": 1,
+    "tool|other": 1,
+    "tool|unclear": 2,
+    "unclear|unclear": 2
+   }
+  },
+  "V_escrita.n_na_conversa": 17,
+  "escopo_fora_da_conversa": 63
+ },
+ "B1": {
+  "is_solo": {
+   "main": {
+    "n": 27,
+    "kappa": 0.0,
+    "agree": 0.8888888888888888,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "table": {
+     "yes|no": 3,
+     "yes|yes": 24
+    }
+   },
+   "with_unclear": {
+    "n": 50,
+    "kappa": 0.21232876712328774,
+    "agree": 0.54,
+    "ci": [
+     0.07289002557544753,
+     0.3542435424354243
+    ],
+    "table": {
+     "no|unclear": 9,
+     "unclear|unclear": 3,
+     "unclear|yes": 1,
+     "yes|no": 3,
+     "yes|unclear": 10,
+     "yes|yes": 24
+    }
+   },
+   "n_unclear": 23
+  }
+ },
+ "B2": {
+  "builds_own": {
+   "main": {
+    "n": 58,
+    "kappa": 0.7702060221870048,
+    "agree": 0.9137931034482759,
+    "ci": [
+     0.5423242467718793,
+     0.9370932754880693
+    ],
+    "table": {
+     "no|no": 12,
+     "no|yes": 3,
+     "yes|no": 2,
+     "yes|yes": 41
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.701916252661462,
+    "agree": 0.8833333333333333,
+    "ci": [
+     0.4858611825192804,
+     0.8802395209580839
+    ],
+    "table": {
+     "no|no": 12,
+     "no|yes": 3,
+     "unclear|yes": 1,
+     "yes|no": 2,
+     "yes|unclear": 1,
+     "yes|yes": 41
+    }
+   },
+   "n_unclear": 2
+  },
+  "ai_used_own_work": {
+   "main": {
+    "n": 55,
+    "kappa": 0.13870246085011181,
+    "agree": 0.4909090909090909,
+    "ci": [
+     -0.02518891687657431,
+     0.3085714285714285
+    ],
+    "table": {
+     "no|no": 16,
+     "no|yes": 2,
+     "yes|no": 26,
+     "yes|yes": 11
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.12890453145622527,
+    "agree": 0.45,
+    "ci": [
+     -0.013133208255159465,
+     0.2711370262390671
+    ],
+    "table": {
+     "no|no": 16,
+     "no|yes": 2,
+     "unclear|no": 5,
+     "yes|no": 26,
+     "yes|yes": 11
+    }
+   },
+   "n_unclear": 5
+  },
+  "exec_ai": {
+   "main": {
+    "n": 37,
+    "kappa": 0.3431952662721893,
+    "agree": 0.6756756756756757,
+    "ci": [
+     0.06259314456035776,
+     0.606980273141123
+    ],
+    "table": {
+     "no|no": 17,
+     "no|yes": 2,
+     "yes|no": 10,
+     "yes|yes": 8
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.1504854368932039,
+    "agree": 0.4166666666666667,
+    "ci": [
+     0.03002309468822171,
+     0.28571428571428564
+    ],
+    "table": {
+     "no|no": 17,
+     "no|yes": 2,
+     "unclear|no": 21,
+     "unclear|yes": 2,
+     "yes|no": 10,
+     "yes|yes": 8
+    }
+   },
+   "n_unclear": 23
+  },
+  "concep_ai": {
+   "main": {
+    "n": 32,
+    "kappa": -0.043478260869565216,
+    "agree": 0.90625,
+    "ci": [
+     -0.09803921568627451,
+     0.0
+    ],
+    "table": {
+     "no|no": 29,
+     "no|yes": 2,
+     "yes|no": 1
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": -0.033333333333333326,
+    "agree": 0.48333333333333334,
+    "ci": [
+     -0.08029197080291962,
+     0.0
+    ],
+    "table": {
+     "no|no": 29,
+     "no|yes": 2,
+     "unclear|no": 28,
+     "yes|no": 1
+    }
+   },
+   "n_unclear": 28
+  },
+  "tool_named": {
+   "main": {
+    "n": 58,
+    "kappa": 0.5245901639344263,
+    "agree": 0.896551724137931,
+    "ci": [
+     0.15533980582524262,
+     0.8263473053892215
+    ],
+    "table": {
+     "no|no": 48,
+     "no|yes": 6,
+     "yes|yes": 4
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.4725274725274726,
+    "agree": 0.8666666666666667,
+    "ci": [
+     0.1304347826086958,
+     0.7435897435897436
+    ],
+    "table": {
+     "no|no": 48,
+     "no|yes": 6,
+     "unclear|no": 1,
+     "unclear|yes": 1,
+     "yes|yes": 4
+    }
+   },
+   "n_unclear": 2
+  },
+  "ai_tone": {
+   "main": {
+    "n": 60,
+    "kappa": 0.13729128014842304,
+    "agree": 0.48333333333333334,
+    "ci": [
+     0.008849557522123862,
+     0.27977839335180055
+    ],
+    "table": {
+     "hedged|plain": 1,
+     "none|hedged": 1,
+     "none|none": 21,
+     "none|plain": 1,
+     "plain|hedged": 2,
+     "plain|none": 26,
+     "plain|plain": 8
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.13729128014842304,
+    "agree": 0.48333333333333334,
+    "ci": [
+     0.010600706713780928,
+     0.2914501653282948
+    ],
+    "table": {
+     "hedged|plain": 1,
+     "none|hedged": 1,
+     "none|none": 21,
+     "none|plain": 1,
+     "plain|hedged": 2,
+     "plain|none": 26,
+     "plain|plain": 8
+    }
+   },
+   "n_unclear": 0
+  }
+ },
+ "B2_model_vs_cod2": {
+  "builds_own": {
+   "main": {
+    "n": 59,
+    "kappa": 0.9519934906427991,
+    "agree": 0.9830508474576272,
+    "ci": [
+     0.8294797687861271,
+     1.0
+    ],
+    "table": {
+     "no|no": 13,
+     "yes|no": 1,
+     "yes|yes": 45
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.9100449775112444,
+    "agree": 0.9666666666666667,
+    "ci": [
+     0.7742663656884875,
+     1.0
+    ],
+    "table": {
+     "no|no": 13,
+     "no|unclear": 1,
+     "yes|no": 1,
+     "yes|yes": 45
+    }
+   },
+   "n_unclear": 1
+  },
+  "ai_used_own_work": {
+   "main": {
+    "n": 60,
+    "kappa": 0.3884484711211777,
+    "agree": 0.7,
+    "ci": [
+     0.20382165605095545,
+     0.5925925925925926
+    ],
+    "table": {
+     "no|no": 30,
+     "no|yes": 1,
+     "yes|no": 17,
+     "yes|yes": 12
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.3884484711211777,
+    "agree": 0.7,
+    "ci": [
+     0.1975308641975308,
+     0.5890410958904111
+    ],
+    "table": {
+     "no|no": 30,
+     "no|yes": 1,
+     "yes|no": 17,
+     "yes|yes": 12
+    }
+   },
+   "n_unclear": 0
+  },
+  "exec_ai": {
+   "main": {
+    "n": 60,
+    "kappa": 0.24999999999999994,
+    "agree": 0.7,
+    "ci": [
+     -0.027397260273972504,
+     0.4909090909090911
+    ],
+    "table": {
+     "no|no": 35,
+     "no|yes": 5,
+     "yes|no": 13,
+     "yes|yes": 7
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.24999999999999994,
+    "agree": 0.7,
+    "ci": [
+     0.0,
+     0.5045045045045045
+    ],
+    "table": {
+     "no|no": 35,
+     "no|yes": 5,
+     "yes|no": 13,
+     "yes|yes": 7
+    }
+   },
+   "n_unclear": 0
+  },
+  "concep_ai": {
+   "main": {
+    "n": 60,
+    "kappa": 0.3023255813953486,
+    "agree": 0.9333333333333333,
+    "ci": [
+     -0.0499999999999998,
+     0.791666666666666
+    ],
+    "table": {
+     "no|no": 55,
+     "no|yes": 1,
+     "yes|no": 3,
+     "yes|yes": 1
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.3023255813953486,
+    "agree": 0.9333333333333333,
+    "ci": [
+     -0.0499999999999998,
+     0.791666666666666
+    ],
+    "table": {
+     "no|no": 55,
+     "no|yes": 1,
+     "yes|no": 3,
+     "yes|yes": 1
+    }
+   },
+   "n_unclear": 0
+  },
+  "tool_named": {
+   "main": {
+    "n": 60,
+    "kappa": 0.5547309833024119,
+    "agree": 0.8666666666666667,
+    "ci": [
+     0.258555133079848,
+     0.8124999999999999
+    ],
+    "table": {
+     "no|no": 45,
+     "no|yes": 4,
+     "yes|no": 4,
+     "yes|yes": 7
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.5547309833024119,
+    "agree": 0.8666666666666667,
+    "ci": [
+     0.2335766423357665,
+     0.8132780082987551
+    ],
+    "table": {
+     "no|no": 45,
+     "no|yes": 4,
+     "yes|no": 4,
+     "yes|yes": 7
+    }
+   },
+   "n_unclear": 0
+  },
+  "ai_tone": {
+   "main": {
+    "n": 60,
+    "kappa": 0.41431670281995653,
+    "agree": 0.7,
+    "ci": [
+     0.23308270676691736,
+     0.605263157894737
+    ],
+    "table": {
+     "hedged|hedged": 2,
+     "hedged|none": 1,
+     "hedged|plain": 1,
+     "none|hedged": 1,
+     "none|none": 31,
+     "plain|none": 15,
+     "plain|plain": 9
+    }
+   },
+   "with_unclear": {
+    "n": 60,
+    "kappa": 0.41431670281995653,
+    "agree": 0.7,
+    "ci": [
+     0.21793534932221073,
+     0.6135265700483092
+    ],
+    "table": {
+     "hedged|hedged": 2,
+     "hedged|none": 1,
+     "hedged|plain": 1,
+     "none|hedged": 1,
+     "none|none": 31,
+     "plain|none": 15,
+     "plain|plain": 9
+    }
+   },
+   "n_unclear": 0
+  }
+ }
+}

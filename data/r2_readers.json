@@ -1,0 +1,1428 @@
+{
+ "cod1": {
+  "precision_ai": {
+   "x": 37,
+   "n": 60,
+   "p": 0.6166666666666667,
+   "ci": [
+    0.4901736454040315,
+    0.7291191041511176
+   ]
+  },
+  "precision_tool": {
+   "x": 9,
+   "n": 21,
+   "p": 0.42857142857142855,
+   "ci": [
+    0.24469699486521043,
+    0.6345378370296754
+   ]
+  },
+  "missed_ai": {
+   "x": 3,
+   "n": 30,
+   "p": 0.1,
+   "ci": [
+    0.03459925995971615,
+    0.25621441315266624
+   ]
+  },
+  "recall_ai": 0.3217391304347826,
+  "symbolic_confirmed": 15,
+  "p_conf_gen": 0.049749846540855625,
+  "p_conf_toolp": 0.00361676583418241,
+  "hand": {
+   "ai": 23,
+   "gen": 1,
+   "toolp": 2
+  },
+  "p_hand_gen": 0.06078291670955388,
+  "p_hand_toolp": 0.004021942504372204,
+  "beside_40": {
+   "tool": 3,
+   "ai": 5
+  },
+  "ai_sample_20": 4,
+  "found": {
+   "ai": [
+    [
+     "escrita",
+     2,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     8,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     13,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     27,
+     "write",
+     "<AI>"
+    ],
+    [
+     "escrita",
+     28,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     36,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     41,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     54,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     59,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     6,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     24,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     37,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     39,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     60,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     90,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     140,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     149,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     210,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     220,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     244,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     260,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     277,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     336,
+     "write",
+     "<AI>"
+    ]
+   ],
+   "gen": [
+    [
+     "escrita",
+     46,
+     "write",
+     "other"
+    ]
+   ],
+   "toolp": [
+    [
+     "escrita",
+     7,
+     "debug",
+     "other"
+    ],
+    [
+     "escrita",
+     37,
+     "design",
+     "other"
+    ]
+   ]
+  },
+  "conception_yes": {
+   "x": 25,
+   "n": 50,
+   "p": 0.5,
+   "ci": [
+    0.36644286412332855,
+    0.6335571358766714
+   ],
+   "labels": {
+    "yes": 25,
+    "no": 23,
+    "unclear": 2
+   }
+  },
+  "scope_ai": {
+   "general": 17,
+   "product": 14,
+   "own": 5,
+   "other": 1
+  },
+  "making_confirmed": {
+   "<AI>": {
+    "routed": 33,
+    "confirmed": 17
+   },
+   "<GEN>": {
+    "routed": 6,
+    "confirmed": 1
+   },
+   "<TOOLP>": {
+    "routed": 4,
+    "confirmed": 2
+   }
+  },
+  "write_LATE": {
+   "frac": {
+    "<SELF>": 0.0,
+    "<AI>": 1.0,
+    "<TOOL>": 0.3
+   },
+   "null": {
+    "<SELF>": {
+     "mean": 0.3645000000000001,
+     "p": 1.0
+    },
+    "<AI>": {
+     "mean": 0.1780000000000001,
+     "p": 0.005
+    },
+    "<TOOL>": {
+     "mean": 0.1515000000000001,
+     "p": 0.235
+    }
+   }
+  }
+ },
+ "leitor2": {
+  "precision_ai": {
+   "x": 49,
+   "n": 60,
+   "p": 0.8166666666666667,
+   "ci": [
+    0.7008000677353371,
+    0.8944231096286387
+   ]
+  },
+  "precision_tool": {
+   "x": 11,
+   "n": 21,
+   "p": 0.5238095238095238,
+   "ci": [
+    0.32369217900266756,
+    0.7165628770323705
+   ]
+  },
+  "missed_ai": {
+   "x": 7,
+   "n": 30,
+   "p": 0.23333333333333334,
+   "ci": [
+    0.11792239210501232,
+    0.40928672330324267
+   ]
+  },
+  "recall_ai": 0.21212121212121213,
+  "symbolic_confirmed": 19,
+  "p_conf_gen": 0.03269034577384738,
+  "p_conf_toolp": 0.0006803792595744591,
+  "hand": {
+   "ai": 29,
+   "gen": 3,
+   "toolp": 4
+  },
+  "p_hand_gen": 0.16521798928624282,
+  "p_hand_toolp": 0.006761580780155979,
+  "beside_40": {
+   "tool": 7,
+   "ai": 3
+  },
+  "ai_sample_20": 7,
+  "found": {
+   "ai": [
+    [
+     "escrita",
+     2,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     8,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     13,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     27,
+     "write",
+     "<AI>"
+    ],
+    [
+     "escrita",
+     29,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     36,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     41,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     47,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     49,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     59,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     6,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     22,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     24,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     37,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     39,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     60,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     90,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     140,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     149,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     210,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     220,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     235,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     244,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     260,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     268,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     277,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     303,
+     "code",
+     "<AI>"
+    ],
+    [
+     "atos",
+     322,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     336,
+     "write",
+     "<AI>"
+    ]
+   ],
+   "gen": [
+    [
+     "escrita",
+     28,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     33,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     43,
+     "design",
+     "other"
+    ]
+   ],
+   "toolp": [
+    [
+     "escrita",
+     21,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     22,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     38,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     50,
+     "design",
+     "other"
+    ]
+   ]
+  },
+  "conception_yes": {
+   "x": 27,
+   "n": 50,
+   "p": 0.54,
+   "ci": [
+    0.40398634328388083,
+    0.6703056539821737
+   ],
+   "labels": {
+    "yes": 27,
+    "no": 18,
+    "unclear": 5
+   }
+  },
+  "scope_ai": {
+   "product": 17,
+   "general": 21,
+   "own": 11
+  },
+  "making_confirmed": {
+   "<AI>": {
+    "routed": 33,
+    "confirmed": 25
+   },
+   "<GEN>": {
+    "routed": 6,
+    "confirmed": 3
+   },
+   "<TOOLP>": {
+    "routed": 4,
+    "confirmed": 2
+   }
+  },
+  "write_LATE": {
+   "frac": {
+    "<SELF>": 0.0,
+    "<AI>": 1.0,
+    "<TOOL>": 0.3
+   },
+   "null": {
+    "<SELF>": {
+     "mean": 0.35900000000000015,
+     "p": 1.0
+    },
+    "<AI>": {
+     "mean": 0.18250000000000022,
+     "p": 0.0
+    },
+    "<TOOL>": {
+     "mean": 0.1605000000000001,
+     "p": 0.255
+    }
+   }
+  }
+ },
+ "acordo": {
+  "precision_ai": {
+   "x": 35,
+   "n": 60,
+   "p": 0.5833333333333334,
+   "ci": [
+    0.45727854313239624,
+    0.6993591351212818
+   ]
+  },
+  "precision_tool": {
+   "x": 7,
+   "n": 21,
+   "p": 0.3333333333333333,
+   "ci": [
+    0.17194536432683688,
+    0.5462692434278971
+   ]
+  },
+  "missed_ai": {
+   "x": 3,
+   "n": 30,
+   "p": 0.1,
+   "ci": [
+    0.03459925995971615,
+    0.25621441315266624
+   ]
+  },
+  "recall_ai": 0.30973451327433627,
+  "symbolic_confirmed": 15,
+  "p_conf_gen": 0.049749846540855625,
+  "p_conf_toolp": 0.00361676583418241,
+  "hand": {
+   "ai": 21,
+   "gen": 0,
+   "toolp": 1
+  },
+  "p_hand_gen": 0.019756961936654424,
+  "p_hand_toolp": 0.001964801337404276,
+  "beside_40": {
+   "tool": 1,
+   "ai": 3
+  },
+  "ai_sample_20": 4,
+  "found": {
+   "ai": [
+    [
+     "escrita",
+     2,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     8,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     13,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     27,
+     "write",
+     "<AI>"
+    ],
+    [
+     "escrita",
+     36,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     41,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     59,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     6,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     24,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     37,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     39,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     60,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     90,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     140,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     149,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     210,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     220,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     244,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     260,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     277,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     336,
+     "write",
+     "<AI>"
+    ]
+   ],
+   "gen": [],
+   "toolp": [
+    [
+     "escrita",
+     50,
+     "design",
+     "other"
+    ]
+   ]
+  },
+  "conception_yes": {
+   "x": 17,
+   "n": 50,
+   "p": 0.34,
+   "ci": [
+    0.2243676963506106,
+    0.47846431458517147
+   ],
+   "labels": {
+    "yes": 17,
+    "unclear": 22,
+    "no": 11
+   }
+  },
+  "scope_ai": {
+   "split": 15,
+   "general": 12,
+   "own": 2,
+   "product": 6
+  },
+  "making_confirmed": {
+   "<AI>": {
+    "routed": 33,
+    "confirmed": 16
+   },
+   "<GEN>": {
+    "routed": 6,
+    "confirmed": 1
+   },
+   "<TOOLP>": {
+    "routed": 4,
+    "confirmed": 2
+   }
+  },
+  "write_LATE": {
+   "frac": {
+    "<SELF>": 0.0,
+    "<AI>": 1.0,
+    "<TOOL>": 0.35
+   },
+   "null": {
+    "<SELF>": {
+     "mean": 0.3709999999999999,
+     "p": 1.0
+    },
+    "<AI>": {
+     "mean": 0.17300000000000007,
+     "p": 0.0
+    },
+    "<TOOL>": {
+     "mean": 0.16500000000000012,
+     "p": 0.175
+    }
+   }
+  }
+ },
+ "adverso": {
+  "precision_ai": {
+   "x": 35,
+   "n": 60,
+   "p": 0.5833333333333334,
+   "ci": [
+    0.45727854313239624,
+    0.6993591351212818
+   ]
+  },
+  "precision_tool": {
+   "x": 13,
+   "n": 21,
+   "p": 0.6190476190476191,
+   "ci": [
+    0.40878295815501514,
+    0.7924923220201749
+   ]
+  },
+  "missed_ai": {
+   "x": 3,
+   "n": 30,
+   "p": 0.1,
+   "ci": [
+    0.03459925995971615,
+    0.25621441315266624
+   ]
+  },
+  "recall_ai": 0.30973451327433627,
+  "symbolic_confirmed": 15,
+  "p_conf_gen": 0.049749846540855625,
+  "p_conf_toolp": 0.00361676583418241,
+  "hand": {
+   "ai": 21,
+   "gen": 4,
+   "toolp": 6
+  },
+  "p_hand_gen": 0.7978224051295701,
+  "p_hand_toolp": 0.21562874522164388,
+  "beside_40": {
+   "tool": 10,
+   "ai": 3
+  },
+  "ai_sample_20": 4,
+  "found": {
+   "ai": [
+    [
+     "escrita",
+     2,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     8,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     13,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     27,
+     "write",
+     "<AI>"
+    ],
+    [
+     "escrita",
+     36,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     41,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     59,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     6,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     24,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     37,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     39,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     60,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     90,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     140,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     149,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     210,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     220,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     244,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     260,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     277,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     336,
+     "write",
+     "<AI>"
+    ]
+   ],
+   "gen": [
+    [
+     "escrita",
+     28,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     33,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     43,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     46,
+     "write",
+     "other"
+    ]
+   ],
+   "toolp": [
+    [
+     "escrita",
+     7,
+     "debug",
+     "other"
+    ],
+    [
+     "escrita",
+     21,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     22,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     37,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     38,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     50,
+     "design",
+     "other"
+    ]
+   ]
+  },
+  "conception_yes": {
+   "x": 17,
+   "n": 50,
+   "p": 0.34,
+   "ci": [
+    0.2243676963506106,
+    0.47846431458517147
+   ],
+   "labels": {
+    "yes": 17,
+    "no": 27,
+    "unclear": 6
+   }
+  },
+  "scope_ai": {
+   "split": 4,
+   "general": 13,
+   "product": 15,
+   "own": 2,
+   "other": 1
+  },
+  "making_confirmed": {
+   "<AI>": {
+    "routed": 33,
+    "confirmed": 16
+   },
+   "<GEN>": {
+    "routed": 6,
+    "confirmed": 3
+   },
+   "<TOOLP>": {
+    "routed": 4,
+    "confirmed": 2
+   }
+  },
+  "write_LATE": {
+   "frac": {
+    "<SELF>": 0.0,
+    "<AI>": 1.0,
+    "<TOOL>": 0.3
+   },
+   "null": {
+    "<SELF>": {
+     "mean": 0.3645000000000001,
+     "p": 1.0
+    },
+    "<AI>": {
+     "mean": 0.1780000000000001,
+     "p": 0.005
+    },
+    "<TOOL>": {
+     "mean": 0.1515000000000001,
+     "p": 0.235
+    }
+   }
+  }
+ },
+ "favoravel": {
+  "precision_ai": {
+   "x": 51,
+   "n": 60,
+   "p": 0.85,
+   "ci": [
+    0.7388517410884038,
+    0.9190265075770431
+   ]
+  },
+  "precision_tool": {
+   "x": 7,
+   "n": 21,
+   "p": 0.3333333333333333,
+   "ci": [
+    0.17194536432683688,
+    0.5462692434278971
+   ]
+  },
+  "missed_ai": {
+   "x": 7,
+   "n": 30,
+   "p": 0.23333333333333334,
+   "ci": [
+    0.11792239210501232,
+    0.40928672330324267
+   ]
+  },
+  "recall_ai": 0.21888412017167383,
+  "symbolic_confirmed": 19,
+  "p_conf_gen": 0.03269034577384738,
+  "p_conf_toolp": 0.0006803792595744591,
+  "hand": {
+   "ai": 32,
+   "gen": 0,
+   "toolp": 1
+  },
+  "p_hand_gen": 0.0009091019078418072,
+  "p_hand_toolp": 2.8048710197819455e-05,
+  "beside_40": {
+   "tool": 1,
+   "ai": 6
+  },
+  "ai_sample_20": 7,
+  "found": {
+   "ai": [
+    [
+     "escrita",
+     2,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     8,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     13,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     16,
+     "write",
+     "<SELF>"
+    ],
+    [
+     "escrita",
+     27,
+     "write",
+     "<AI>"
+    ],
+    [
+     "escrita",
+     28,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     29,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     36,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     41,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     47,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     49,
+     "design",
+     "other"
+    ],
+    [
+     "escrita",
+     54,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     59,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     6,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     22,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     24,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     37,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     39,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     60,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     90,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     140,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     149,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     210,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     220,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     235,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     244,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     260,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     268,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     277,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     303,
+     "code",
+     "<AI>"
+    ],
+    [
+     "atos",
+     322,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     336,
+     "write",
+     "<AI>"
+    ]
+   ],
+   "gen": [],
+   "toolp": [
+    [
+     "escrita",
+     50,
+     "design",
+     "other"
+    ]
+   ]
+  },
+  "conception_yes": {
+   "x": 35,
+   "n": 50,
+   "p": 0.7,
+   "ci": [
+    0.562493877226366,
+    0.8089661091039063
+   ],
+   "labels": {
+    "yes": 35,
+    "no": 11,
+    "unclear": 4
+   }
+  },
+  "scope_ai": {
+   "split": 10,
+   "product": 11,
+   "general": 16,
+   "own": 14
+  },
+  "making_confirmed": {
+   "<AI>": {
+    "routed": 33,
+    "confirmed": 26
+   },
+   "<GEN>": {
+    "routed": 6,
+    "confirmed": 1
+   },
+   "<TOOLP>": {
+    "routed": 4,
+    "confirmed": 2
+   }
+  },
+  "write_LATE": {
+   "frac": {
+    "<SELF>": 0.0,
+    "<AI>": 1.0,
+    "<TOOL>": 0.25
+   },
+   "null": {
+    "<SELF>": {
+     "mean": 0.3245000000000002,
+     "p": 1.0
+    },
+    "<AI>": {
+     "mean": 0.15650000000000006,
+     "p": 0.0
+    },
+    "<TOOL>": {
+     "mean": 0.14800000000000002,
+     "p": 0.205
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,641 @@
+{
+ "labels": "acordo",
+ "ladder": {
+  "hn": {
+   "building": 1046,
+   "named": {
+    "x": 452,
+    "n": 1046,
+    "p": 0.4321223709369025,
+    "ci": [
+     0.40240398543519174,
+     0.4623375146158637
+    ]
+   },
+   "used_own_work": {
+    "x": 255,
+    "n": 1046,
+    "p": 0.24378585086042065,
+    "ci": [
+     0.21873355561754793,
+     0.2707132333075623
+    ]
+   },
+   "produced": {
+    "x": 152,
+    "n": 1046,
+    "p": 0.14531548757170173,
+    "ci": [
+     0.125255561283113,
+     0.16797115025127468
+    ]
+   },
+   "agent": {
+    "x": 28,
+    "n": 1046,
+    "p": 0.02676864244741874,
+    "ci": [
+     0.018584206384397076,
+     0.038416392563101295
+    ]
+   }
+  },
+  "reddit": {
+   "building": 491,
+   "named": {
+    "x": 117,
+    "n": 491,
+    "p": 0.23828920570264767,
+    "ci": [
+     0.2027280790107342,
+     0.27791380720093445
+    ]
+   },
+   "used_own_work": {
+    "x": 51,
+    "n": 491,
+    "p": 0.10386965376782077,
+    "ci": [
+     0.07988813022689605,
+     0.13400172866936488
+    ]
+   },
+   "produced": {
+    "x": 26,
+    "n": 491,
+    "p": 0.05295315682281059,
+    "ci": [
+     0.03638956547305129,
+     0.07645785883404012
+    ]
+   },
+   "agent": {
+    "x": 11,
+    "n": 491,
+    "p": 0.02240325865580448,
+    "ci": [
+     0.012554661703147616,
+     0.03966730185044205
+    ]
+   }
+  }
+ },
+ "confirmed": {
+  "by_instrument": {
+   "<AI>": {
+    "making": {
+     "routed": 33,
+     "confirmed": 16
+    },
+    "symbolic": {
+     "routed": 20,
+     "confirmed": 15
+    },
+    "learning": {
+     "routed": 4,
+     "confirmed": 3
+    },
+    "operation": {
+     "routed": 3,
+     "confirmed": 1
+    }
+   },
+   "<GEN>": {
+    "making": {
+     "routed": 6,
+     "confirmed": 1
+    },
+    "operation": {
+     "routed": 1,
+     "confirmed": 0
+    }
+   },
+   "<TOOLP>": {
+    "making": {
+     "routed": 4,
+     "confirmed": 2
+    },
+    "operation": {
+     "routed": 1,
+     "confirmed": 0
+    }
+   }
+  },
+  "without_label": 0
+ },
+ "hand_symbolic": {
+  "found": {
+   "ai": [
+    [
+     "escrita",
+     2,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     8,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     13,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     27,
+     "write",
+     "<AI>"
+    ],
+    [
+     "escrita",
+     36,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     41,
+     "write",
+     "other"
+    ],
+    [
+     "escrita",
+     59,
+     "write",
+     "other"
+    ],
+    [
+     "atos",
+     6,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     24,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     37,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     39,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     60,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     90,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     140,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     149,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     210,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     220,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     244,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     260,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     277,
+     "write",
+     "<AI>"
+    ],
+    [
+     "atos",
+     336,
+     "write",
+     "<AI>"
+    ]
+   ],
+   "gen": [],
+   "toolp": [
+    [
+     "escrita",
+     50,
+     "design",
+     "other"
+    ]
+   ]
+  },
+  "x": {
+   "ai": 21,
+   "gen": 0,
+   "toolp": 1
+  },
+  "base": {
+   "ai": 330,
+   "gen": 81,
+   "toolp": 169
+  },
+  "ai_confirmed_routed": 15,
+  "repeated": [
+   {
+    "V_atos": 33,
+    "V_escrita": 16,
+    "verb": "write",
+    "labels": [
+     "self",
+     "self"
+    ]
+   },
+   {
+    "V_atos": 65,
+    "V_escrita": 7,
+    "verb": "debug",
+    "labels": [
+     "other",
+     "other"
+    ]
+   },
+   {
+    "V_atos": 191,
+    "V_escrita": 50,
+    "verb": "design",
+    "labels": [
+     "tool",
+     "tool"
+    ]
+   },
+   {
+    "V_atos": 262,
+    "V_escrita": 27,
+    "verb": "write",
+    "labels": [
+     "ai",
+     "ai"
+    ]
+   },
+   {
+    "V_atos": 308,
+    "V_escrita": 25,
+    "verb": "write",
+    "labels": [
+     "self",
+     "self"
+    ]
+   },
+   {
+    "V_atos": 326,
+    "V_escrita": 44,
+    "verb": "write",
+    "labels": [
+     "self",
+     "self"
+    ]
+   }
+  ],
+  "beside_instrument_40": {
+   "tool": 1,
+   "ai": 3
+  },
+  "ai_sample_20": 4,
+  "p_both_sides": {
+   "gen": 0.019756961936654424,
+   "toolp": 0.001964801337404276
+  },
+  "p_confirmed_only_vs_all_found": {
+   "gen": 0.049749846540855625,
+   "toolp": 0.015374695293143649
+  },
+  "pooled_within_reader": {
+   "x": {
+    "ai": 21,
+    "gen": 0,
+    "toolp": 1
+   },
+   "moved": [],
+   "p_both_sides": {
+    "gen": 0.019756961936654424,
+    "toolp": 0.001964801337404276
+   }
+  }
+ },
+ "self_null": {
+  "PRE": {
+   "build": {
+    "self": 0.2,
+    "p_self": 0.83
+   },
+   "code": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "create": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "debug": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "deploy": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "design": {
+    "self": 0.05,
+    "p_self": 0.64
+   },
+   "develop": {
+    "self": 0.2,
+    "p_self": 0.545
+   },
+   "engineer": {
+    "self": 0.05,
+    "p_self": 0.65
+   },
+   "fix": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "implement": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "learn": {
+    "self": 0.35,
+    "p_self": 0.525
+   },
+   "make": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "program": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "prototype": {
+    "self": 0.2,
+    "p_self": 0.515
+   },
+   "ship": {
+    "self": 0.05,
+    "p_self": 0.685
+   },
+   "write": {
+    "self": 0.0,
+    "p_self": 1.0
+   }
+  },
+  "EARLY": {
+   "build": {
+    "self": 0.3,
+    "p_self": 0.78
+   },
+   "code": {
+    "self": 0.15,
+    "p_self": 0.515
+   },
+   "configure": {
+    "self": 0.25,
+    "p_self": 0.335
+   },
+   "craft": {
+    "self": 1.0,
+    "p_self": 0.015
+   },
+   "create": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "deploy": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "design": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "develop": {
+    "self": 0.25,
+    "p_self": 0.465
+   },
+   "engineer": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "fix": {
+    "self": 1.0,
+    "p_self": 0.035
+   },
+   "implement": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "learn": {
+    "self": 0.9,
+    "p_self": 0.1
+   },
+   "make": {
+    "self": 0.1,
+    "p_self": 0.905
+   },
+   "program": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "prototype": {
+    "self": 0.3,
+    "p_self": 0.21
+   },
+   "ship": {
+    "self": 0.25,
+    "p_self": 0.4
+   },
+   "write": {
+    "self": 0.15,
+    "p_self": 0.61
+   }
+  },
+  "LATE": {
+   "build": {
+    "self": 1.0,
+    "p_self": 0.005
+   },
+   "code": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "craft": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "create": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "debug": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "deploy": {
+    "self": 0.15,
+    "p_self": 0.555
+   },
+   "design": {
+    "self": 0.05,
+    "p_self": 0.675
+   },
+   "develop": {
+    "self": 0.15,
+    "p_self": 0.535
+   },
+   "engineer": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "fix": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "implement": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "learn": {
+    "self": 1.0,
+    "p_self": 0.035
+   },
+   "make": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "prototype": {
+    "self": 1.0,
+    "p_self": 0.02
+   },
+   "ship": {
+    "self": 1.0,
+    "p_self": 0.04
+   },
+   "write": {
+    "self": 0.0,
+    "p_self": 1.0
+   }
+  },
+  "POS": {
+   "architect": {
+    "self": 1.0,
+    "p_self": 0.035
+   },
+   "build": {
+    "self": 1.0,
+    "p_self": 0.0
+   },
+   "code": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "configure": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "craft": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "create": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "debug": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "deploy": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "design": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "develop": {
+    "self": 0.5,
+    "p_self": 0.3
+   },
+   "engineer": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "fix": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "implement": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "learn": {
+    "self": 1.0,
+    "p_self": 0.045
+   },
+   "make": {
+    "self": 0.15,
+    "p_self": 0.805
+   },
+   "program": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "prototype": {
+    "self": 1.0,
+    "p_self": 0.01
+   },
+   "ship": {
+    "self": 0.0,
+    "p_self": 1.0
+   },
+   "write": {
+    "self": 0.0,
+    "p_self": 1.0
+   }
+  }
+ }
+}

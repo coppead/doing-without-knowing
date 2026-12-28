@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these scripts or data, please cite the paper and this repository."
+title: "Replication package for: Doing Without Knowing: Generative AI and the Reorganization of Competence in Solopreneurship"
+type: dataset
+authors:
+  - family-names: "da Fonseca"
+    given-names: "André Luís A."
+    affiliation: "COPPEAD Graduate School of Business, Federal University of Rio de Janeiro (UFRJ)"
+  - family-names: "Chimenti"
+    given-names: "Paula"
+    affiliation: "COPPEAD Graduate School of Business, Federal University of Rio de Janeiro (UFRJ)"
+repository-code: "https://github.com/coppead/doing-without-knowing"
+license:
+  - MIT
+  - CC-BY-4.0

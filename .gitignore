@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+figuras/
+data/hn_raw.jsonl
+data/reddit_raw/
+data/reddit_clean.jsonl
+data/r2_edges_*.pkl
+data/r2_*_hn_sens.jsonl
+data/coding_A10_hn_filter_blank.csv
+data_reference/
+logs/

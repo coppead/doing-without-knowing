@@ -1,0 +1,60 @@
+{
+ "items": 41173,
+ "by_year": {
+  "2015": {
+   "indiehackers": 0,
+   "solopreneur": 2,
+   "total": 2
+  },
+  "2016": {
+   "indiehackers": 3,
+   "solopreneur": 5,
+   "total": 8
+  },
+  "2017": {
+   "indiehackers": 0,
+   "solopreneur": 14,
+   "total": 14
+  },
+  "2018": {
+   "indiehackers": 6,
+   "solopreneur": 11,
+   "total": 17
+  },
+  "2019": {
+   "indiehackers": 32,
+   "solopreneur": 51,
+   "total": 83
+  },
+  "2020": {
+   "indiehackers": 116,
+   "solopreneur": 24,
+   "total": 140
+  },
+  "2021": {
+   "indiehackers": 1148,
+   "solopreneur": 4,
+   "total": 1152
+  },
+  "2022": {
+   "indiehackers": 1820,
+   "solopreneur": 109,
+   "total": 1929
+  },
+  "2023": {
+   "indiehackers": 5850,
+   "solopreneur": 232,
+   "total": 6082
+  },
+  "2024": {
+   "indiehackers": 29773,
+   "solopreneur": 1821,
+   "total": 31594
+  },
+  "2025": {
+   "indiehackers": 77,
+   "solopreneur": 75,
+   "total": 152
+  }
+ }
+}

@@ -1,0 +1,75 @@
+% Diagram: the conceptual development of Section 3 (argument map, 3.1 -> 3.4). Revised 2026-10-07 (SSHO revision labels).
+% Lean version: blocks carry key terms only; prose lives in the figure caption.
+% Compile: tectonic -X compile diagrama_secao3.tex   (or pdflatex/lualatex)
+\documentclass[border=10pt]{standalone}
+
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc}
+
+% --- restrained palette: slate carries structure; green/red the contingency ---
+\definecolor{ink}{RGB}{55,55,60}
+\definecolor{slate}{RGB}{58,92,122}
+\definecolor{pos}{RGB}{45,107,84}        % augmentation
+\definecolor{neg}{RGB}{168,62,55}        % deskilling
+\definecolor{slatefill}{RGB}{233,238,242}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize,
+  >={Stealth[length=2.6mm,width=2.1mm]},
+  block/.style={draw=slate, line width=0.8pt, rounded corners=3pt, fill=slatefill,
+                text=ink, align=left, inner sep=8pt, text width=7.8cm},
+  rel/.style={font=\scriptsize\itshape, text=ink!70, fill=white, inner sep=2.5pt},
+  conn/.style={->, line width=1pt, slate!85},
+]
+
+% ---- 3.1 ----
+\node[block] (b1) {%
+  {\small\bfseries\color{slate}The bifurcation}\\[4pt]
+  execution $\rightarrow$ \textbf{machine}\hspace{1.4em}conception $\rightarrow$ \textbf{human}\\[3pt]
+  the \emph{tuition} loop is severed};
+
+% ---- 3.2 ----
+\node[block, below=9mm of b1] (b2) {%
+  {\small\bfseries\color{slate}A self-inflicted dependence}\\[4pt]
+  \textbf{no counterparty}\hspace{1.4em}chosen, feels like a gain\\[3pt]
+  individual choice $\rightarrow$ collective compulsion};
+
+% ---- 3.3 (the fork) ----
+\node[block, below=9mm of b2] (b3) {%
+  {\small\bfseries\color{slate}The contingency}\\[4pt]
+  same delegation, \textbf{opposite sign} by prior craft\\[4pt]
+  \textcolor{pos}{$\nearrow$\ \textbf{augmentation}}\hspace{0.6em}had craft \textbar\ appropriation\\[3pt]
+  \textcolor{neg}{$\searrow$\ \textbf{deskilling}}\hspace{0.6em}no craft \textbar\ usufruct\\[4pt]
+  \emph{present lives on inventory; next cohort won't refill}};
+
+% ---- 3.4 ----
+\node[block, below=9mm of b3] (b4) {%
+  {\small\bfseries\color{slate}The discourse of authorship}\\[4pt]
+  delegation narrated as \textbf{authorship}\\[3pt]
+  signal $=$ \textbf{structure}, not volume};
+
+% ---- payoff: proposed test, not run here (future work, Section 6) ----
+\node[draw=slate, dashed, line width=0.9pt, rounded corners=11pt, fill=white,
+      text=slate, font=\small, align=center, inner sep=7pt,
+      below=9mm of b4] (rd)
+  {\textbf{Future test}: \emph{supervision under assistance}};
+
+% ---- proposition labels (left margin) ----
+\node[font=\footnotesize\bfseries, text=slate, anchor=east, xshift=-3.5mm] at (b1.west) {P1\,\textperiodcentered\,P2};
+\node[font=\footnotesize\bfseries, text=slate, anchor=east, xshift=-3.5mm] at (b2.west) {P3};
+\node[font=\footnotesize\bfseries, text=slate, anchor=east, xshift=-3.5mm] at (b3.west) {P4};
+\node[font=\footnotesize\bfseries, text=slate, anchor=east, xshift=-3.5mm] at (b4.west) {P5};
+
+% ---- connectors with relation labels ----
+\draw[conn] (b1) -- node[rel]{grounds} (b2);
+\draw[conn] (b2) -- node[rel]{but its effect is uneven} (b3);
+\draw[conn] (b3) -- node[rel]{which makes it hard to observe} (b4);
+\draw[conn, dashed] (b4) -- node[rel]{points beyond the paper} (rd);
+
+\end{tikzpicture}
+\end{document}

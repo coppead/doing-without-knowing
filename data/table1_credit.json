@@ -1,0 +1,82 @@
+{
+  "hn_2023": {
+    "build": 119,
+    "ai_named": 18,
+    "tool_named": 20,
+    "ai_agent": 1,
+    "tool_agent": 1,
+    "exec_ai_pct": "4.2",
+    "hedged": 0,
+    "ai_users": 17
+  },
+  "hn_2024": {
+    "build": 229,
+    "ai_named": 59,
+    "tool_named": 41,
+    "ai_agent": 2,
+    "tool_agent": 0,
+    "exec_ai_pct": "15.2",
+    "hedged": 1,
+    "ai_users": 63
+  },
+  "hn_2025": {
+    "build": 454,
+    "ai_named": 241,
+    "tool_named": 134,
+    "ai_agent": 14,
+    "tool_agent": 2,
+    "exec_ai_pct": "19.3",
+    "hedged": 2,
+    "ai_users": 200
+  },
+  "hn_2026": {
+    "build": 233,
+    "ai_named": 133,
+    "tool_named": 76,
+    "ai_agent": 11,
+    "tool_agent": 1,
+    "exec_ai_pct": "18.2",
+    "hedged": 4,
+    "ai_users": 97
+  },
+  "hn_all": {
+    "build": 1046,
+    "ai_named": 452,
+    "tool_named": 274,
+    "ai_agent": 28,
+    "tool_agent": 4,
+    "exec_ai_pct": "16.1",
+    "hedged": 7,
+    "ai_users": 377
+  },
+  "reddit_2023": {
+    "build": 87,
+    "ai_named": 19,
+    "tool_named": 13,
+    "ai_agent": 1,
+    "tool_agent": 0,
+    "exec_ai_pct": "12.0",
+    "hedged": 0,
+    "ai_users": 17
+  },
+  "reddit_2024": {
+    "build": 397,
+    "ai_named": 97,
+    "tool_named": 53,
+    "ai_agent": 10,
+    "tool_agent": 0,
+    "exec_ai_pct": "6.9",
+    "hedged": 2,
+    "ai_users": 72
+  },
+  "reddit_all": {
+    "build": 491,
+    "ai_named": 117,
+    "tool_named": 67,
+    "ai_agent": 11,
+    "tool_agent": 0,
+    "exec_ai_pct": "7.8",
+    "hedged": 2,
+    "ai_users": 89
+  }
+}

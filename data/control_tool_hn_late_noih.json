@@ -1,0 +1,2021 @@
+{
+ "label": "hn",
+ "window": {
+  "pre_start": "2019-05-22",
+  "shock": "2022-11-30",
+  "pos_start": "2025-01-01",
+  "pos_end": "2026-06-10",
+  "post_end": "2026-06-10",
+  "window_days": 1288,
+  "fullpre": false,
+  "drop_only": [
+   "indie hacker"
+  ]
+ },
+ "n_docs": {
+  "PRE": 1340,
+  "POS": 1178
+ },
+ "tool_groups": {
+  "DEV": [
+   "bitbucket",
+   "docker",
+   "emacs",
+   "git",
+   "github",
+   "gitlab",
+   "ide",
+   "intellij",
+   "jetbrains",
+   "neovim",
+   "pycharm",
+   "vim",
+   "visualstudio",
+   "vscode",
+   "webstorm",
+   "xcode"
+  ],
+  "PAY": [
+   "braintree",
+   "chargebee",
+   "gumroad",
+   "lemonsqueezy",
+   "paddle",
+   "paypal",
+   "stripe"
+  ],
+  "HOST": [
+   "aws",
+   "azure",
+   "cloudflare",
+   "digitalocean",
+   "ec2",
+   "firebase",
+   "gcp",
+   "heroku",
+   "hetzner",
+   "linode",
+   "netlify",
+   "s3",
+   "supabase",
+   "vercel"
+  ],
+  "BUILD": [
+   "airtable",
+   "bigcommerce",
+   "canva",
+   "carrd",
+   "convertkit",
+   "figma",
+   "magento",
+   "mailchimp",
+   "shopify",
+   "squarespace",
+   "substack",
+   "webflow",
+   "wix",
+   "woocommerce",
+   "wordpress",
+   "zapier"
+  ]
+ },
+ "periods": {
+  "PRE": {
+   "agent_counts": {
+    "other": 1068,
+    "self": 208,
+    "tool": 6
+   },
+   "deleg_counts": {
+    "tool": 6
+   },
+   "tool_by_group": {
+    "PAY": 2,
+    "HOST": 1,
+    "DEV": 2,
+    "BUILD": 1
+   },
+   "tool_by_verb": {
+    "implement": 1,
+    "build": 3,
+    "configure": 1,
+    "learn": 1
+   },
+   "ai_by_verb": {},
+   "docs_mentioning": {
+    "ai": 16,
+    "tool": 182,
+    "total": 1340
+   },
+   "graph": {
+    "V": 663,
+    "E": 1060,
+    "V_raw": 2644,
+    "E_raw": 6420
+   },
+   "node_stats_raw": {
+    "<SELF>": [
+     104,
+     528,
+     3030
+    ],
+    "<AI>": [
+     1,
+     2,
+     3
+    ],
+    "<TOOL>": [
+     13,
+     23,
+     43
+    ]
+   },
+   "node_stats_pruned": {
+    "<SELF>": [
+     38,
+     278,
+     2714
+    ],
+    "<AI>": [
+     0,
+     0,
+     0
+    ],
+    "<TOOL>": [
+     1,
+     1,
+     9
+    ]
+   },
+   "anchors_present": {
+    "<SELF>": true,
+    "<AI>": false,
+    "<TOOL>": true
+   },
+   "examples_tool": [
+    "to implement credit card processing via Stripe.",
+    "For me, I have 4 companies in mind - Stripe because I am fascinated by it - Pioneer[pioneer.app] because they are building a search engine for Lost Einsteins - ",
+    "I use Netlify for It's configured to auto deploy from GitHub every time I merge to the \"master\" branch.",
+    "Adopting Docker means learning a ton of tiny details to get your development experience working well, to iron out deployment quirks, inevitably slower developme",
+    "Gitlab is one of the pioneers of \"remote-first\" [0] and \"building in public\" [1], to the extent of sometimes even live-streaming CEO meetings [2] and sales pitc",
+    "It's not a no-code app built using Airtable."
+   ],
+   "examples_ai": [],
+   "table": {
+    "build": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.6
+     },
+     "present": 20,
+     "top": "<TOOL>",
+     "stability": "marginal",
+     "w_self": 94,
+     "w_ai": 0,
+     "w_tool": 3,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 3,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.6
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.6,
+       "null_mean": 0.1935,
+       "p": 0.1
+      }
+     }
+    },
+    "code": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 1,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.12150000000000012,
+       "p": 1.0
+      }
+     }
+    },
+    "create": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.15
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 17,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.15
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.15,
+       "null_mean": 0.15200000000000005,
+       "p": 0.35
+      }
+     }
+    },
+    "debug": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 0,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.14150000000000007,
+       "p": 1.0
+      }
+     }
+    },
+    "deploy": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 0,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.1115000000000001,
+       "p": 1.0
+      }
+     }
+    },
+    "design": {
+     "frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.4
+     },
+     "present": 20,
+     "top": "<SELF>",
+     "stability": "estavel",
+     "w_self": 4,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 1.0,
+      "<TOOL:PAY>": 1.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 1.0,
+       "<TOOL>": 0.4
+      },
+      "sem_TOOL": {
+       "<SELF>": 1.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 1.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.4,
+       "null_mean": 0.1380000000000001,
+       "p": 0.115
+      }
+     }
+    },
+    "develop": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.6
+     },
+     "present": 20,
+     "top": "<TOOL>",
+     "stability": "marginal",
+     "w_self": 8,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.6
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.6,
+       "null_mean": 0.16700000000000015,
+       "p": 0.08
+      }
+     }
+    },
+    "engineer": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 0,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.15350000000000016,
+       "p": 1.0
+      }
+     }
+    },
+    "fix": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 3,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.1330000000000001,
+       "p": 1.0
+      }
+     }
+    },
+    "implement": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 3,
+     "w_ai": 0,
+     "w_tool": 1,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 1,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.1460000000000001,
+       "p": 1.0
+      }
+     }
+    },
+    "learn": {
+     "frac": {
+      "<SELF>": 0.05,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 31,
+     "w_ai": 0,
+     "w_tool": 1,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 1,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.1,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.1,
+      "<TOOL:PAY>": 0.1,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.05,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.05,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.05
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.15500000000000017,
+       "p": 1.0
+      }
+     }
+    },
+    "make": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 71,
+     "w_ai": 0,
+     "w_tool": 1,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.2030000000000002,
+       "p": 1.0
+      }
+     }
+    },
+    "program": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 1,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.12100000000000005,
+       "p": 1.0
+      }
+     }
+    },
+    "prototype": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.6
+     },
+     "present": 20,
+     "top": "<TOOL>",
+     "stability": "marginal",
+     "w_self": 1,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.6
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.6,
+       "null_mean": 0.13700000000000007,
+       "p": 0.045
+      }
+     }
+    },
+    "ship": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.6
+     },
+     "present": 20,
+     "top": "<TOOL>",
+     "stability": "marginal",
+     "w_self": 2,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.6
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.6,
+       "null_mean": 0.1295000000000001,
+       "p": 0.025
+      }
+     }
+    },
+    "write": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 38,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.0,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.1595000000000001,
+       "p": 1.0
+      }
+     }
+    }
+   }
+  },
+  "POS": {
+   "agent_counts": {
+    "other": 1660,
+    "self": 791,
+    "ai": 46,
+    "tool": 2
+   },
+   "deleg_counts": {
+    "ai": 26,
+    "tool": 2
+   },
+   "tool_by_group": {
+    "DEV": 1,
+    "HOST": 1
+   },
+   "tool_by_verb": {
+    "build": 2
+   },
+   "ai_by_verb": {
+    "build": 14,
+    "write": 15,
+    "create": 9,
+    "learn": 4,
+    "code": 1,
+    "deploy": 2,
+    "fix": 1
+   },
+   "docs_mentioning": {
+    "ai": 517,
+    "tool": 251,
+    "total": 1178
+   },
+   "graph": {
+    "V": 907,
+    "E": 1486,
+    "V_raw": 3285,
+    "E_raw": 9154
+   },
+   "node_stats_raw": {
+    "<SELF>": [
+     97,
+     510,
+     3607
+    ],
+    "<AI>": [
+     60,
+     96,
+     353
+    ],
+    "<TOOL>": [
+     9,
+     19,
+     37
+    ]
+   },
+   "node_stats_pruned": {
+    "<SELF>": [
+     40,
+     252,
+     3292
+    ],
+    "<AI>": [
+     20,
+     28,
+     245
+    ],
+    "<TOOL>": [
+     2,
+     3,
+     14
+    ]
+   },
+   "anchors_present": {
+    "<SELF>": true,
+    "<AI>": true,
+    "<TOOL>": true
+   },
+   "examples_tool": [
+    "Built with Cursor IDE and Claude 3.5.",
+    "I built the app with NodeJS/NextJS/Supabase."
+   ],
+   "examples_ai": [
+    "AI agents will build software without founders writing a single line of code.",
+    "I have written my own prompting framework I call \"method actor promoting\" that has two layers: first I tell the LLM that it is a method actor, using the formal ",
+    "Another example I can point to is the use of GPT to create documentation for government tenders.",
+    "However I use AI regularly to write what Ive come to call Nuisance Code, which is for example: I need a function to find the highest peak and lowest valley in t",
+    "The AI learns from your usage to provide relevant insights and automation.",
+    "Vibe coding is here: describe an app, and AI builds it."
+   ],
+   "table": {
+    "build": {
+     "frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": "<SELF>",
+     "stability": "estavel",
+     "w_self": 624,
+     "w_ai": 18,
+     "w_tool": 2,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 14,
+     "acts_tool": 2,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 1.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 1.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 1.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.22499999999999998,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.24450000000000005,
+       "p": 1.0
+      }
+     }
+    },
+    "code": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL>": 0.2
+     },
+     "present": 20,
+     "top": "<AI>",
+     "stability": "estavel",
+     "w_self": 3,
+     "w_ai": 2,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 1,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL:DEV>": 0.4,
+      "<TOOL:PAY>": 0.35,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.45
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 1.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 1.0,
+       "null_mean": 0.1470000000000001,
+       "p": 0.0
+      },
+      "<TOOL>": {
+       "obs": 0.2,
+       "null_mean": 0.13299999999999998,
+       "p": 0.315
+      }
+     }
+    },
+    "craft": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL>": 0.2
+     },
+     "present": 20,
+     "top": "<AI>",
+     "stability": "estavel",
+     "w_self": 0,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL:DEV>": 0.4,
+      "<TOOL:PAY>": 0.35,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.45
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.95
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 1.0,
+       "null_mean": 0.13100000000000006,
+       "p": 0.005
+      },
+      "<TOOL>": {
+       "obs": 0.2,
+       "null_mean": 0.11900000000000002,
+       "p": 0.28
+      }
+     }
+    },
+    "create": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.3,
+      "<TOOL>": 0.9
+     },
+     "present": 20,
+     "top": "<TOOL>",
+     "stability": "estavel",
+     "w_self": 26,
+     "w_ai": 11,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 9,
+     "acts_tool": 0,
+     "split_best_tool": "PAY",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.35,
+      "<TOOL:DEV>": 0.6,
+      "<TOOL:PAY>": 1.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.9
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.35
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.3,
+       "null_mean": 0.17600000000000005,
+       "p": 0.335
+      },
+      "<TOOL>": {
+       "obs": 0.9,
+       "null_mean": 0.15150000000000005,
+       "p": 0.02
+      }
+     }
+    },
+    "debug": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL>": 0.2
+     },
+     "present": 20,
+     "top": "<AI>",
+     "stability": "estavel",
+     "w_self": 1,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL:DEV>": 0.4,
+      "<TOOL:PAY>": 0.35,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 1.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 1.0,
+       "null_mean": 0.14600000000000007,
+       "p": 0.01
+      },
+      "<TOOL>": {
+       "obs": 0.2,
+       "null_mean": 0.12350000000000001,
+       "p": 0.28
+      }
+     }
+    },
+    "deploy": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.95,
+      "<TOOL>": 0.25
+     },
+     "present": 20,
+     "top": "<AI>",
+     "stability": "estavel",
+     "w_self": 3,
+     "w_ai": 3,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 2,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL:DEV>": 0.4,
+      "<TOOL:PAY>": 0.35,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.05
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.95
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.95,
+       "null_mean": 0.19750000000000012,
+       "p": 0.02
+      },
+      "<TOOL>": {
+       "obs": 0.25,
+       "null_mean": 0.13550000000000006,
+       "p": 0.175
+      }
+     }
+    },
+    "design": {
+     "frac": {
+      "<SELF>": 0.15,
+      "<AI>": 0.05,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 3,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.05,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.25,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.05,
+       "<TOOL>": 0.05
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.05,
+       "<AI>": 0.05
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.05,
+       "null_mean": 0.14600000000000007,
+       "p": 0.565
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.128,
+       "p": 1.0
+      }
+     }
+    },
+    "develop": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.05
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 9,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.05,
+      "<AI>": 0.1,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.05
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.1620000000000001,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.05,
+       "null_mean": 0.16500000000000006,
+       "p": 0.61
+      }
+     }
+    },
+    "engineer": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.6,
+      "<TOOL>": 0.15
+     },
+     "present": 20,
+     "top": "<AI>",
+     "stability": "marginal",
+     "w_self": 1,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.65,
+      "<TOOL:DEV>": 0.3,
+      "<TOOL:PAY>": 0.25,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.3
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.7
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.6,
+       "null_mean": 0.1725000000000002,
+       "p": 0.06
+      },
+      "<TOOL>": {
+       "obs": 0.15,
+       "null_mean": 0.15350000000000005,
+       "p": 0.385
+      }
+     }
+    },
+    "fix": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 3,
+     "w_ai": 1,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 1,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.35,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.19450000000000014,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.17200000000000013,
+       "p": 1.0
+      }
+     }
+    },
+    "implement": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.3,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 5,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.35,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.25
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.25
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.3,
+       "null_mean": 0.15150000000000005,
+       "p": 0.25
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.13250000000000006,
+       "p": 1.0
+      }
+     }
+    },
+    "learn": {
+     "frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": "<SELF>",
+     "stability": "estavel",
+     "w_self": 50,
+     "w_ai": 8,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 4,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 1.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 1.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 1.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.16550000000000012,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.14300000000000013,
+       "p": 1.0
+      }
+     }
+    },
+    "make": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": null,
+     "stability": "sem_polo",
+     "w_self": 66,
+     "w_ai": 11,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.16999999999999996,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.17250000000000007,
+       "p": 1.0
+      }
+     }
+    },
+    "prototype": {
+     "frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": "<SELF>",
+     "stability": "estavel",
+     "w_self": 0,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 1.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 1.0,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 1.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.1430000000000001,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.12050000000000007,
+       "p": 1.0
+      }
+     }
+    },
+    "ship": {
+     "frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "present": 20,
+     "top": "<SELF>",
+     "stability": "estavel",
+     "w_self": 21,
+     "w_ai": 0,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 0,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL:DEV>": 0.0,
+      "<TOOL:PAY>": 0.0,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 1.0,
+       "<TOOL>": 0.0
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.95,
+       "<AI>": 0.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.95
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 0.0,
+       "null_mean": 0.17800000000000016,
+       "p": 1.0
+      },
+      "<TOOL>": {
+       "obs": 0.0,
+       "null_mean": 0.18500000000000016,
+       "p": 1.0
+      }
+     }
+    },
+    "write": {
+     "frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL>": 0.2
+     },
+     "present": 20,
+     "top": "<AI>",
+     "stability": "estavel",
+     "w_self": 29,
+     "w_ai": 23,
+     "w_tool": 0,
+     "w_tool_by_group": {
+      "DEV": 0,
+      "PAY": 0,
+      "HOST": 0,
+      "BUILD": 0
+     },
+     "acts_ai": 15,
+     "acts_tool": 0,
+     "split_best_tool": "DEV",
+     "split_frac": {
+      "<SELF>": 0.0,
+      "<AI>": 1.0,
+      "<TOOL:DEV>": 0.4,
+      "<TOOL:PAY>": 0.35,
+      "<TOOL:HOST>": 0.0,
+      "<TOOL:BUILD>": 0.0
+     },
+     "ablation": {
+      "sem_AI": {
+       "<SELF>": 0.0,
+       "<TOOL>": 0.45
+      },
+      "sem_TOOL": {
+       "<SELF>": 0.0,
+       "<AI>": 1.0
+      },
+      "sem_ambos": {
+       "<SELF>": 0.0
+      }
+     },
+     "null": {
+      "<AI>": {
+       "obs": 1.0,
+       "null_mean": 0.17950000000000008,
+       "p": 0.0
+      },
+      "<TOOL>": {
+       "obs": 0.2,
+       "null_mean": 0.19450000000000006,
+       "p": 0.42
+      }
+     }
+    }
+   }
+  }
+ },
+ "conflicts": {}
+}

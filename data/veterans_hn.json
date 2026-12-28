@@ -1,0 +1,34 @@
+{
+ "pre_docs": 2054,
+ "post_docs": 3224,
+ "veteran_authors": 184,
+ "veteran_docs_pre": 2054,
+ "veteran_docs_post": 452,
+ "newcomer_docs_post": 2772,
+ "mentions_ai": {
+  "veterans": 0.12389380530973451,
+  "newcomers": 0.2968975468975469,
+  "fisher_p": 4.3216488594804235e-16
+ },
+ "ai_act_doc": {
+  "veterans": 0.008849557522123894,
+  "newcomers": 0.01911976911976912,
+  "fisher_p": 0.17464056916574316
+ },
+ "ai_act_given_mention": {
+  "veterans": 0.07142857142857142,
+  "newcomers": 0.06439854191980558,
+  "n": [
+   56,
+   823
+  ]
+ },
+ "ai_act_given_mention_2025_26": {
+  "veterans": 0.11538461538461539,
+  "newcomers": 0.0738362760834671,
+  "n": [
+   26,
+   623
+  ]
+ }
+}

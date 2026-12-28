@@ -1,0 +1,12 @@
+# Python 3.11.5
+spacy==3.8.14
+# python -m spacy download en_core_web_sm   (3.8.0)
+networkx==3.1
+statsmodels==0.14.6
+scipy==1.17.1
+numpy==1.26.4
+pandas==3.0.3
+matplotlib==3.10.9
+openpyxl==3.1.5
+requests==2.31.0
+# Only to redo the labels of Section 4.4: Ollama with granite4.1:30b (IBM Granite 4.1, 30B)

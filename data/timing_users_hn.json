@@ -1,0 +1,1085 @@
+{
+ "label": "hn",
+ "n_docs_all": 7342,
+ "quarterly": [
+  {
+   "q": "2019Q1",
+   "n": 111,
+   "mentions_ai": 0.009009009009009009,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 100,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 20,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2019Q2",
+   "n": 88,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 60,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 10,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2019Q3",
+   "n": 73,
+   "mentions_ai": 0.0136986301369863,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 64,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 13,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2019Q4",
+   "n": 127,
+   "mentions_ai": 0.007874015748031496,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 108,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 18,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2020Q1",
+   "n": 132,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.007575757575757576,
+   "acts": 118,
+   "ai_acts": 0,
+   "tool_acts": 1,
+   "self_acts": 19,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.00847457627118644
+  },
+  {
+   "q": "2020Q2",
+   "n": 137,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0072992700729927005,
+   "acts": 124,
+   "ai_acts": 0,
+   "tool_acts": 1,
+   "self_acts": 28,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.008064516129032258
+  },
+  {
+   "q": "2020Q3",
+   "n": 186,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.005376344086021506,
+   "acts": 141,
+   "ai_acts": 0,
+   "tool_acts": 1,
+   "self_acts": 29,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0070921985815602835
+  },
+  {
+   "q": "2020Q4",
+   "n": 142,
+   "mentions_ai": 0.0,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 120,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 26,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2021Q1",
+   "n": 168,
+   "mentions_ai": 0.011904761904761904,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 124,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 27,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2021Q2",
+   "n": 121,
+   "mentions_ai": 0.024793388429752067,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 127,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 21,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2021Q3",
+   "n": 168,
+   "mentions_ai": 0.02976190476190476,
+   "ai_doc": 0.0,
+   "tool_doc": 0.011904761904761904,
+   "acts": 147,
+   "ai_acts": 0,
+   "tool_acts": 2,
+   "self_acts": 20,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.013605442176870748
+  },
+  {
+   "q": "2021Q4",
+   "n": 124,
+   "mentions_ai": 0.016129032258064516,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 144,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 24,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2022Q1",
+   "n": 143,
+   "mentions_ai": 0.013986013986013986,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 133,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 22,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2022Q2",
+   "n": 185,
+   "mentions_ai": 0.005405405405405406,
+   "ai_doc": 0.0,
+   "tool_doc": 0.0,
+   "acts": 171,
+   "ai_acts": 0,
+   "tool_acts": 0,
+   "self_acts": 32,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2022Q3",
+   "n": 167,
+   "mentions_ai": 0.017964071856287425,
+   "ai_doc": 0.0,
+   "tool_doc": 0.005988023952095809,
+   "acts": 161,
+   "ai_acts": 0,
+   "tool_acts": 1,
+   "self_acts": 23,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.006211180124223602
+  },
+  {
+   "q": "2022Q4",
+   "n": 236,
+   "mentions_ai": 0.029661016949152543,
+   "ai_doc": 0.00423728813559322,
+   "tool_doc": 0.0,
+   "acts": 227,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 30,
+   "ai_act_share": 0.004405286343612335,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q1",
+   "n": 183,
+   "mentions_ai": 0.12021857923497267,
+   "ai_doc": 0.00546448087431694,
+   "tool_doc": 0.0,
+   "acts": 227,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 49,
+   "ai_act_share": 0.004405286343612335,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q2",
+   "n": 147,
+   "mentions_ai": 0.08163265306122448,
+   "ai_doc": 0.006802721088435374,
+   "tool_doc": 0.0,
+   "acts": 142,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 28,
+   "ai_act_share": 0.007042253521126761,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q3",
+   "n": 203,
+   "mentions_ai": 0.08866995073891626,
+   "ai_doc": 0.0049261083743842365,
+   "tool_doc": 0.0,
+   "acts": 218,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 35,
+   "ai_act_share": 0.0045871559633027525,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2023Q4",
+   "n": 183,
+   "mentions_ai": 0.12568306010928962,
+   "ai_doc": 0.0,
+   "tool_doc": 0.01092896174863388,
+   "acts": 199,
+   "ai_acts": 0,
+   "tool_acts": 2,
+   "self_acts": 42,
+   "ai_act_share": 0.0,
+   "tool_act_share": 0.010050251256281407
+  },
+  {
+   "q": "2024Q1",
+   "n": 198,
+   "mentions_ai": 0.13636363636363635,
+   "ai_doc": 0.005050505050505051,
+   "tool_doc": 0.0,
+   "acts": 200,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 42,
+   "ai_act_share": 0.005,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2024Q2",
+   "n": 211,
+   "mentions_ai": 0.14218009478672985,
+   "ai_doc": 0.004739336492890996,
+   "tool_doc": 0.0,
+   "acts": 344,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 89,
+   "ai_act_share": 0.0029069767441860465,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2024Q3",
+   "n": 254,
+   "mentions_ai": 0.1732283464566929,
+   "ai_doc": 0.003937007874015748,
+   "tool_doc": 0.0,
+   "acts": 418,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 107,
+   "ai_act_share": 0.0023923444976076554,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2024Q4",
+   "n": 197,
+   "mentions_ai": 0.25380710659898476,
+   "ai_doc": 0.005076142131979695,
+   "tool_doc": 0.0,
+   "acts": 351,
+   "ai_acts": 1,
+   "tool_acts": 0,
+   "self_acts": 104,
+   "ai_act_share": 0.002849002849002849,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2025Q1",
+   "n": 243,
+   "mentions_ai": 0.3333333333333333,
+   "ai_doc": 0.02880658436213992,
+   "tool_doc": 0.00411522633744856,
+   "acts": 406,
+   "ai_acts": 7,
+   "tool_acts": 1,
+   "self_acts": 129,
+   "ai_act_share": 0.017241379310344827,
+   "tool_act_share": 0.0024630541871921183
+  },
+  {
+   "q": "2025Q2",
+   "n": 287,
+   "mentions_ai": 0.40418118466898956,
+   "ai_doc": 0.017421602787456445,
+   "tool_doc": 0.003484320557491289,
+   "acts": 612,
+   "ai_acts": 5,
+   "tool_acts": 1,
+   "self_acts": 208,
+   "ai_act_share": 0.008169934640522876,
+   "tool_act_share": 0.0016339869281045752
+  },
+  {
+   "q": "2025Q3",
+   "n": 262,
+   "mentions_ai": 0.40076335877862596,
+   "ai_doc": 0.03435114503816794,
+   "tool_doc": 0.0,
+   "acts": 578,
+   "ai_acts": 9,
+   "tool_acts": 0,
+   "self_acts": 174,
+   "ai_act_share": 0.015570934256055362,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2025Q4",
+   "n": 254,
+   "mentions_ai": 0.4448818897637795,
+   "ai_doc": 0.023622047244094488,
+   "tool_doc": 0.0,
+   "acts": 594,
+   "ai_acts": 7,
+   "tool_acts": 0,
+   "self_acts": 195,
+   "ai_act_share": 0.011784511784511785,
+   "tool_act_share": 0.0
+  },
+  {
+   "q": "2026Q1",
+   "n": 337,
+   "mentions_ai": 0.5074183976261127,
+   "ai_doc": 0.04154302670623145,
+   "tool_doc": 0.002967359050445104,
+   "acts": 849,
+   "ai_acts": 15,
+   "tool_acts": 1,
+   "self_acts": 270,
+   "ai_act_share": 0.0176678445229682,
+   "tool_act_share": 0.001177856301531213
+  },
+  {
+   "q": "2026Q2",
+   "n": 178,
+   "mentions_ai": 0.3539325842696629,
+   "ai_doc": 0.0449438202247191,
+   "tool_doc": 0.0,
+   "acts": 242,
+   "ai_acts": 9,
+   "tool_acts": 0,
+   "self_acts": 67,
+   "ai_act_share": 0.0371900826446281,
+   "tool_act_share": 0.0
+  }
+ ],
+ "first_ai_acts": [
+  [
+   "2022-12-19",
+   "Here is my list of the 3 tools I will develop for 2023 using AI:"
+  ],
+  [
+   "2023-03-11",
+   "And AI is going to make all of this very problematic in not-very-many years either, 5-10 years and AIs will be writing g"
+  ],
+  [
+   "2023-05-21",
+   "Otherwise, businessmen (startup founders, people with some idea they try to test for a sidegig, etc.) do \"hack on script"
+  ],
+  [
+   "2023-09-25",
+   "Then ChatGPT came along, and many people were building chatbot wrappers that went viral."
+  ],
+  [
+   "2024-02-26",
+   "Models like Midjourney, Dall-e, Sora and a lot are being built that is not just a next word predictor."
+  ],
+  [
+   "2024-06-04",
+   "I only have personal experience and anecdotal evidence, but I built this product with ChatGPT, and ChatGPT gave me such "
+  ],
+  [
+   "2024-09-14",
+   "LLMs will certainly lower the entry barriers for new programmers, and might also create a new solopreneur economy becaus"
+  ],
+  [
+   "2024-11-18",
+   "built this entire thing with v0/cursor because everyone said \"ai coding isn't ready for real products\" prove them wrong "
+  ]
+ ],
+ "its": {
+  "mentions_ai": {
+   "model": {
+    "break": "2022-11-30",
+    "n": 5445,
+    "pre_n": 2221,
+    "post_n": 3224,
+    "pre_pos": 24,
+    "post_pos": 879,
+    "t": {
+     "coef": 0.036160792120492134,
+     "se": 0.01675450010016416,
+     "p": 0.03090658053237491,
+     "OR": 1.036822545984325
+    },
+    "post": {
+     "coef": 1.172339737386274,
+     "se": 0.35701925100367676,
+     "p": 0.0010245837672073757,
+     "OR": 3.229540081236978
+    },
+    "tpost": {
+     "coef": 0.031391080397742396,
+     "se": 0.01727491473641156,
+     "p": 0.0691944224845947,
+     "OR": 1.0318889765376282
+    },
+    "aic": 3697.8438135189954,
+    "deviance": 3689.8438135189954,
+    "separation": false
+   },
+   "pretrend": {
+    "n": 2221,
+    "pos": 24,
+    "coef_per_year": 0.43389386734591645,
+    "p": 0.03093055768206137,
+    "OR_per_year": 1.543255069667987
+   }
+  },
+  "ai_doc": {
+   "model": {
+    "break": "2022-11-30",
+    "n": 5445,
+    "pre_n": 2221,
+    "post_n": 3224,
+    "pre_pos": 0,
+    "post_pos": 57,
+    "separation": true
+   },
+   "pretrend": {
+    "n": 2221,
+    "pos": 0,
+    "flat_zero": true
+   }
+  },
+  "tool_doc": {
+   "model": {
+    "break": "2022-11-30",
+    "n": 5445,
+    "pre_n": 2221,
+    "post_n": 3224,
+    "pre_pos": 6,
+    "post_pos": 5,
+    "t": {
+     "coef": 0.002352153923515542,
+     "se": 0.02425552114376085,
+     "p": 0.922747074322294,
+     "OR": 1.0023549224077637
+    },
+    "post": {
+     "coef": -0.6067762424752301,
+     "se": 1.1124677649836026,
+     "p": 0.58545598906464,
+     "OR": 0.5451053269812585
+    },
+    "tpost": {
+     "coef": -0.0022921636756312275,
+     "se": 0.04174758684544088,
+     "p": 0.9562139114531937,
+     "OR": 0.9977104613254997
+    },
+    "aic": 165.6270877905333,
+    "deviance": 157.62708779053324,
+    "separation": false
+   },
+   "pretrend": {
+    "n": 2221,
+    "pos": 6,
+    "coef_per_year": 0.02822352892786964,
+    "p": 0.9227580811722322,
+    "OR_per_year": 1.0286255863000926
+   }
+  }
+ },
+ "breaks": {
+  "copilot_preview": {
+   "its_mentions": {
+    "break": "2021-06-29",
+    "n": 5445,
+    "pre_n": 1283,
+    "post_n": 4162,
+    "pre_pos": 8,
+    "post_pos": 895,
+    "t": {
+     "coef": 0.047199507245700024,
+     "se": 0.0683121377185283,
+     "p": 0.48960399450753667,
+     "OR": 1.048331137875506
+    },
+    "post": {
+     "coef": 0.34126017718603996,
+     "se": 0.8168768551797596,
+     "p": 0.6761210754339249,
+     "OR": 1.4067191894946331
+    },
+    "tpost": {
+     "coef": 0.026987202041647125,
+     "se": 0.06853797764702012,
+     "p": 0.6937616004512152,
+     "OR": 1.0273546546372714
+    },
+    "aic": 3711.0966722524263,
+    "deviance": 3703.0966722524267,
+    "separation": false
+   },
+   "ai_acts_6m_before": 0,
+   "ai_acts_6m_after": 0,
+   "docs_6m_before": 292,
+   "docs_6m_after": 293
+  },
+  "copilot_ga": {
+   "its_mentions": {
+    "break": "2022-06-21",
+    "n": 5445,
+    "pre_n": 1860,
+    "post_n": 3585,
+    "pre_pos": 18,
+    "post_pos": 885,
+    "t": {
+     "coef": 0.042625655314023084,
+     "se": 0.023227970727166477,
+     "p": 0.06649083419740545,
+     "OR": 1.0435471753836263
+    },
+    "post": {
+     "coef": 0.6834260170459019,
+     "se": 0.44154331061248003,
+     "p": 0.12166757611276481,
+     "OR": 1.980651868514783
+    },
+    "tpost": {
+     "coef": 0.02996941808198273,
+     "se": 0.023542787308184633,
+     "p": 0.20302633435422368,
+     "OR": 1.0304230211593022
+    },
+    "aic": 3708.50902695065,
+    "deviance": 3700.50902695065,
+    "separation": false
+   },
+   "ai_acts_6m_before": 0,
+   "ai_acts_6m_after": 1,
+   "docs_6m_before": 294,
+   "docs_6m_after": 417
+  },
+  "chatgpt": {
+   "its_mentions": {
+    "break": "2022-11-30",
+    "n": 5445,
+    "pre_n": 2221,
+    "post_n": 3224,
+    "pre_pos": 24,
+    "post_pos": 879,
+    "t": {
+     "coef": 0.036160792120492134,
+     "se": 0.01675450010016416,
+     "p": 0.03090658053237491,
+     "OR": 1.036822545984325
+    },
+    "post": {
+     "coef": 1.172339737386274,
+     "se": 0.35701925100367676,
+     "p": 0.0010245837672073757,
+     "OR": 3.229540081236978
+    },
+    "tpost": {
+     "coef": 0.031391080397742396,
+     "se": 0.01727491473641156,
+     "p": 0.0691944224845947,
+     "OR": 1.0318889765376282
+    },
+    "aic": 3697.8438135189954,
+    "deviance": 3689.8438135189954,
+    "separation": false
+   },
+   "ai_acts_6m_before": 0,
+   "ai_acts_6m_after": 3,
+   "docs_6m_before": 385,
+   "docs_6m_after": 370
+  },
+  "gpt4": {
+   "its_mentions": {
+    "break": "2023-03-14",
+    "n": 5445,
+    "pre_n": 2456,
+    "post_n": 2989,
+    "pre_pos": 43,
+    "post_pos": 860,
+    "t": {
+     "coef": 0.07301684787947953,
+     "se": 0.019016371879377575,
+     "p": 0.00012319306135470014,
+     "OR": 1.0757486608458162
+    },
+    "post": {
+     "coef": 0.36218870298550593,
+     "se": 0.300249314790042,
+     "p": 0.22770446348840578,
+     "OR": 1.4364699825607614
+    },
+    "tpost": {
+     "coef": -0.004470565844291456,
+     "se": 0.019552848717790693,
+     "p": 0.8191486325232435,
+     "OR": 0.9955394122603969
+    },
+    "aic": 3707.9774829813323,
+    "deviance": 3699.9774829813323,
+    "separation": false
+   },
+   "ai_acts_6m_before": 2,
+   "ai_acts_6m_after": 1,
+   "docs_6m_before": 408,
+   "docs_6m_after": 316
+  },
+  "agents_2024": {
+   "its_mentions": {
+    "break": "2024-01-01",
+    "n": 5445,
+    "pre_n": 3024,
+    "post_n": 2421,
+    "pre_pos": 103,
+    "post_pos": 800,
+    "t": {
+     "coef": 0.08180842217009553,
+     "se": 0.011281238468824303,
+     "p": 4.1150127480584403e-13,
+     "OR": 1.0852478804790076
+    },
+    "post": {
+     "coef": 0.029179141411698035,
+     "se": 0.20873081775419988,
+     "p": 0.8888234146970808,
+     "OR": 1.0296090235691726
+    },
+    "tpost": {
+     "coef": -0.012650559613432203,
+     "se": 0.012755697563499646,
+     "p": 0.3213158003390465,
+     "OR": 0.9874291223547473
+    },
+    "aic": 3709.93603862125,
+    "deviance": 3701.93603862125,
+    "separation": false
+   },
+   "ai_acts_6m_before": 1,
+   "ai_acts_6m_after": 2,
+   "docs_6m_before": 385,
+   "docs_6m_after": 411
+  }
+ },
+ "nw": {
+  "mentions_ai": {
+   "t": {
+    "coef": 0.0010012575382094165,
+    "p": 0.01337071426331463
+   },
+   "post": {
+    "coef": -0.003284308273402134,
+    "p": 0.8993870608452386
+   },
+   "tpost": {
+    "coef": 0.031137244164264763,
+    "p": 1.6977523357928224e-19
+   }
+  },
+  "ai_act_share": {
+   "t": {
+    "coef": 9.531817596724193e-19,
+    "p": 7.005223015382571e-05
+   },
+   "post": {
+    "coef": -0.0012270483465242786,
+    "p": 0.7259191579209079
+   },
+   "tpost": {
+    "coef": 0.0015201782725651983,
+    "p": 0.0019183058771914117
+   }
+  },
+  "tool_act_share": {
+   "t": {
+    "coef": 0.00012732009909640512,
+    "p": 0.5284806846563614
+   },
+   "post": {
+    "coef": -0.0025620230967315304,
+    "p": 0.2449790978805666
+   },
+   "tpost": {
+    "coef": -0.00017466133767125923,
+    "p": 0.434147929224144
+   }
+  }
+ },
+ "users": {
+  "PRE": {
+   "docs": 2054,
+   "authors": 1415,
+   "docs_per_author_mean": 1.451590106007067,
+   "docs_per_author_median": 1.0,
+   "docs_per_author_max": 38,
+   "authors_with_2plus": 290,
+   "top10_authors_doc_share": 0.06815968841285297,
+   "ai_acts": 0,
+   "ai_docs": 0,
+   "ai_authors": 0,
+   "ai_top_author_acts": 0,
+   "ai_top3_authors_share": 0.0,
+   "tool_acts": 6,
+   "tool_docs": 6,
+   "tool_authors": 6
+  },
+  "POS": {
+   "docs": 3224,
+   "authors": 2406,
+   "docs_per_author_mean": 1.3399833748960932,
+   "docs_per_author_median": 1.0,
+   "docs_per_author_max": 44,
+   "authors_with_2plus": 408,
+   "top10_authors_doc_share": 0.04931761786600496,
+   "ai_acts": 60,
+   "ai_docs": 57,
+   "ai_authors": 55,
+   "ai_top_author_acts": 2,
+   "ai_top3_authors_share": 0.1,
+   "tool_acts": 5,
+   "tool_docs": 5,
+   "tool_authors": 5
+  },
+  "continuing_authors": 184,
+  "continuing_docs": {
+   "PRE": 441,
+   "POS": 452
+  },
+  "continuing_ai_acts_POS": 4
+ },
+ "continuing": {
+  "PRE": {
+   "min_w2": {
+    "V": 280,
+    "E": 306,
+    "strength": {
+     "<SELF>": 647,
+     "<AI>": 0,
+     "<TOOL>": 2
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "learn": {
+      "<SELF>": 0.55,
+      "<AI>": 0.0,
+      "<TOOL>": 0.55
+     },
+     "prototype": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "architect": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "code": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "write": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "craft": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "deploy": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "ship": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "create": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 20,
+     "prototype": 20,
+     "architect": 0,
+     "code": 20,
+     "write": 20,
+     "craft": 0,
+     "deploy": 20,
+     "ship": 0,
+     "create": 20
+    }
+   },
+   "min_w1": {
+    "V": 1353,
+    "E": 2149,
+    "strength": {
+     "<SELF>": 817,
+     "<AI>": 1,
+     "<TOOL>": 13
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.0,
+      "<AI>": 0.05,
+      "<TOOL>": 0.2
+     },
+     "learn": {
+      "<SELF>": 0.2,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "prototype": {
+      "<SELF>": 0.0,
+      "<AI>": 0.05,
+      "<TOOL>": 0.2
+     },
+     "architect": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "code": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "write": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "craft": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "deploy": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "ship": {
+      "<SELF>": 0.0,
+      "<AI>": 0.25,
+      "<TOOL>": 0.0
+     },
+     "create": {
+      "<SELF>": 0.0,
+      "<AI>": 0.05,
+      "<TOOL>": 0.25
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 20,
+     "prototype": 20,
+     "architect": 0,
+     "code": 20,
+     "write": 20,
+     "craft": 0,
+     "deploy": 20,
+     "ship": 20,
+     "create": 20
+    }
+   }
+  },
+  "POS": {
+   "min_w2": {
+    "V": 310,
+    "E": 350,
+    "strength": {
+     "<SELF>": 846,
+     "<AI>": 13,
+     "<TOOL>": 0
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "learn": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "prototype": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "architect": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "code": {
+      "<SELF>": 0.9,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "write": {
+      "<SELF>": 0.9,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "craft": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "deploy": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "ship": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "create": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 20,
+     "prototype": 0,
+     "architect": 0,
+     "code": 20,
+     "write": 20,
+     "craft": 0,
+     "deploy": 0,
+     "ship": 20,
+     "create": 20
+    }
+   },
+   "min_w1": {
+    "V": 1434,
+    "E": 2289,
+    "strength": {
+     "<SELF>": 967,
+     "<AI>": 34,
+     "<TOOL>": 8
+    },
+    "frac": {
+     "build": {
+      "<SELF>": 0.1,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "learn": {
+      "<SELF>": 1.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "prototype": {
+      "<SELF>": 0.85,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "architect": {
+      "<SELF>": 0.0,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "code": {
+      "<SELF>": 0.95,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "write": {
+      "<SELF>": 0.95,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "craft": {
+      "<SELF>": null,
+      "<AI>": null,
+      "<TOOL>": null
+     },
+     "deploy": {
+      "<SELF>": 0.1,
+      "<AI>": 0.0,
+      "<TOOL>": 0.0
+     },
+     "ship": {
+      "<SELF>": 0.7,
+      "<AI>": 0.2,
+      "<TOOL>": 0.0
+     },
+     "create": {
+      "<SELF>": 0.0,
+      "<AI>": 0.05,
+      "<TOOL>": 0.0
+     }
+    },
+    "present": {
+     "build": 20,
+     "learn": 20,
+     "prototype": 20,
+     "architect": 20,
+     "code": 20,
+     "write": 20,
+     "craft": 0,
+     "deploy": 20,
+     "ship": 20,
+     "create": 20
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,368 @@
+{
+  "n_total": 156,
+  "n_main": 130,
+  "strata": {
+    "E3": 10,
+    "R2": 20,
+    "R1": 110,
+    "E1": 9,
+    "E2": 7
+  },
+  "tone_rule_rows": [
+    51,
+    71,
+    72,
+    77,
+    125,
+    126,
+    127,
+    129,
+    134,
+    140,
+    141,
+    143,
+    144,
+    146,
+    156
+  ],
+  "labels": {
+    "builds_own": {
+      "main": {
+        "n": 129,
+        "kappa": 0.7726872246696034,
+        "ci95": [
+          0.6535750251762337,
+          0.8823708206686931
+        ],
+        "agreement": 0.9069767441860465,
+        "confusion_human_model": {
+          "no|no": 31,
+          "no|yes": 5,
+          "yes|no": 7,
+          "yes|yes": 86
+        },
+        "human_yes": 93,
+        "model_yes": 91,
+        "both_yes": 86,
+        "model_precision": 0.945054945054945,
+        "model_recall": 0.9247311827956989
+      },
+      "conservative": {
+        "n": 130,
+        "kappa": 0.756413952147593,
+        "ci95": [
+          0.6188925081433226,
+          0.8709219858156028
+        ],
+        "agreement": 0.9,
+        "confusion_human_model": {
+          "no|no": 31,
+          "no|yes": 6,
+          "yes|no": 7,
+          "yes|yes": 86
+        }
+      },
+      "human_unclear": 1,
+      "model_on_human_unclear": {
+        "yes": 1
+      }
+    },
+    "ai_used_own_work": {
+      "main": {
+        "n": 119,
+        "kappa": 0.5187382043677541,
+        "ci95": [
+          0.3763262175635946,
+          0.6568721680626115
+        ],
+        "agreement": 0.7478991596638656,
+        "confusion_human_model": {
+          "no|no": 44,
+          "no|yes": 2,
+          "yes|no": 28,
+          "yes|yes": 45
+        },
+        "human_yes": 73,
+        "model_yes": 47,
+        "both_yes": 45,
+        "model_precision": 0.9574468085106383,
+        "model_recall": 0.6164383561643836
+      },
+      "conservative": {
+        "n": 130,
+        "kappa": 0.5063291139240507,
+        "ci95": [
+          0.3649170643035673,
+          0.6377148165350673
+        ],
+        "agreement": 0.7461538461538462,
+        "confusion_human_model": {
+          "no|no": 52,
+          "no|yes": 5,
+          "yes|no": 28,
+          "yes|yes": 45
+        }
+      },
+      "human_unclear": 11,
+      "model_on_human_unclear": {
+        "yes": 3,
+        "no": 8
+      }
+    },
+    "exec_ai": {
+      "main": {
+        "n": 77,
+        "kappa": 0.4577464788732395,
+        "ci95": [
+          0.2383419689119172,
+          0.6479071403447064
+        ],
+        "agreement": 0.7662337662337663,
+        "confusion_human_model": {
+          "no|no": 45,
+          "no|yes": 3,
+          "yes|no": 15,
+          "yes|yes": 14
+        },
+        "human_yes": 29,
+        "model_yes": 17,
+        "both_yes": 14,
+        "model_precision": 0.8235294117647058,
+        "model_recall": 0.4827586206896552
+      },
+      "conservative": {
+        "n": 130,
+        "kappa": 0.3068977007664112,
+        "ci95": [
+          0.117247623358986,
+          0.4891944990176817
+        ],
+        "agreement": 0.7538461538461538,
+        "confusion_human_model": {
+          "no|no": 84,
+          "no|yes": 17,
+          "yes|no": 15,
+          "yes|yes": 14
+        }
+      },
+      "human_unclear": 53,
+      "model_on_human_unclear": {
+        "no": 39,
+        "yes": 14
+      }
+    },
+    "concep_ai": {
+      "main": {
+        "n": 70,
+        "kappa": -0.019417475728155595,
+        "ci95": [
+          -0.042553191489361035,
+          0.0
+        ],
+        "agreement": 0.9571428571428572,
+        "confusion_human_model": {
+          "no|no": 67,
+          "no|yes": 2,
+          "yes|no": 1
+        },
+        "human_yes": 1,
+        "model_yes": 2,
+        "both_yes": 0,
+        "model_precision": 0.0,
+        "model_recall": 0.0
+      },
+      "conservative": {
+        "n": 130,
+        "kappa": -0.012461059190030752,
+        "ci95": [
+          -0.02970297029703062,
+          0.0
+        ],
+        "agreement": 0.9615384615384616,
+        "confusion_human_model": {
+          "no|no": 125,
+          "no|yes": 4,
+          "yes|no": 1
+        }
+      },
+      "human_unclear": 60,
+      "model_on_human_unclear": {
+        "no": 58,
+        "yes": 2
+      }
+    },
+    "tool_named": {
+      "main": {
+        "n": 116,
+        "kappa": 0.42266462480857603,
+        "ci95": [
+          0.14201183431952702,
+          0.6639072847682123
+        ],
+        "agreement": 0.8879310344827587,
+        "confusion_human_model": {
+          "no|no": 97,
+          "no|yes": 10,
+          "yes|no": 3,
+          "yes|yes": 6
+        },
+        "human_yes": 9,
+        "model_yes": 16,
+        "both_yes": 6,
+        "model_precision": 0.375,
+        "model_recall": 0.6666666666666666
+      },
+      "conservative": {
+        "n": 130,
+        "kappa": 0.3693147362037598,
+        "ci95": [
+          0.13159652638610564,
+          0.5910112359550563
+        ],
+        "agreement": 0.8769230769230769,
+        "confusion_human_model": {
+          "no|no": 108,
+          "no|yes": 13,
+          "yes|no": 3,
+          "yes|yes": 6
+        }
+      },
+      "human_unclear": 14,
+      "model_on_human_unclear": {
+        "yes": 3,
+        "no": 11
+      }
+    },
+    "ai_tone": {
+      "main": {
+        "n": 130,
+        "kappa": 0.47833065810593894,
+        "ci95": [
+          0.3355555555555556,
+          0.6137390064178749
+        ],
+        "agreement": 0.7307692307692307,
+        "confusion_human_model": {
+          "none|none": 52,
+          "none|plain": 5,
+          "plain|none": 30,
+          "plain|plain": 43
+        }
+      }
+    },
+    "ai_tone_raw": {
+      "main": {
+        "n": 130,
+        "kappa": 0.3770963104935313,
+        "ci95": [
+          0.21538461538461529,
+          0.5304599084998798
+        ],
+        "agreement": 0.6923076923076923,
+        "confusion_human_model": {
+          "none|none": 55,
+          "none|plain": 13,
+          "plain|none": 27,
+          "plain|plain": 35
+        }
+      }
+    },
+    "ai_tone_given_use": {
+      "main": {
+        "n": 45,
+        "kappa": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "agreement": 0.9555555555555556,
+        "confusion_human_model": {
+          "plain|none": 2,
+          "plain|plain": 43
+        }
+      }
+    }
+  },
+  "rare_strata": {
+    "E1": {
+      "label": "ai_tone",
+      "model_value": "hedged",
+      "n_stratum": 9,
+      "n_model_positive_all": 9,
+      "human": {
+        "hedged": 3,
+        "plain": 5,
+        "none": 1
+      }
+    },
+    "E2": {
+      "label": "ai_used_own_work",
+      "model_value": "yes",
+      "n_stratum": 7,
+      "n_model_positive_all": 75,
+      "human": {
+        "yes": 64,
+        "no": 6,
+        "unclear": 5
+      }
+    },
+    "E3": {
+      "label": "concep_ai",
+      "model_value": "yes",
+      "n_stratum": 10,
+      "n_model_positive_all": 15,
+      "human": {
+        "no": 8,
+        "unclear": 5,
+        "yes": 2
+      }
+    }
+  },
+  "prevalence_R1": {
+    "builds_own": {
+      "human_yes": 87,
+      "human_no": 22,
+      "human_unclear": 1,
+      "model_yes": 86,
+      "n": 110
+    },
+    "ai_used_own_work": {
+      "human_yes": 72,
+      "human_no": 29,
+      "human_unclear": 9,
+      "model_yes": 49,
+      "n": 110
+    },
+    "exec_ai": {
+      "human_yes": 29,
+      "human_no": 31,
+      "human_unclear": 50,
+      "model_yes": 30,
+      "n": 110
+    },
+    "concep_ai": {
+      "human_yes": 1,
+      "human_no": 52,
+      "human_unclear": 57,
+      "model_yes": 4,
+      "n": 110
+    },
+    "tool_named": {
+      "human_yes": 9,
+      "human_no": 88,
+      "human_unclear": 13,
+      "model_yes": 18,
+      "n": 110
+    },
+    "ai_tone": {
+      "human": {
+        "plain": 72,
+        "none": 38
+      },
+      "model": {
+        "plain": 47,
+        "none": 63
+      }
+    }
+  }
+}

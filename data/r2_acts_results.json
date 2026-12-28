@@ -1,0 +1,6310 @@
+{
+ "pr3": {
+  "hn_PRE": {
+   "by_class": {
+    "making": {
+     "n": 1288,
+     "agents": {
+      "other": 1065,
+      "<SELF>": 219,
+      "<TOOL>": 4
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 1288,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.29737391952697606
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 10.151790621961016
+     },
+     "self_share_of_attributed": {
+      "k": 219,
+      "n": 223,
+      "pct": 98.20627802690584,
+      "lo": 95.47948097956113,
+      "hi": 99.30031249747304
+     }
+    },
+    "symbolic": {
+     "n": 316,
+     "agents": {
+      "other": 248,
+      "<SELF>": 68
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 316,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.2010945417981902
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 3,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 56.15060804490177
+     },
+     "self_share_of_attributed": {
+      "k": 68,
+      "n": 68,
+      "pct": 100.0,
+      "lo": 94.65268034119508,
+      "hi": 100.0
+     }
+    },
+    "operation": {
+     "n": 102,
+     "agents": {
+      "other": 92,
+      "<SELF>": 9,
+      "<TOOL>": 1
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 102,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 3.629574760774591
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 79.34567085261071
+     },
+     "self_share_of_attributed": {
+      "k": 9,
+      "n": 10,
+      "pct": 90.0,
+      "lo": 59.58436145024278,
+      "hi": 98.21242504842787
+     }
+    },
+    "learning": {
+     "n": 259,
+     "agents": {
+      "other": 204,
+      "<SELF>": 54,
+      "<TOOL>": 1
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 259,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.4615646838247824
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 4,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 48.990002040399915
+     },
+     "self_share_of_attributed": {
+      "k": 54,
+      "n": 55,
+      "pct": 98.18181818181819,
+      "lo": 90.39399953951678,
+      "hi": 99.67833024077471
+     }
+    },
+    "conception": {
+     "n": 501,
+     "agents": {
+      "other": 364,
+      "<SELF>": 137
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 501,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.7609515539131481
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 21.531701192718142
+     },
+     "self_share_of_attributed": {
+      "k": 137,
+      "n": 137,
+      "pct": 100.0,
+      "lo": 97.27239679185695,
+      "hi": 100.0
+     }
+    }
+   },
+   "by_verb": {
+    "architect": {
+     "cls": "making",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "brainstorm": {
+     "cls": "conception",
+     "n": 4,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "build": {
+     "cls": "making",
+     "n": 849,
+     "self": 157,
+     "ai": 0,
+     "tool": 3,
+     "n_ai_docs": 17,
+     "ai_in_ai_docs": 0
+    },
+    "choose": {
+     "cls": "conception",
+     "n": 47,
+     "self": 12,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "code": {
+     "cls": "symbolic",
+     "n": 20,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "come_up": {
+     "cls": "conception",
+     "n": 33,
+     "self": 8,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "configure": {
+     "cls": "operation",
+     "n": 6,
+     "self": 1,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "craft": {
+     "cls": "making",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "create": {
+     "cls": "making",
+     "n": 292,
+     "self": 36,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 14,
+     "ai_in_ai_docs": 0
+    },
+    "debug": {
+     "cls": "symbolic",
+     "n": 8,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "decide": {
+     "cls": "conception",
+     "n": 98,
+     "self": 41,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 0
+    },
+    "define": {
+     "cls": "conception",
+     "n": 24,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "deploy": {
+     "cls": "operation",
+     "n": 32,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "design": {
+     "cls": "symbolic",
+     "n": 49,
+     "self": 5,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "develop": {
+     "cls": "making",
+     "n": 64,
+     "self": 15,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "draw": {
+     "cls": "symbolic",
+     "n": 10,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "engineer": {
+     "cls": "making",
+     "n": 5,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "envision": {
+     "cls": "conception",
+     "n": 7,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "figure_out": {
+     "cls": "conception",
+     "n": 49,
+     "self": 7,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "fix": {
+     "cls": "operation",
+     "n": 36,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "ideate": {
+     "cls": "conception",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "imagine": {
+     "cls": "conception",
+     "n": 50,
+     "self": 25,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "implement": {
+     "cls": "making",
+     "n": 25,
+     "self": 4,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "learn": {
+     "cls": "learning",
+     "n": 259,
+     "self": 54,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 0
+    },
+    "make": {
+     "cls": "making",
+     "n": 46,
+     "self": 6,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "pick": {
+     "cls": "conception",
+     "n": 64,
+     "self": 11,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "pivot": {
+     "cls": "conception",
+     "n": 22,
+     "self": 4,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "plan": {
+     "cls": "conception",
+     "n": 46,
+     "self": 21,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 3,
+     "ai_in_ai_docs": 0
+    },
+    "prioritize": {
+     "cls": "conception",
+     "n": 14,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "program": {
+     "cls": "symbolic",
+     "n": 11,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "prototype": {
+     "cls": "making",
+     "n": 4,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "research": {
+     "cls": "conception",
+     "n": 9,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "ship": {
+     "cls": "operation",
+     "n": 28,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "strategize": {
+     "cls": "conception",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "validate": {
+     "cls": "conception",
+     "n": 32,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "write": {
+     "cls": "symbolic",
+     "n": 218,
+     "self": 59,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    }
+   }
+  },
+  "hn_POS": {
+   "by_class": {
+    "making": {
+     "n": 4010,
+     "agents": {
+      "other": 2670,
+      "<SELF>": 1303,
+      "<AI>": 33,
+      "<TOOL>": 4
+     },
+     "to_ai_all": {
+      "k": 33,
+      "n": 4010,
+      "pct": 0.8229426433915212,
+      "lo": 0.58658399939603,
+      "hi": 1.1534348394141514
+     },
+     "to_ai_in_ai_docs": {
+      "k": 33,
+      "n": 1767,
+      "pct": 1.867572156196944,
+      "lo": 1.332863827300798,
+      "hi": 2.6111139965768424
+     },
+     "self_share_of_attributed": {
+      "k": 1303,
+      "n": 1340,
+      "pct": 97.23880597014926,
+      "lo": 96.21732622754561,
+      "hi": 97.99020537439318
+     }
+    },
+    "symbolic": {
+     "n": 669,
+     "agents": {
+      "other": 564,
+      "<SELF>": 85,
+      "<AI>": 20
+     },
+     "to_ai_all": {
+      "k": 20,
+      "n": 669,
+      "pct": 2.9895366218236172,
+      "lo": 1.9434493236230792,
+      "hi": 4.57243792234982
+     },
+     "to_ai_in_ai_docs": {
+      "k": 20,
+      "n": 330,
+      "pct": 6.0606060606060606,
+      "lo": 3.957190786357196,
+      "hi": 9.175264845295658
+     },
+     "self_share_of_attributed": {
+      "k": 85,
+      "n": 105,
+      "pct": 80.95238095238095,
+      "lo": 72.40221679553136,
+      "hi": 87.31759621714026
+     }
+    },
+    "operation": {
+     "n": 340,
+     "agents": {
+      "other": 291,
+      "<TOOL>": 1,
+      "<SELF>": 45,
+      "<AI>": 3
+     },
+     "to_ai_all": {
+      "k": 3,
+      "n": 340,
+      "pct": 0.8823529411764706,
+      "lo": 0.30051901569739925,
+      "hi": 2.561729182310055
+     },
+     "to_ai_in_ai_docs": {
+      "k": 3,
+      "n": 180,
+      "pct": 1.6666666666666667,
+      "lo": 0.5683983686091316,
+      "hi": 4.784905780179827
+     },
+     "self_share_of_attributed": {
+      "k": 45,
+      "n": 49,
+      "pct": 91.83673469387755,
+      "lo": 80.81061295851387,
+      "hi": 96.77977037582878
+     }
+    },
+    "learning": {
+     "n": 465,
+     "agents": {
+      "other": 343,
+      "<SELF>": 118,
+      "<AI>": 4
+     },
+     "to_ai_all": {
+      "k": 4,
+      "n": 465,
+      "pct": 0.8602150537634409,
+      "lo": 0.3350093905373084,
+      "hi": 2.1907050511845862
+     },
+     "to_ai_in_ai_docs": {
+      "k": 4,
+      "n": 194,
+      "pct": 2.0618556701030926,
+      "lo": 0.8046531964217115,
+      "hi": 5.180741179685235
+     },
+     "self_share_of_attributed": {
+      "k": 118,
+      "n": 122,
+      "pct": 96.72131147540983,
+      "lo": 91.87231424401917,
+      "hi": 98.7177608980642
+     }
+    },
+    "conception": {
+     "n": 863,
+     "agents": {
+      "<SELF>": 272,
+      "other": 585,
+      "<AI>": 5,
+      "<TOOL>": 1
+     },
+     "to_ai_all": {
+      "k": 5,
+      "n": 863,
+      "pct": 0.5793742757821553,
+      "lo": 0.24771678374324974,
+      "hi": 1.3490686035754946
+     },
+     "to_ai_in_ai_docs": {
+      "k": 5,
+      "n": 344,
+      "pct": 1.4534883720930232,
+      "lo": 0.6223900052127961,
+      "hi": 3.3568925187866334
+     },
+     "self_share_of_attributed": {
+      "k": 272,
+      "n": 278,
+      "pct": 97.84172661870504,
+      "lo": 95.37206165130591,
+      "hi": 99.00719251131594
+     }
+    }
+   },
+   "by_verb": {
+    "architect": {
+     "cls": "making",
+     "n": 3,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "brainstorm": {
+     "cls": "conception",
+     "n": 5,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "build": {
+     "cls": "making",
+     "n": 3034,
+     "self": 1096,
+     "ai": 22,
+     "tool": 3,
+     "n_ai_docs": 1369,
+     "ai_in_ai_docs": 22
+    },
+    "choose": {
+     "cls": "conception",
+     "n": 78,
+     "self": 14,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 28,
+     "ai_in_ai_docs": 0
+    },
+    "code": {
+     "cls": "symbolic",
+     "n": 32,
+     "self": 4,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 13,
+     "ai_in_ai_docs": 1
+    },
+    "come_up": {
+     "cls": "conception",
+     "n": 34,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 15,
+     "ai_in_ai_docs": 0
+    },
+    "conceive": {
+     "cls": "conception",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "configure": {
+     "cls": "operation",
+     "n": 17,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 7,
+     "ai_in_ai_docs": 0
+    },
+    "craft": {
+     "cls": "making",
+     "n": 31,
+     "self": 4,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 17,
+     "ai_in_ai_docs": 0
+    },
+    "create": {
+     "cls": "making",
+     "n": 626,
+     "self": 109,
+     "ai": 10,
+     "tool": 0,
+     "n_ai_docs": 252,
+     "ai_in_ai_docs": 10
+    },
+    "debug": {
+     "cls": "symbolic",
+     "n": 20,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 13,
+     "ai_in_ai_docs": 0
+    },
+    "decide": {
+     "cls": "conception",
+     "n": 188,
+     "self": 130,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 80,
+     "ai_in_ai_docs": 1
+    },
+    "define": {
+     "cls": "conception",
+     "n": 37,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 16,
+     "ai_in_ai_docs": 0
+    },
+    "deploy": {
+     "cls": "operation",
+     "n": 80,
+     "self": 7,
+     "ai": 2,
+     "tool": 0,
+     "n_ai_docs": 39,
+     "ai_in_ai_docs": 2
+    },
+    "design": {
+     "cls": "symbolic",
+     "n": 176,
+     "self": 5,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 90,
+     "ai_in_ai_docs": 0
+    },
+    "develop": {
+     "cls": "making",
+     "n": 120,
+     "self": 35,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 55,
+     "ai_in_ai_docs": 1
+    },
+    "draw": {
+     "cls": "symbolic",
+     "n": 17,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 10,
+     "ai_in_ai_docs": 0
+    },
+    "engineer": {
+     "cls": "making",
+     "n": 15,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 7,
+     "ai_in_ai_docs": 0
+    },
+    "envision": {
+     "cls": "conception",
+     "n": 4,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "figure_out": {
+     "cls": "conception",
+     "n": 99,
+     "self": 15,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 38,
+     "ai_in_ai_docs": 0
+    },
+    "fix": {
+     "cls": "operation",
+     "n": 106,
+     "self": 6,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 56,
+     "ai_in_ai_docs": 1
+    },
+    "ideate": {
+     "cls": "conception",
+     "n": 2,
+     "self": 1,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 1
+    },
+    "imagine": {
+     "cls": "conception",
+     "n": 49,
+     "self": 26,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 20,
+     "ai_in_ai_docs": 0
+    },
+    "implement": {
+     "cls": "making",
+     "n": 68,
+     "self": 9,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 27,
+     "ai_in_ai_docs": 0
+    },
+    "learn": {
+     "cls": "learning",
+     "n": 465,
+     "self": 118,
+     "ai": 4,
+     "tool": 0,
+     "n_ai_docs": 194,
+     "ai_in_ai_docs": 4
+    },
+    "make": {
+     "cls": "making",
+     "n": 99,
+     "self": 47,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 30,
+     "ai_in_ai_docs": 0
+    },
+    "pick": {
+     "cls": "conception",
+     "n": 83,
+     "self": 13,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 30,
+     "ai_in_ai_docs": 0
+    },
+    "pivot": {
+     "cls": "conception",
+     "n": 22,
+     "self": 5,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 6,
+     "ai_in_ai_docs": 0
+    },
+    "plan": {
+     "cls": "conception",
+     "n": 93,
+     "self": 40,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 39,
+     "ai_in_ai_docs": 1
+    },
+    "prioritize": {
+     "cls": "conception",
+     "n": 42,
+     "self": 5,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 18,
+     "ai_in_ai_docs": 1
+    },
+    "program": {
+     "cls": "symbolic",
+     "n": 12,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "prototype": {
+     "cls": "making",
+     "n": 14,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 8,
+     "ai_in_ai_docs": 0
+    },
+    "research": {
+     "cls": "conception",
+     "n": 27,
+     "self": 3,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 11,
+     "ai_in_ai_docs": 1
+    },
+    "ship": {
+     "cls": "operation",
+     "n": 137,
+     "self": 32,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 78,
+     "ai_in_ai_docs": 0
+    },
+    "strategize": {
+     "cls": "conception",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "validate": {
+     "cls": "conception",
+     "n": 98,
+     "self": 13,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 34,
+     "ai_in_ai_docs": 0
+    },
+    "write": {
+     "cls": "symbolic",
+     "n": 412,
+     "self": 74,
+     "ai": 19,
+     "tool": 0,
+     "n_ai_docs": 199,
+     "ai_in_ai_docs": 19
+    }
+   },
+   "fisher_conception_vs_symbolic": {
+    "odds": 0.22861356932153393,
+    "p": 0.0017595820354894412
+   }
+  },
+  "hn_EARLY": {
+   "by_class": {
+    "making": {
+     "n": 1630,
+     "agents": {
+      "other": 1222,
+      "<SELF>": 400,
+      "<AI>": 7,
+      "<TOOL>": 1
+     },
+     "to_ai_all": {
+      "k": 7,
+      "n": 1630,
+      "pct": 0.4294478527607362,
+      "lo": 0.20817636389992458,
+      "hi": 0.8838266797243779
+     },
+     "to_ai_in_ai_docs": {
+      "k": 7,
+      "n": 406,
+      "pct": 1.7241379310344827,
+      "lo": 0.8376166256052942,
+      "hi": 3.5156749875447617
+     },
+     "self_share_of_attributed": {
+      "k": 400,
+      "n": 408,
+      "pct": 98.03921568627452,
+      "lo": 96.17904843592918,
+      "hi": 99.00317696335054
+     }
+    },
+    "symbolic": {
+     "n": 275,
+     "agents": {
+      "other": 231,
+      "<SELF>": 43,
+      "<AI>": 1
+     },
+     "to_ai_all": {
+      "k": 1,
+      "n": 275,
+      "pct": 0.36363636363636365,
+      "lo": 0.064217961201392,
+      "hi": 2.0307348722352256
+     },
+     "to_ai_in_ai_docs": {
+      "k": 1,
+      "n": 61,
+      "pct": 1.639344262295082,
+      "lo": 0.2899656114363977,
+      "hi": 8.719065627768062
+     },
+     "self_share_of_attributed": {
+      "k": 43,
+      "n": 44,
+      "pct": 97.72727272727273,
+      "lo": 88.19202086846235,
+      "hi": 99.59768516143629
+     }
+    },
+    "operation": {
+     "n": 75,
+     "agents": {
+      "other": 66,
+      "<TOOL>": 1,
+      "<SELF>": 8
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 75,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 4.872554590470005
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 15,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 20.388926630434785
+     },
+     "self_share_of_attributed": {
+      "k": 8,
+      "n": 9,
+      "pct": 88.88888888888889,
+      "lo": 56.49937852319399,
+      "hi": 98.01096286728695
+     }
+    },
+    "learning": {
+     "n": 223,
+     "agents": {
+      "other": 166,
+      "<SELF>": 57
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 223,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.6935165331226723
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 53,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 6.758430445307662
+     },
+     "self_share_of_attributed": {
+      "k": 57,
+      "n": 57,
+      "pct": 100.0,
+      "lo": 93.6858991216536,
+      "hi": 99.99999999999999
+     }
+    },
+    "conception": {
+     "n": 417,
+     "agents": {
+      "<SELF>": 147,
+      "other": 270
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 417,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.912837514162098
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 96,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 3.8476947484815947
+     },
+     "self_share_of_attributed": {
+      "k": 147,
+      "n": 147,
+      "pct": 100.0,
+      "lo": 97.45322245322244,
+      "hi": 99.99999999999999
+     }
+    }
+   },
+   "by_verb": {
+    "architect": {
+     "cls": "making",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "brainstorm": {
+     "cls": "conception",
+     "n": 3,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 3,
+     "ai_in_ai_docs": 0
+    },
+    "build": {
+     "cls": "making",
+     "n": 1091,
+     "self": 277,
+     "ai": 5,
+     "tool": 0,
+     "n_ai_docs": 260,
+     "ai_in_ai_docs": 5
+    },
+    "choose": {
+     "cls": "conception",
+     "n": 44,
+     "self": 9,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 11,
+     "ai_in_ai_docs": 0
+    },
+    "code": {
+     "cls": "symbolic",
+     "n": 15,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "come_up": {
+     "cls": "conception",
+     "n": 21,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 7,
+     "ai_in_ai_docs": 0
+    },
+    "conceive": {
+     "cls": "conception",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "configure": {
+     "cls": "operation",
+     "n": 6,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "craft": {
+     "cls": "making",
+     "n": 23,
+     "self": 4,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 11,
+     "ai_in_ai_docs": 0
+    },
+    "create": {
+     "cls": "making",
+     "n": 332,
+     "self": 69,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 82,
+     "ai_in_ai_docs": 1
+    },
+    "debug": {
+     "cls": "symbolic",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "decide": {
+     "cls": "conception",
+     "n": 101,
+     "self": 72,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 28,
+     "ai_in_ai_docs": 0
+    },
+    "define": {
+     "cls": "conception",
+     "n": 14,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "deploy": {
+     "cls": "operation",
+     "n": 21,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "design": {
+     "cls": "symbolic",
+     "n": 70,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 25,
+     "ai_in_ai_docs": 0
+    },
+    "develop": {
+     "cls": "making",
+     "n": 77,
+     "self": 23,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 26,
+     "ai_in_ai_docs": 1
+    },
+    "draw": {
+     "cls": "symbolic",
+     "n": 9,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 0
+    },
+    "engineer": {
+     "cls": "making",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "envision": {
+     "cls": "conception",
+     "n": 3,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "figure_out": {
+     "cls": "conception",
+     "n": 40,
+     "self": 5,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 11,
+     "ai_in_ai_docs": 0
+    },
+    "fix": {
+     "cls": "operation",
+     "n": 19,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "ideate": {
+     "cls": "conception",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "imagine": {
+     "cls": "conception",
+     "n": 25,
+     "self": 14,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 9,
+     "ai_in_ai_docs": 0
+    },
+    "implement": {
+     "cls": "making",
+     "n": 34,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "learn": {
+     "cls": "learning",
+     "n": 223,
+     "self": 57,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 53,
+     "ai_in_ai_docs": 0
+    },
+    "make": {
+     "cls": "making",
+     "n": 61,
+     "self": 23,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 18,
+     "ai_in_ai_docs": 0
+    },
+    "pick": {
+     "cls": "conception",
+     "n": 47,
+     "self": 10,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 7,
+     "ai_in_ai_docs": 0
+    },
+    "pivot": {
+     "cls": "conception",
+     "n": 12,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "plan": {
+     "cls": "conception",
+     "n": 47,
+     "self": 24,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 8,
+     "ai_in_ai_docs": 0
+    },
+    "prioritize": {
+     "cls": "conception",
+     "n": 10,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "program": {
+     "cls": "symbolic",
+     "n": 6,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "prototype": {
+     "cls": "making",
+     "n": 9,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 0
+    },
+    "research": {
+     "cls": "conception",
+     "n": 9,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "ship": {
+     "cls": "operation",
+     "n": 29,
+     "self": 3,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 7,
+     "ai_in_ai_docs": 0
+    },
+    "strategize": {
+     "cls": "conception",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "validate": {
+     "cls": "conception",
+     "n": 38,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "write": {
+     "cls": "symbolic",
+     "n": 174,
+     "self": 40,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 29,
+     "ai_in_ai_docs": 1
+    }
+   }
+  },
+  "hn_LATE": {
+   "by_class": {
+    "making": {
+     "n": 2380,
+     "agents": {
+      "<SELF>": 903,
+      "other": 1448,
+      "<AI>": 26,
+      "<TOOL>": 3
+     },
+     "to_ai_all": {
+      "k": 26,
+      "n": 2380,
+      "pct": 1.0924369747899159,
+      "lo": 0.746591674272557,
+      "hi": 1.595912961941527
+     },
+     "to_ai_in_ai_docs": {
+      "k": 26,
+      "n": 1361,
+      "pct": 1.9103600293901544,
+      "lo": 1.306964421136476,
+      "hi": 2.784470072067717
+     },
+     "self_share_of_attributed": {
+      "k": 903,
+      "n": 932,
+      "pct": 96.88841201716738,
+      "lo": 95.56695493647955,
+      "hi": 97.82491821812268
+     }
+    },
+    "symbolic": {
+     "n": 394,
+     "agents": {
+      "other": 333,
+      "<SELF>": 42,
+      "<AI>": 19
+     },
+     "to_ai_all": {
+      "k": 19,
+      "n": 394,
+      "pct": 4.822335025380711,
+      "lo": 3.1086332537361776,
+      "hi": 7.4085172906010675
+     },
+     "to_ai_in_ai_docs": {
+      "k": 19,
+      "n": 269,
+      "pct": 7.063197026022305,
+      "lo": 4.56806772146887,
+      "hi": 10.767423640552172
+     },
+     "self_share_of_attributed": {
+      "k": 42,
+      "n": 61,
+      "pct": 68.85245901639344,
+      "lo": 56.40832930215206,
+      "hi": 79.06272631646316
+     }
+    },
+    "operation": {
+     "n": 265,
+     "agents": {
+      "other": 225,
+      "<SELF>": 37,
+      "<AI>": 3
+     },
+     "to_ai_all": {
+      "k": 3,
+      "n": 265,
+      "pct": 1.1320754716981132,
+      "lo": 0.3857337463364249,
+      "hi": 3.27500923391663
+     },
+     "to_ai_in_ai_docs": {
+      "k": 3,
+      "n": 165,
+      "pct": 1.8181818181818181,
+      "lo": 0.6202298221943011,
+      "hi": 5.208665426370033
+     },
+     "self_share_of_attributed": {
+      "k": 37,
+      "n": 40,
+      "pct": 92.5,
+      "lo": 80.13546984090249,
+      "hi": 97.41644432281419
+     }
+    },
+    "learning": {
+     "n": 242,
+     "agents": {
+      "<SELF>": 61,
+      "other": 177,
+      "<AI>": 4
+     },
+     "to_ai_all": {
+      "k": 4,
+      "n": 242,
+      "pct": 1.6528925619834711,
+      "lo": 0.644596454774005,
+      "hi": 4.172163605362278
+     },
+     "to_ai_in_ai_docs": {
+      "k": 4,
+      "n": 141,
+      "pct": 2.8368794326241136,
+      "lo": 1.1086016785375556,
+      "hi": 7.066950096643055
+     },
+     "self_share_of_attributed": {
+      "k": 61,
+      "n": 65,
+      "pct": 93.84615384615384,
+      "lo": 85.2176391786862,
+      "hi": 97.58113365634377
+     }
+    },
+    "conception": {
+     "n": 446,
+     "agents": {
+      "<SELF>": 125,
+      "other": 315,
+      "<AI>": 5,
+      "<TOOL>": 1
+     },
+     "to_ai_all": {
+      "k": 5,
+      "n": 446,
+      "pct": 1.1210762331838564,
+      "lo": 0.4797740700613394,
+      "hi": 2.5972201430127733
+     },
+     "to_ai_in_ai_docs": {
+      "k": 5,
+      "n": 248,
+      "pct": 2.0161290322580645,
+      "lo": 0.8641570420160681,
+      "hi": 4.6319960955116475
+     },
+     "self_share_of_attributed": {
+      "k": 125,
+      "n": 131,
+      "pct": 95.41984732824427,
+      "lo": 90.36745643503939,
+      "hi": 97.88424037069416
+     }
+    }
+   },
+   "by_verb": {
+    "architect": {
+     "cls": "making",
+     "n": 2,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "brainstorm": {
+     "cls": "conception",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "build": {
+     "cls": "making",
+     "n": 1943,
+     "self": 819,
+     "ai": 17,
+     "tool": 3,
+     "n_ai_docs": 1109,
+     "ai_in_ai_docs": 17
+    },
+    "choose": {
+     "cls": "conception",
+     "n": 34,
+     "self": 5,
+     "ai": 0,
+     "tool": 1,
+     "n_ai_docs": 17,
+     "ai_in_ai_docs": 0
+    },
+    "code": {
+     "cls": "symbolic",
+     "n": 17,
+     "self": 3,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 11,
+     "ai_in_ai_docs": 1
+    },
+    "come_up": {
+     "cls": "conception",
+     "n": 13,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 8,
+     "ai_in_ai_docs": 0
+    },
+    "configure": {
+     "cls": "operation",
+     "n": 11,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 6,
+     "ai_in_ai_docs": 0
+    },
+    "craft": {
+     "cls": "making",
+     "n": 8,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 6,
+     "ai_in_ai_docs": 0
+    },
+    "create": {
+     "cls": "making",
+     "n": 294,
+     "self": 40,
+     "ai": 9,
+     "tool": 0,
+     "n_ai_docs": 170,
+     "ai_in_ai_docs": 9
+    },
+    "debug": {
+     "cls": "symbolic",
+     "n": 19,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 13,
+     "ai_in_ai_docs": 0
+    },
+    "decide": {
+     "cls": "conception",
+     "n": 87,
+     "self": 58,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 52,
+     "ai_in_ai_docs": 1
+    },
+    "define": {
+     "cls": "conception",
+     "n": 23,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 15,
+     "ai_in_ai_docs": 0
+    },
+    "deploy": {
+     "cls": "operation",
+     "n": 59,
+     "self": 5,
+     "ai": 2,
+     "tool": 0,
+     "n_ai_docs": 34,
+     "ai_in_ai_docs": 2
+    },
+    "design": {
+     "cls": "symbolic",
+     "n": 106,
+     "self": 4,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 65,
+     "ai_in_ai_docs": 0
+    },
+    "develop": {
+     "cls": "making",
+     "n": 43,
+     "self": 12,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 29,
+     "ai_in_ai_docs": 0
+    },
+    "draw": {
+     "cls": "symbolic",
+     "n": 8,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 6,
+     "ai_in_ai_docs": 0
+    },
+    "engineer": {
+     "cls": "making",
+     "n": 13,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 7,
+     "ai_in_ai_docs": 0
+    },
+    "envision": {
+     "cls": "conception",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "figure_out": {
+     "cls": "conception",
+     "n": 59,
+     "self": 10,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 27,
+     "ai_in_ai_docs": 0
+    },
+    "fix": {
+     "cls": "operation",
+     "n": 87,
+     "self": 3,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 54,
+     "ai_in_ai_docs": 1
+    },
+    "ideate": {
+     "cls": "conception",
+     "n": 1,
+     "self": 0,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 1
+    },
+    "imagine": {
+     "cls": "conception",
+     "n": 24,
+     "self": 12,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 11,
+     "ai_in_ai_docs": 0
+    },
+    "implement": {
+     "cls": "making",
+     "n": 34,
+     "self": 6,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 22,
+     "ai_in_ai_docs": 0
+    },
+    "learn": {
+     "cls": "learning",
+     "n": 242,
+     "self": 61,
+     "ai": 4,
+     "tool": 0,
+     "n_ai_docs": 141,
+     "ai_in_ai_docs": 4
+    },
+    "make": {
+     "cls": "making",
+     "n": 38,
+     "self": 24,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 12,
+     "ai_in_ai_docs": 0
+    },
+    "pick": {
+     "cls": "conception",
+     "n": 36,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 23,
+     "ai_in_ai_docs": 0
+    },
+    "pivot": {
+     "cls": "conception",
+     "n": 10,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "plan": {
+     "cls": "conception",
+     "n": 46,
+     "self": 16,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 31,
+     "ai_in_ai_docs": 1
+    },
+    "prioritize": {
+     "cls": "conception",
+     "n": 32,
+     "self": 5,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 16,
+     "ai_in_ai_docs": 1
+    },
+    "program": {
+     "cls": "symbolic",
+     "n": 6,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 0
+    },
+    "prototype": {
+     "cls": "making",
+     "n": 5,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 0
+    },
+    "research": {
+     "cls": "conception",
+     "n": 18,
+     "self": 2,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 10,
+     "ai_in_ai_docs": 1
+    },
+    "ship": {
+     "cls": "operation",
+     "n": 108,
+     "self": 29,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 71,
+     "ai_in_ai_docs": 0
+    },
+    "validate": {
+     "cls": "conception",
+     "n": 60,
+     "self": 11,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 29,
+     "ai_in_ai_docs": 0
+    },
+    "write": {
+     "cls": "symbolic",
+     "n": 238,
+     "self": 34,
+     "ai": 18,
+     "tool": 0,
+     "n_ai_docs": 170,
+     "ai_in_ai_docs": 18
+    }
+   }
+  },
+  "reddit_PRE": {
+   "by_class": {
+    "making": {
+     "n": 162,
+     "agents": {
+      "other": 125,
+      "<SELF>": 37
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 162,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 2.3164272414159055
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 6,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 39.03430336530645
+     },
+     "self_share_of_attributed": {
+      "k": 37,
+      "n": 37,
+      "pct": 100.0,
+      "lo": 90.59390425448564,
+      "hi": 100.0
+     }
+    },
+    "symbolic": {
+     "n": 30,
+     "agents": {
+      "other": 22,
+      "<SELF>": 8
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 30,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 11.3517091390478
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 79.34567085261071
+     },
+     "self_share_of_attributed": {
+      "k": 8,
+      "n": 8,
+      "pct": 100.0,
+      "lo": 67.55843804891231,
+      "hi": 100.0
+     }
+    },
+    "operation": {
+     "n": 10,
+     "agents": {
+      "<SELF>": 4,
+      "other": 6
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 27.75401687666166
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 0,
+      "pct": null,
+      "lo": null,
+      "hi": null
+     },
+     "self_share_of_attributed": {
+      "k": 4,
+      "n": 4,
+      "pct": 100.0,
+      "lo": 51.009997959600085,
+      "hi": 100.0
+     }
+    },
+    "learning": {
+     "n": 47,
+     "agents": {
+      "other": 35,
+      "<SELF>": 12
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 47,
+      "pct": 0.0,
+      "lo": 6.938893903907228e-16,
+      "hi": 7.55601711983887
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 0,
+      "pct": null,
+      "lo": null,
+      "hi": null
+     },
+     "self_share_of_attributed": {
+      "k": 12,
+      "n": 12,
+      "pct": 100.0,
+      "lo": 75.74992425007574,
+      "hi": 100.0
+     }
+    },
+    "conception": {
+     "n": 36,
+     "agents": {
+      "other": 21,
+      "<SELF>": 15
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 36,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 9.642183044857635
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 0,
+      "pct": null,
+      "lo": null,
+      "hi": null
+     },
+     "self_share_of_attributed": {
+      "k": 15,
+      "n": 15,
+      "pct": 100.0,
+      "lo": 79.6110733695652,
+      "hi": 100.0
+     }
+    }
+   },
+   "by_verb": {
+    "brainstorm": {
+     "cls": "conception",
+     "n": 2,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "build": {
+     "cls": "making",
+     "n": 120,
+     "self": 26,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 6,
+     "ai_in_ai_docs": 0
+    },
+    "choose": {
+     "cls": "conception",
+     "n": 4,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "code": {
+     "cls": "symbolic",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "come_up": {
+     "cls": "conception",
+     "n": 3,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "craft": {
+     "cls": "making",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "create": {
+     "cls": "making",
+     "n": 27,
+     "self": 7,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "decide": {
+     "cls": "conception",
+     "n": 14,
+     "self": 7,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "define": {
+     "cls": "conception",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "deploy": {
+     "cls": "operation",
+     "n": 3,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "design": {
+     "cls": "symbolic",
+     "n": 5,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "develop": {
+     "cls": "making",
+     "n": 5,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "engineer": {
+     "cls": "making",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "figure_out": {
+     "cls": "conception",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "fix": {
+     "cls": "operation",
+     "n": 3,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "imagine": {
+     "cls": "conception",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "implement": {
+     "cls": "making",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "learn": {
+     "cls": "learning",
+     "n": 47,
+     "self": 12,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "make": {
+     "cls": "making",
+     "n": 6,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "pick": {
+     "cls": "conception",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "pivot": {
+     "cls": "conception",
+     "n": 2,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "plan": {
+     "cls": "conception",
+     "n": 2,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "research": {
+     "cls": "conception",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "ship": {
+     "cls": "operation",
+     "n": 4,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "validate": {
+     "cls": "conception",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "write": {
+     "cls": "symbolic",
+     "n": 23,
+     "self": 7,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    }
+   }
+  },
+  "reddit_POS": {
+   "by_class": {
+    "making": {
+     "n": 2133,
+     "agents": {
+      "<SELF>": 551,
+      "other": 1573,
+      "<AI>": 9
+     },
+     "to_ai_all": {
+      "k": 9,
+      "n": 2133,
+      "pct": 0.4219409282700422,
+      "lo": 0.22214202657436882,
+      "hi": 0.8000020574794046
+     },
+     "to_ai_in_ai_docs": {
+      "k": 9,
+      "n": 554,
+      "pct": 1.6245487364620939,
+      "lo": 0.8569795999382649,
+      "hi": 3.0583970948080568
+     },
+     "self_share_of_attributed": {
+      "k": 551,
+      "n": 560,
+      "pct": 98.39285714285714,
+      "lo": 96.97406127625267,
+      "hi": 99.15222667412203
+     }
+    },
+    "symbolic": {
+     "n": 321,
+     "agents": {
+      "other": 244,
+      "<SELF>": 68,
+      "<AI>": 9
+     },
+     "to_ai_all": {
+      "k": 9,
+      "n": 321,
+      "pct": 2.803738317757009,
+      "lo": 1.4819154778298347,
+      "hi": 5.241853891610533
+     },
+     "to_ai_in_ai_docs": {
+      "k": 9,
+      "n": 110,
+      "pct": 8.181818181818182,
+      "lo": 4.364015135431728,
+      "hi": 14.821941492022559
+     },
+     "self_share_of_attributed": {
+      "k": 68,
+      "n": 77,
+      "pct": 88.31168831168831,
+      "lo": 79.25471803683823,
+      "hi": 93.72750893541368
+     }
+    },
+    "operation": {
+     "n": 103,
+     "agents": {
+      "other": 88,
+      "<SELF>": 15
+     },
+     "to_ai_all": {
+      "k": 0,
+      "n": 103,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 3.5956032107343954
+     },
+     "to_ai_in_ai_docs": {
+      "k": 0,
+      "n": 28,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 12.064720365810762
+     },
+     "self_share_of_attributed": {
+      "k": 15,
+      "n": 15,
+      "pct": 100.0,
+      "lo": 79.6110733695652,
+      "hi": 100.0
+     }
+    },
+    "learning": {
+     "n": 318,
+     "agents": {
+      "other": 228,
+      "<SELF>": 89,
+      "<AI>": 1
+     },
+     "to_ai_all": {
+      "k": 1,
+      "n": 318,
+      "pct": 0.31446540880503143,
+      "lo": 0.05553102238291183,
+      "hi": 1.7595233397629386
+     },
+     "to_ai_in_ai_docs": {
+      "k": 1,
+      "n": 93,
+      "pct": 1.075268817204301,
+      "lo": 0.1900593097955601,
+      "hi": 5.8420591186484145
+     },
+     "self_share_of_attributed": {
+      "k": 89,
+      "n": 90,
+      "pct": 98.88888888888889,
+      "lo": 93.97144555232022,
+      "hi": 99.80359664644875
+     }
+    },
+    "conception": {
+     "n": 569,
+     "agents": {
+      "<SELF>": 200,
+      "other": 365,
+      "<AI>": 4
+     },
+     "to_ai_all": {
+      "k": 4,
+      "n": 569,
+      "pct": 0.70298769771529,
+      "lo": 0.2737034682955483,
+      "hi": 1.7934648379168496
+     },
+     "to_ai_in_ai_docs": {
+      "k": 4,
+      "n": 146,
+      "pct": 2.73972602739726,
+      "lo": 1.0704549974353545,
+      "hi": 6.832290301600426
+     },
+     "self_share_of_attributed": {
+      "k": 200,
+      "n": 204,
+      "pct": 98.03921568627452,
+      "lo": 95.06765981240652,
+      "hi": 99.23492446331113
+     }
+    }
+   },
+   "by_verb": {
+    "brainstorm": {
+     "cls": "conception",
+     "n": 13,
+     "self": 2,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 1
+    },
+    "build": {
+     "cls": "making",
+     "n": 1416,
+     "self": 392,
+     "ai": 4,
+     "tool": 0,
+     "n_ai_docs": 369,
+     "ai_in_ai_docs": 4
+    },
+    "choose": {
+     "cls": "conception",
+     "n": 45,
+     "self": 11,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 12,
+     "ai_in_ai_docs": 1
+    },
+    "code": {
+     "cls": "symbolic",
+     "n": 23,
+     "self": 3,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "come_up": {
+     "cls": "conception",
+     "n": 38,
+     "self": 12,
+     "ai": 2,
+     "tool": 0,
+     "n_ai_docs": 12,
+     "ai_in_ai_docs": 2
+    },
+    "configure": {
+     "cls": "operation",
+     "n": 4,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "craft": {
+     "cls": "making",
+     "n": 28,
+     "self": 6,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 8,
+     "ai_in_ai_docs": 0
+    },
+    "create": {
+     "cls": "making",
+     "n": 511,
+     "self": 97,
+     "ai": 4,
+     "tool": 0,
+     "n_ai_docs": 137,
+     "ai_in_ai_docs": 4
+    },
+    "debug": {
+     "cls": "symbolic",
+     "n": 1,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "decide": {
+     "cls": "conception",
+     "n": 135,
+     "self": 95,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 32,
+     "ai_in_ai_docs": 0
+    },
+    "define": {
+     "cls": "conception",
+     "n": 7,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 4,
+     "ai_in_ai_docs": 0
+    },
+    "deploy": {
+     "cls": "operation",
+     "n": 27,
+     "self": 5,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 9,
+     "ai_in_ai_docs": 0
+    },
+    "design": {
+     "cls": "symbolic",
+     "n": 127,
+     "self": 8,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 42,
+     "ai_in_ai_docs": 1
+    },
+    "develop": {
+     "cls": "making",
+     "n": 105,
+     "self": 31,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 24,
+     "ai_in_ai_docs": 1
+    },
+    "draw": {
+     "cls": "symbolic",
+     "n": 11,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 2,
+     "ai_in_ai_docs": 0
+    },
+    "envision": {
+     "cls": "conception",
+     "n": 2,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "figure_out": {
+     "cls": "conception",
+     "n": 39,
+     "self": 5,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 14,
+     "ai_in_ai_docs": 0
+    },
+    "fix": {
+     "cls": "operation",
+     "n": 28,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 8,
+     "ai_in_ai_docs": 0
+    },
+    "ideate": {
+     "cls": "conception",
+     "n": 1,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "imagine": {
+     "cls": "conception",
+     "n": 26,
+     "self": 9,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 8,
+     "ai_in_ai_docs": 0
+    },
+    "implement": {
+     "cls": "making",
+     "n": 30,
+     "self": 7,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "learn": {
+     "cls": "learning",
+     "n": 318,
+     "self": 89,
+     "ai": 1,
+     "tool": 0,
+     "n_ai_docs": 93,
+     "ai_in_ai_docs": 1
+    },
+    "make": {
+     "cls": "making",
+     "n": 36,
+     "self": 17,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 10,
+     "ai_in_ai_docs": 0
+    },
+    "pick": {
+     "cls": "conception",
+     "n": 28,
+     "self": 4,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 7,
+     "ai_in_ai_docs": 0
+    },
+    "pivot": {
+     "cls": "conception",
+     "n": 13,
+     "self": 2,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 3,
+     "ai_in_ai_docs": 0
+    },
+    "plan": {
+     "cls": "conception",
+     "n": 64,
+     "self": 36,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 10,
+     "ai_in_ai_docs": 0
+    },
+    "prioritize": {
+     "cls": "conception",
+     "n": 26,
+     "self": 8,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 5,
+     "ai_in_ai_docs": 0
+    },
+    "program": {
+     "cls": "symbolic",
+     "n": 2,
+     "self": 0,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "prototype": {
+     "cls": "making",
+     "n": 7,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 1,
+     "ai_in_ai_docs": 0
+    },
+    "research": {
+     "cls": "conception",
+     "n": 16,
+     "self": 5,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 8,
+     "ai_in_ai_docs": 0
+    },
+    "ship": {
+     "cls": "operation",
+     "n": 44,
+     "self": 8,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 9,
+     "ai_in_ai_docs": 0
+    },
+    "strategize": {
+     "cls": "conception",
+     "n": 2,
+     "self": 1,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 0,
+     "ai_in_ai_docs": 0
+    },
+    "validate": {
+     "cls": "conception",
+     "n": 114,
+     "self": 8,
+     "ai": 0,
+     "tool": 0,
+     "n_ai_docs": 26,
+     "ai_in_ai_docs": 0
+    },
+    "write": {
+     "cls": "symbolic",
+     "n": 157,
+     "self": 55,
+     "ai": 8,
+     "tool": 0,
+     "n_ai_docs": 61,
+     "ai_in_ai_docs": 8
+    }
+   },
+   "fisher_conception_vs_symbolic": {
+    "odds": 0.3161189358372457,
+    "p": 0.08102949606867937
+   }
+  }
+ },
+ "pr4": {
+  "hn": {
+   "n_rows": 5098,
+   "n_authors": 896,
+   "n_pos": 79,
+   "coef": {
+    "const": -5.342782119723958,
+    "inst[<AI>]": 1.3940079182653573,
+    "inst[<GEN>]": 1.0242312488372511,
+    "cls[symbolic]": -0.48306718003141563,
+    "cls[operation]": 0.9037915782888499,
+    "cls[learning]": -0.037357972104962195,
+    "cls[conception]": 0.442891852238897,
+    "inst[<AI>]:cls[symbolic]": 1.7104999450002596,
+    "inst[<AI>]:cls[operation]": -0.8877735611638676,
+    "inst[<AI>]:cls[learning]": 0.2397566188964876,
+    "inst[<AI>]:cls[conception]": -0.6173910351933902,
+    "inst[<GEN>]:cls[symbolic]": -0.29219738741410495,
+    "inst[<GEN>]:cls[operation]": 0.047893560474909946,
+    "inst[<GEN>]:cls[learning]": -0.0376311843706438,
+    "inst[<GEN>]:cls[conception]": -0.015004624361040867,
+    "late": 0.009804518861242145
+   },
+   "derived": {
+    "logodds[<AI>|making]": {
+     "est": -3.9487742014586003,
+     "lo": -4.546300467689901,
+     "hi": -3.504857614266206
+    },
+    "logodds[<AI>|symbolic]": {
+     "est": -2.721341436489756,
+     "lo": -3.4227302673061266,
+     "hi": -2.194516430651108
+    },
+    "logodds[<AI>|operation]": {
+     "est": -3.932756184333618,
+     "lo": -5.804429721105759,
+     "hi": -3.0350433443801546
+    },
+    "logodds[<AI>|learning]": {
+     "est": -3.746375554667075,
+     "lo": -4.940953127988346,
+     "hi": -2.9523360613609184
+    },
+    "logodds[<AI>|conception]": {
+     "est": -4.1232733844130935,
+     "lo": -5.439951539852729,
+     "hi": -3.4520646737639593
+    },
+    "logodds[<GEN>|making]": {
+     "est": -4.318550870886707,
+     "lo": -5.4843594509792535,
+     "hi": -3.507616109388537
+    },
+    "logodds[<GEN>|symbolic]": {
+     "est": -5.093815438332228,
+     "lo": -5.573477189692691,
+     "hi": -4.668512517558211
+    },
+    "logodds[<GEN>|operation]": {
+     "est": -3.3668657321229474,
+     "lo": -4.94455964548312,
+     "hi": -2.2456411037046293
+    },
+    "logodds[<GEN>|learning]": {
+     "est": -4.393540027362312,
+     "lo": -4.93000522367683,
+     "hi": -3.8214268890724674
+    },
+    "logodds[<GEN>|conception]": {
+     "est": -3.8906636430088506,
+     "lo": -5.416971501627943,
+     "hi": -2.7478080387834942
+    },
+    "logodds[<TOOLP>|making]": {
+     "est": -5.342782119723958,
+     "lo": -6.777365893662514,
+     "hi": -4.522684162075892
+    },
+    "logodds[<TOOLP>|symbolic]": {
+     "est": -5.825849299755373,
+     "lo": -6.283635455628063,
+     "hi": -5.405951303374676
+    },
+    "logodds[<TOOLP>|operation]": {
+     "est": -4.438990541435108,
+     "lo": -5.97954334344611,
+     "hi": -3.272317625658933
+    },
+    "logodds[<TOOLP>|learning]": {
+     "est": -5.3801400918289195,
+     "lo": -5.899990066953782,
+     "hi": -4.854953482906121
+    },
+    "logodds[<TOOLP>|conception]": {
+     "est": -4.899890267485061,
+     "lo": -6.389221003127969,
+     "hi": -3.822602815413401
+    },
+    "logOR[<AI> vs <TOOLP>|making]": {
+     "est": 1.3940079182653573,
+     "lo": 0.5860481035343355,
+     "hi": 2.630143788576219
+    },
+    "logOR[<AI> vs <TOOLP>|symbolic]": {
+     "est": 3.104507863265617,
+     "lo": 2.523989571152158,
+     "hi": 3.5441979089147164
+    },
+    "logOR[<AI> vs <TOOLP>|operation]": {
+     "est": 0.5062343571014898,
+     "lo": -1.5159664924598166,
+     "hi": 2.178926951576559
+    },
+    "logOR[<AI> vs <TOOLP>|learning]": {
+     "est": 1.6337645371618446,
+     "lo": 0.4362724213044778,
+     "hi": 2.364594455448057
+    },
+    "logOR[<AI> vs <TOOLP>|conception]": {
+     "est": 0.7766168830719673,
+     "lo": -0.7958315886026761,
+     "hi": 2.4307890164337183
+    },
+    "logOR[<GEN> vs <TOOLP>|making]": {
+     "est": 1.0242312488372507,
+     "lo": 0.014556080600482949,
+     "hi": 2.2839789510085824
+    },
+    "logOR[<GEN> vs <TOOLP>|symbolic]": {
+     "est": 0.7320338614231456,
+     "lo": 0.42069956665031494,
+     "hi": 1.0454424888975749,
+     "not_estimable": true
+    },
+    "logOR[<GEN> vs <TOOLP>|operation]": {
+     "est": 1.0721248093121605,
+     "lo": -0.8972340790607769,
+     "hi": 2.9083956101835136
+    },
+    "logOR[<GEN> vs <TOOLP>|learning]": {
+     "est": 0.9866000644666073,
+     "lo": 0.5719818690156458,
+     "hi": 1.453491937870591,
+     "not_estimable": true
+    },
+    "logOR[<GEN> vs <TOOLP>|conception]": {
+     "est": 1.0092266244762103,
+     "lo": -0.9095740603866382,
+     "hi": 2.8889491511030214
+    },
+    "logOR[symbolic vs making|<AI>]": {
+     "est": 1.2274327649688441,
+     "lo": 0.6079919074515324,
+     "hi": 1.7766934434092283
+    },
+    "logOR[operation vs making|<AI>]": {
+     "est": 0.016018017124982187,
+     "lo": -1.9492795688214242,
+     "hi": 0.8596483416350629
+    },
+    "logOR[learning vs making|<AI>]": {
+     "est": 0.2023986467915253,
+     "lo": -1.058522624701881,
+     "hi": 1.0355303781908192
+    },
+    "logOR[conception vs making|<AI>]": {
+     "est": -0.1744991829544933,
+     "lo": -1.4919752076421289,
+     "hi": 0.5620915007071128
+    },
+    "late": {
+     "est": 0.009804518861242145,
+     "lo": -0.5140993509981862,
+     "hi": 0.5802706772880882
+    }
+   },
+   "cells": {
+    "<AI>|making": {
+     "k": 33,
+     "n": 1767,
+     "pct": 1.867572156196944,
+     "lo": 1.332863827300798,
+     "hi": 2.6111139965768424
+    },
+    "<AI>|symbolic": {
+     "k": 20,
+     "n": 330,
+     "pct": 6.0606060606060606,
+     "lo": 3.957190786357196,
+     "hi": 9.175264845295658
+    },
+    "<AI>|operation": {
+     "k": 3,
+     "n": 180,
+     "pct": 1.6666666666666667,
+     "lo": 0.5683983686091316,
+     "hi": 4.784905780179827
+    },
+    "<AI>|learning": {
+     "k": 4,
+     "n": 194,
+     "pct": 2.0618556701030926,
+     "lo": 0.8046531964217115,
+     "hi": 5.180741179685235
+    },
+    "<AI>|conception": {
+     "k": 5,
+     "n": 344,
+     "pct": 1.4534883720930232,
+     "lo": 0.6223900052127961,
+     "hi": 3.3568925187866334
+    },
+    "<GEN>|making": {
+     "k": 6,
+     "n": 494,
+     "pct": 1.214574898785425,
+     "lo": 0.5577993632017559,
+     "hi": 2.6242569374368405
+    },
+    "<GEN>|symbolic": {
+     "k": 0,
+     "n": 81,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 4.527967412212876
+    },
+    "<GEN>|operation": {
+     "k": 1,
+     "n": 44,
+     "pct": 2.272727272727273,
+     "lo": 0.40231483856370126,
+     "hi": 11.807979131537632
+    },
+    "<GEN>|learning": {
+     "k": 0,
+     "n": 40,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 8.762453925039232
+    },
+    "<GEN>|conception": {
+     "k": 1,
+     "n": 74,
+     "pct": 1.3513513513513513,
+     "lo": 0.23894018749393217,
+     "hi": 7.265530429759565
+    },
+    "<TOOLP>|making": {
+     "k": 4,
+     "n": 944,
+     "pct": 0.423728813559322,
+     "lo": 0.16489685587280384,
+     "hi": 1.0844258157634694
+    },
+    "<TOOLP>|symbolic": {
+     "k": 0,
+     "n": 169,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 2.222613074630181
+    },
+    "<TOOLP>|operation": {
+     "k": 1,
+     "n": 127,
+     "pct": 0.7874015748031497,
+     "lo": 0.13912762312385912,
+     "hi": 4.325507477639201
+    },
+    "<TOOLP>|learning": {
+     "k": 0,
+     "n": 108,
+     "pct": 0.0,
+     "lo": 3.469446951953614e-16,
+     "hi": 3.434857870416731
+    },
+    "<TOOLP>|conception": {
+     "k": 1,
+     "n": 202,
+     "pct": 0.49504950495049505,
+     "lo": 0.08743966113930832,
+     "hi": 2.7504706543654294
+    }
+   },
+   "exact": {
+    "IA x GEN, symbolic": {
+     "a": "20/330",
+     "b": "0/81",
+     "odds": Infinity,
+     "p": 0.018526934547272046
+    },
+    "IA x TOOL-linha, symbolic": {
+     "a": "20/330",
+     "b": "0/169",
+     "odds": Infinity,
+     "p": 0.00036137412954877375
+    },
+    "IA x GEN, making": {
+     "a": "33/1767",
+     "b": "6/494",
+     "odds": 1.5478662053056518,
+     "p": 0.43427300583666884
+    },
+    "IA x TOOL-linha, making": {
+     "a": "33/1767",
+     "b": "4/944",
+     "odds": 4.472318339100346,
+     "p": 0.0014222737059363434
+    },
+    "IA x GEN, conception": {
+     "a": "5/344",
+     "b": "1/74",
+     "odds": 1.0766961651917404,
+     "p": 1.0
+    },
+    "IA x TOOL-linha, conception": {
+     "a": "5/344",
+     "b": "1/202",
+     "odds": 2.9646017699115044,
+     "p": 0.4205735148250069
+    },
+    "IA: simbolica x fazer generico": {
+     "a": "20/330",
+     "b": "33/1767",
+     "odds": 3.3900293255131966,
+     "p": 6.777758263457786e-05
+    },
+    "IA: simbolica x concepcao": {
+     "a": "20/330",
+     "b": "5/344",
+     "odds": 4.374193548387097,
+     "p": 0.0017595820354894412
+    },
+    "IA: concepcao x fazer generico": {
+     "a": "5/344",
+     "b": "33/1767",
+     "odds": 0.775006704210244,
+     "p": 0.8241273902338924
+    },
+    "GEN: simbolica x fazer generico": {
+     "a": "0/81",
+     "b": "6/494",
+     "odds": 0.0,
+     "p": 1.0
+    },
+    "IA simbolica, LATE x EARLY": {
+     "a": "19/269",
+     "b": "1/61",
+     "odds": 4.56,
+     "p": 0.14097072531373656
+    }
+   },
+   "ai_by_subperiod": {
+    "EARLY|making": {
+     "k": 7,
+     "n": 406,
+     "pct": 1.7241379310344827,
+     "lo": 0.8376166256052942,
+     "hi": 3.5156749875447617
+    },
+    "EARLY|symbolic": {
+     "k": 1,
+     "n": 61,
+     "pct": 1.639344262295082,
+     "lo": 0.2899656114363977,
+     "hi": 8.719065627768062
+    },
+    "EARLY|operation": {
+     "k": 0,
+     "n": 15,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 20.388926630434785
+    },
+    "EARLY|learning": {
+     "k": 0,
+     "n": 53,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 6.758430445307662
+    },
+    "EARLY|conception": {
+     "k": 0,
+     "n": 96,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 3.8476947484815947
+    },
+    "LATE|making": {
+     "k": 26,
+     "n": 1361,
+     "pct": 1.9103600293901544,
+     "lo": 1.306964421136476,
+     "hi": 2.784470072067717
+    },
+    "LATE|symbolic": {
+     "k": 19,
+     "n": 269,
+     "pct": 7.063197026022305,
+     "lo": 4.56806772146887,
+     "hi": 10.767423640552172
+    },
+    "LATE|operation": {
+     "k": 3,
+     "n": 165,
+     "pct": 1.8181818181818181,
+     "lo": 0.6202298221943011,
+     "hi": 5.208665426370033
+    },
+    "LATE|learning": {
+     "k": 4,
+     "n": 141,
+     "pct": 2.8368794326241136,
+     "lo": 1.1086016785375556,
+     "hi": 7.066950096643055
+    },
+    "LATE|conception": {
+     "k": 5,
+     "n": 248,
+     "pct": 2.0161290322580645,
+     "lo": 0.8641570420160681,
+     "hi": 4.6319960955116475
+    }
+   },
+   "ai_strict_rule": {
+    "making": {
+     "k": 28,
+     "n": 1767,
+     "pct": 1.5846066779852859,
+     "lo": 1.0985847785725071,
+     "hi": 2.2806897991198167
+    },
+    "symbolic": {
+     "k": 20,
+     "n": 330,
+     "pct": 6.0606060606060606,
+     "lo": 3.957190786357196,
+     "hi": 9.175264845295658
+    },
+    "operation": {
+     "k": 1,
+     "n": 180,
+     "pct": 0.5555555555555556,
+     "lo": 0.09813408130013804,
+     "hi": 3.0793839559667266
+    },
+    "learning": {
+     "k": 4,
+     "n": 194,
+     "pct": 2.0618556701030926,
+     "lo": 0.8046531964217115,
+     "hi": 5.180741179685235
+    },
+    "conception": {
+     "k": 5,
+     "n": 344,
+     "pct": 1.4534883720930232,
+     "lo": 0.6223900052127961,
+     "hi": 3.3568925187866334
+    }
+   }
+  },
+  "reddit": {
+   "n_rows": 1940,
+   "n_authors": 303,
+   "n_pos": 26,
+   "coef": {
+    "const": -6.304448802421525,
+    "inst[<AI>]": 2.257621563238241,
+    "inst[<GEN>]": 1.7007082092430275,
+    "cls[symbolic]": 1.7297378239181767,
+    "cls[operation]": 2.2269113585158373,
+    "cls[learning]": 1.9350009499544818,
+    "cls[conception]": 1.5253253093099854,
+    "inst[<AI>]:cls[symbolic]": -0.05167758461023953,
+    "inst[<AI>]:cls[operation]": -2.2231353871670567,
+    "inst[<AI>]:cls[learning]": -1.9918775258921309,
+    "inst[<AI>]:cls[conception]": -0.9318669456144696,
+    "inst[<GEN>]:cls[symbolic]": -1.9217877763364233,
+    "inst[<GEN>]:cls[operation]": -1.336742832041396,
+    "inst[<GEN>]:cls[learning]": -2.1754474432345763,
+    "inst[<GEN>]:cls[conception]": -1.8119338443532418,
+    "late": 1.4583854715287659
+   },
+   "derived": {
+    "logodds[<AI>|making]": {
+     "est": -4.046827239183283,
+     "lo": -4.94587170976272,
+     "hi": -3.5235121556056375
+    },
+    "logodds[<AI>|symbolic]": {
+     "est": -2.3687669998753464,
+     "lo": -3.2009381241815325,
+     "hi": -1.8221052721484732
+    },
+    "logodds[<AI>|operation]": {
+     "est": -4.043051267834503,
+     "lo": -4.488636369731353,
+     "hi": -3.4339872044723156
+    },
+    "logodds[<AI>|learning]": {
+     "est": -4.103703815120932,
+     "lo": -5.417901920818607,
+     "hi": -3.1174441259044006
+    },
+    "logodds[<AI>|conception]": {
+     "est": -3.453368875487768,
+     "lo": -5.611473077933079,
+     "hi": -2.649033411234632
+    },
+    "logodds[<GEN>|making]": {
+     "est": -4.603740593178497,
+     "lo": -6.543983684694748,
+     "hi": -3.875220324445611
+    },
+    "logodds[<GEN>|symbolic]": {
+     "est": -4.795790545596743,
+     "lo": -5.129898714923085,
+     "hi": -4.369447852467042
+    },
+    "logodds[<GEN>|operation]": {
+     "est": -3.7135720667040557,
+     "lo": -4.262679877041315,
+     "hi": -2.833213344063778
+    },
+    "logodds[<GEN>|learning]": {
+     "est": -4.844187086458591,
+     "lo": -5.198497031266257,
+     "hi": -4.290459441148409
+    },
+    "logodds[<GEN>|conception]": {
+     "est": -4.890349128221754,
+     "lo": -5.273254662818499,
+     "hi": -4.343805421853685
+    },
+    "logodds[<TOOLP>|making]": {
+     "est": -6.304448802421525,
+     "lo": -6.535241271012418,
+     "hi": -6.018593214496894
+    },
+    "logodds[<TOOLP>|symbolic]": {
+     "est": -4.574710978503348,
+     "lo": -4.962844630259861,
+     "hi": -4.11004045366661
+    },
+    "logodds[<TOOLP>|operation]": {
+     "est": -4.077537443905687,
+     "lo": -4.533131428114433,
+     "hi": -3.4339872044851485
+    },
+    "logodds[<TOOLP>|learning]": {
+     "est": -4.369447852467043,
+     "lo": -4.779540169423682,
+     "hi": -3.806662489770314
+    },
+    "logodds[<TOOLP>|conception]": {
+     "est": -4.779123493111539,
+     "lo": -5.153291594461887,
+     "hi": -4.317488113536277
+    },
+    "logOR[<AI> vs <TOOLP>|making]": {
+     "est": 2.2576215632382413,
+     "lo": 1.3222414590200133,
+     "hi": 2.7730407584713466
+    },
+    "logOR[<AI> vs <TOOLP>|symbolic]": {
+     "est": 2.2059439786280017,
+     "lo": 1.316137265609052,
+     "hi": 2.819384248062365
+    },
+    "logOR[<AI> vs <TOOLP>|operation]": {
+     "est": 0.03448617607118365,
+     "lo": -0.7193715800405701,
+     "hi": 0.7472144018281113,
+     "not_estimable": true
+    },
+    "logOR[<AI> vs <TOOLP>|learning]": {
+     "est": 0.26574403734611085,
+     "lo": -1.256198145671291,
+     "hi": 1.3240523059777176
+    },
+    "logOR[<AI> vs <TOOLP>|conception]": {
+     "est": 1.3257546176237716,
+     "lo": -0.8902284463416129,
+     "hi": 2.1958332742691256
+    },
+    "logOR[<GEN> vs <TOOLP>|making]": {
+     "est": 1.700708209243028,
+     "lo": -0.2205824119824884,
+     "hi": 2.4369935763964063
+    },
+    "logOR[<GEN> vs <TOOLP>|symbolic]": {
+     "est": -0.22107956709339494,
+     "lo": -0.6690475070451889,
+     "hi": 0.2256719976675599,
+     "not_estimable": true
+    },
+    "logOR[<GEN> vs <TOOLP>|operation]": {
+     "est": 0.36396537720163114,
+     "lo": -0.22768583836428757,
+     "hi": 1.0586069535738822,
+     "not_estimable": true
+    },
+    "logOR[<GEN> vs <TOOLP>|learning]": {
+     "est": -0.4747392339915484,
+     "lo": -1.0312023500259246,
+     "hi": 0.13561012963546004,
+     "not_estimable": true
+    },
+    "logOR[<GEN> vs <TOOLP>|conception]": {
+     "est": -0.11122563511021433,
+     "lo": -0.5848968831573045,
+     "hi": 0.42373168095139346,
+     "not_estimable": true
+    },
+    "logOR[symbolic vs making|<AI>]": {
+     "est": 1.678060239307937,
+     "lo": 0.8586284682937367,
+     "hi": 2.595940818069437
+    },
+    "logOR[operation vs making|<AI>]": {
+     "est": 0.0037759713487801605,
+     "lo": -0.6275134911741229,
+     "hi": 1.0144198687621866
+    },
+    "logOR[learning vs making|<AI>]": {
+     "est": -0.05687657593764861,
+     "lo": -1.599914899392895,
+     "hi": 1.3205787808410117
+    },
+    "logOR[conception vs making|<AI>]": {
+     "est": 0.5934583636955155,
+     "lo": -1.5557529252294942,
+     "hi": 1.8075613247857512
+    },
+    "late": {
+     "est": 1.4583854715287659,
+     "lo": 0.0,
+     "hi": 3.2744456746922057
+    }
+   },
+   "cells": {
+    "<AI>|making": {
+     "k": 9,
+     "n": 554,
+     "pct": 1.6245487364620939,
+     "lo": 0.8569795999382649,
+     "hi": 3.0583970948080568
+    },
+    "<AI>|symbolic": {
+     "k": 9,
+     "n": 110,
+     "pct": 8.181818181818182,
+     "lo": 4.364015135431728,
+     "hi": 14.821941492022559
+    },
+    "<AI>|operation": {
+     "k": 0,
+     "n": 28,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 12.064720365810762
+    },
+    "<AI>|learning": {
+     "k": 1,
+     "n": 93,
+     "pct": 1.075268817204301,
+     "lo": 0.1900593097955601,
+     "hi": 5.8420591186484145
+    },
+    "<AI>|conception": {
+     "k": 4,
+     "n": 146,
+     "pct": 2.73972602739726,
+     "lo": 1.0704549974353545,
+     "hi": 6.832290301600426
+    },
+    "<GEN>|making": {
+     "k": 3,
+     "n": 352,
+     "pct": 0.8522727272727273,
+     "lo": 0.2902593571266378,
+     "hi": 2.475465617131571
+    },
+    "<GEN>|symbolic": {
+     "k": 0,
+     "n": 60,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 6.017393047793289
+    },
+    "<GEN>|operation": {
+     "k": 0,
+     "n": 20,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 16.113012549493323
+    },
+    "<GEN>|learning": {
+     "k": 0,
+     "n": 63,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 5.747319034852547
+    },
+    "<GEN>|conception": {
+     "k": 0,
+     "n": 66,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 5.500446725160935
+    },
+    "<TOOLP>|making": {
+     "k": 0,
+     "n": 273,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 1.3876527227121935
+    },
+    "<TOOLP>|symbolic": {
+     "k": 0,
+     "n": 48,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 7.41026511527422
+    },
+    "<TOOLP>|operation": {
+     "k": 0,
+     "n": 29,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 11.697359446555588
+    },
+    "<TOOLP>|learning": {
+     "k": 0,
+     "n": 39,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 8.966985360023902
+    },
+    "<TOOLP>|conception": {
+     "k": 0,
+     "n": 59,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 6.113147978409207
+    }
+   },
+   "exact": {
+    "IA x GEN, symbolic": {
+     "a": "9/110",
+     "b": "0/60",
+     "odds": Infinity,
+     "p": 0.02753549739974821
+    },
+    "IA x TOOL-linha, symbolic": {
+     "a": "9/110",
+     "b": "0/48",
+     "odds": Infinity,
+     "p": 0.05799658221180164
+    },
+    "IA x GEN, making": {
+     "a": "9/554",
+     "b": "3/352",
+     "odds": 1.9211009174311926,
+     "p": 0.38613279130712763
+    },
+    "IA x TOOL-linha, making": {
+     "a": "9/554",
+     "b": "0/273",
+     "odds": Infinity,
+     "p": 0.03408785120816704
+    },
+    "IA x GEN, conception": {
+     "a": "4/146",
+     "b": "0/66",
+     "odds": Infinity,
+     "p": 0.3125232378092687
+    },
+    "IA x TOOL-linha, conception": {
+     "a": "4/146",
+     "b": "0/59",
+     "odds": Infinity,
+     "p": 0.5804691352512993
+    },
+    "IA: simbolica x fazer generico": {
+     "a": "9/110",
+     "b": "9/554",
+     "odds": 5.396039603960396,
+     "p": 0.0009006037160082956
+    },
+    "IA: simbolica x concepcao": {
+     "a": "9/110",
+     "b": "4/146",
+     "odds": 3.1633663366336635,
+     "p": 0.08102949606867937
+    },
+    "IA: concepcao x fazer generico": {
+     "a": "4/146",
+     "b": "9/554",
+     "odds": 1.705790297339593,
+     "p": 0.4870951284884103
+    },
+    "GEN: simbolica x fazer generico": {
+     "a": "0/60",
+     "b": "3/352",
+     "odds": 0.0,
+     "p": 1.0
+    }
+   },
+   "ai_by_subperiod": {
+    "EARLY|making": {
+     "k": 9,
+     "n": 552,
+     "pct": 1.6304347826086956,
+     "lo": 0.8600929528160136,
+     "hi": 3.0693718443492215
+    },
+    "EARLY|symbolic": {
+     "k": 9,
+     "n": 110,
+     "pct": 8.181818181818182,
+     "lo": 4.364015135431728,
+     "hi": 14.821941492022559
+    },
+    "EARLY|operation": {
+     "k": 0,
+     "n": 28,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 12.064720365810762
+    },
+    "EARLY|learning": {
+     "k": 1,
+     "n": 90,
+     "pct": 1.1111111111111112,
+     "lo": 0.196403353551235,
+     "hi": 6.028554447679775
+    },
+    "EARLY|conception": {
+     "k": 4,
+     "n": 145,
+     "pct": 2.7586206896551726,
+     "lo": 1.0778728538865683,
+     "hi": 6.877967448824501
+    },
+    "LATE|making": {
+     "k": 0,
+     "n": 2,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 65.76280471103807
+    },
+    "LATE|symbolic": {
+     "k": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "LATE|operation": {
+     "k": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "LATE|learning": {
+     "k": 0,
+     "n": 3,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 56.15060804490177
+    },
+    "LATE|conception": {
+     "k": 0,
+     "n": 1,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 79.34567085261071
+    }
+   },
+   "ai_strict_rule": {
+    "making": {
+     "k": 9,
+     "n": 554,
+     "pct": 1.6245487364620939,
+     "lo": 0.8569795999382649,
+     "hi": 3.0583970948080568
+    },
+    "symbolic": {
+     "k": 9,
+     "n": 110,
+     "pct": 8.181818181818182,
+     "lo": 4.364015135431728,
+     "hi": 14.821941492022559
+    },
+    "operation": {
+     "k": 0,
+     "n": 28,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 12.064720365810762
+    },
+    "learning": {
+     "k": 1,
+     "n": 93,
+     "pct": 1.075268817204301,
+     "lo": 0.1900593097955601,
+     "hi": 5.8420591186484145
+    },
+    "conception": {
+     "k": 4,
+     "n": 146,
+     "pct": 2.73972602739726,
+     "lo": 1.0704549974353545,
+     "hi": 6.832290301600426
+    }
+   }
+  }
+ },
+ "pr8": {
+  "hn_2022": {
+   "building_self": {
+    "n": 11,
+    "ai_named": {
+     "k": 1,
+     "n": 11,
+     "pct": 9.090909090909092,
+     "lo": 1.6231752262825971,
+     "hi": 37.73646254862038
+    },
+    "tool_named": {
+     "k": 3,
+     "n": 11,
+     "pct": 27.272727272727273,
+     "lo": 9.745880573921466,
+     "hi": 56.56502930102463
+    },
+    "ai_agent": {
+     "k": 0,
+     "n": 11,
+     "pct": 0.0,
+     "lo": 2.7755575615628914e-15,
+     "hi": 25.88400172488141
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 11,
+     "pct": 0.0,
+     "lo": 2.7755575615628914e-15,
+     "hi": 25.88400172488141
+    },
+    "ai_agent_per_named": {
+     "k": 0,
+     "n": 1,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 79.34567085261071
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 3,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 56.15060804490177
+    },
+    "fisher_ai_vs_tool": {
+     "odds": NaN,
+     "p": 1.0
+    }
+   },
+   "any_act": {
+    "n": 52,
+    "ai_named": {
+     "k": 2,
+     "n": 52,
+     "pct": 3.8461538461538463,
+     "lo": 1.0611488322077554,
+     "hi": 12.981428744365978
+    },
+    "tool_named": {
+     "k": 8,
+     "n": 52,
+     "pct": 15.384615384615385,
+     "lo": 8.007589590882647,
+     "hi": 27.52434359154765
+    },
+    "ai_agent": {
+     "k": 1,
+     "n": 52,
+     "pct": 1.9230769230769231,
+     "lo": 0.3402720409065523,
+     "hi": 10.120746268024423
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 52,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 6.879459041288214
+    },
+    "ai_agent_per_named": {
+     "k": 1,
+     "n": 2,
+     "pct": 50.0,
+     "lo": 9.452865480086615,
+     "hi": 90.54713451991339
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 8,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 32.441561951087685
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.19999999999999998
+    }
+   },
+   "all_docs": {
+    "n": 87,
+    "ai_named": {
+     "k": 4,
+     "n": 87,
+     "pct": 4.597701149425287,
+     "lo": 1.8022396823237183,
+     "hi": 11.233197826482822
+    },
+    "tool_named": {
+     "k": 11,
+     "n": 87,
+     "pct": 12.64367816091954,
+     "lo": 7.208878776350036,
+     "hi": 21.23800018659206
+    },
+    "ai_agent": {
+     "k": 1,
+     "n": 87,
+     "pct": 1.1494252873563218,
+     "lo": 0.20318554244781045,
+     "hi": 6.227348486014921
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 87,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 4.228899535014794
+    },
+    "ai_agent_per_named": {
+     "k": 1,
+     "n": 4,
+     "pct": 25.0,
+     "lo": 4.558606264463622,
+     "hi": 69.93639475573634
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 11,
+     "pct": 0.0,
+     "lo": 2.7755575615628914e-15,
+     "hi": 25.88400172488141
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.26666666666666666
+    }
+   }
+  },
+  "hn_2023": {
+   "building_self": {
+    "n": 119,
+    "ai_named": {
+     "k": 18,
+     "n": 119,
+     "pct": 15.126050420168067,
+     "lo": 9.78721829192941,
+     "hi": 22.646094201558135
+    },
+    "tool_named": {
+     "k": 20,
+     "n": 119,
+     "pct": 16.80672268907563,
+     "lo": 11.15123807876709,
+     "hi": 24.538300318648776
+    },
+    "ai_agent": {
+     "k": 1,
+     "n": 119,
+     "pct": 0.8403361344537815,
+     "lo": 0.14849048183694993,
+     "hi": 4.606901828259955
+    },
+    "tool_agent": {
+     "k": 1,
+     "n": 119,
+     "pct": 0.8403361344537815,
+     "lo": 0.14849048183694993,
+     "hi": 4.606901828259955
+    },
+    "ai_agent_per_named": {
+     "k": 1,
+     "n": 18,
+     "pct": 5.555555555555555,
+     "lo": 0.9874935830924525,
+     "hi": 25.75779980200754
+    },
+    "tool_agent_per_named": {
+     "k": 1,
+     "n": 20,
+     "pct": 5.0,
+     "lo": 0.8881219432873135,
+     "hi": 23.613589351256675
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 1.1176470588235294,
+     "p": 1.0
+    }
+   },
+   "any_act": {
+    "n": 347,
+    "ai_named": {
+     "k": 54,
+     "n": 347,
+     "pct": 15.561959654178674,
+     "lo": 12.127182494573951,
+     "hi": 19.750907218846585
+    },
+    "tool_named": {
+     "k": 52,
+     "n": 347,
+     "pct": 14.985590778097983,
+     "lo": 11.61441964315246,
+     "hi": 19.123554416936198
+    },
+    "ai_agent": {
+     "k": 3,
+     "n": 347,
+     "pct": 0.8645533141210374,
+     "lo": 0.2944478528801817,
+     "hi": 2.510692700577562
+    },
+    "tool_agent": {
+     "k": 2,
+     "n": 347,
+     "pct": 0.5763688760806917,
+     "lo": 0.15820038645166426,
+     "hi": 2.0768823403401413
+    },
+    "ai_agent_per_named": {
+     "k": 3,
+     "n": 54,
+     "pct": 5.555555555555555,
+     "lo": 1.9072922503838907,
+     "hi": 15.107451463482944
+    },
+    "tool_agent_per_named": {
+     "k": 2,
+     "n": 52,
+     "pct": 3.8461538461538463,
+     "lo": 1.0611488322077554,
+     "hi": 12.981428744365978
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 1.4705882352941178,
+     "p": 1.0
+    }
+   },
+   "all_docs": {
+    "n": 716,
+    "ai_named": {
+     "k": 75,
+     "n": 716,
+     "pct": 10.474860335195531,
+     "lo": 8.43877886502466,
+     "hi": 12.932811773804776
+    },
+    "tool_named": {
+     "k": 93,
+     "n": 716,
+     "pct": 12.988826815642458,
+     "lo": 10.722518809413184,
+     "hi": 15.650172071469498
+    },
+    "ai_agent": {
+     "k": 3,
+     "n": 716,
+     "pct": 0.41899441340782123,
+     "lo": 0.14259347024462898,
+     "hi": 1.2245962003717956
+    },
+    "tool_agent": {
+     "k": 2,
+     "n": 716,
+     "pct": 0.27932960893854747,
+     "lo": 0.0766341016118932,
+     "hi": 1.0127166666682397
+    },
+    "ai_agent_per_named": {
+     "k": 3,
+     "n": 75,
+     "pct": 4.0,
+     "lo": 1.3695816001486478,
+     "hi": 11.113168623083757
+    },
+    "tool_agent_per_named": {
+     "k": 2,
+     "n": 93,
+     "pct": 2.150537634408602,
+     "lo": 0.591737577197824,
+     "hi": 7.505609017653975
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 1.8958333333333333,
+     "p": 0.6571189227347671
+    }
+   }
+  },
+  "hn_2024": {
+   "building_self": {
+    "n": 229,
+    "ai_named": {
+     "k": 59,
+     "n": 229,
+     "pct": 25.76419213973799,
+     "lo": 20.532369667079653,
+     "hi": 31.79573665069174
+    },
+    "tool_named": {
+     "k": 41,
+     "n": 229,
+     "pct": 17.903930131004365,
+     "lo": 13.48059698383581,
+     "hi": 23.38635462618577
+    },
+    "ai_agent": {
+     "k": 2,
+     "n": 229,
+     "pct": 0.8733624454148472,
+     "lo": 0.2398301179188987,
+     "hi": 3.1279529586447383
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 229,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 1.6498769979247694
+    },
+    "ai_agent_per_named": {
+     "k": 2,
+     "n": 59,
+     "pct": 3.389830508474576,
+     "lo": 0.9345713033501513,
+     "hi": 11.543786981607585
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 41,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 8.567044886890745
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.5113131313131314
+    }
+   },
+   "any_act": {
+    "n": 497,
+    "ai_named": {
+     "k": 122,
+     "n": 497,
+     "pct": 24.547283702213278,
+     "lo": 20.96829667337735,
+     "hi": 28.51673012950804
+    },
+    "tool_named": {
+     "k": 79,
+     "n": 497,
+     "pct": 15.895372233400403,
+     "lo": 12.944077454214225,
+     "hi": 19.369851740165796
+    },
+    "ai_agent": {
+     "k": 4,
+     "n": 497,
+     "pct": 0.8048289738430584,
+     "lo": 0.313409522931493,
+     "hi": 2.0509308194042877
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 497,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.7670289368934209
+    },
+    "ai_agent_per_named": {
+     "k": 4,
+     "n": 122,
+     "pct": 3.278688524590164,
+     "lo": 1.2822391019358004,
+     "hi": 8.127685755980817
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 79,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 4.637283683559951
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.15585072960157337
+    }
+   },
+   "all_docs": {
+    "n": 860,
+    "ai_named": {
+     "k": 151,
+     "n": 860,
+     "pct": 17.558139534883722,
+     "lo": 15.161128405502055,
+     "hi": 20.243695812271206
+    },
+    "tool_named": {
+     "k": 109,
+     "n": 860,
+     "pct": 12.674418604651162,
+     "lo": 10.615635379420825,
+     "hi": 15.065183881888194
+    },
+    "ai_agent": {
+     "k": 4,
+     "n": 860,
+     "pct": 0.46511627906976744,
+     "lo": 0.18101591200265515,
+     "hi": 1.1897909581457609
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 860,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.44471116000896455
+    },
+    "ai_agent_per_named": {
+     "k": 4,
+     "n": 151,
+     "pct": 2.6490066225165565,
+     "lo": 1.034846284679537,
+     "hi": 6.612710960918545
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 109,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 3.4044182287383373
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.14176691983225329
+    }
+   }
+  },
+  "hn_2025": {
+   "building_self": {
+    "n": 454,
+    "ai_named": {
+     "k": 241,
+     "n": 454,
+     "pct": 53.08370044052864,
+     "lo": 48.48644033397777,
+     "hi": 57.62921189159545
+    },
+    "tool_named": {
+     "k": 134,
+     "n": 454,
+     "pct": 29.515418502202643,
+     "lo": 25.505749111015895,
+     "hi": 33.86884681910492
+    },
+    "ai_agent": {
+     "k": 14,
+     "n": 454,
+     "pct": 3.0837004405286343,
+     "lo": 1.84560870001129,
+     "hi": 5.109111010910565
+    },
+    "tool_agent": {
+     "k": 2,
+     "n": 454,
+     "pct": 0.44052863436123346,
+     "lo": 0.12088955622573758,
+     "hi": 1.5918425327762227
+    },
+    "ai_agent_per_named": {
+     "k": 14,
+     "n": 241,
+     "pct": 5.809128630705394,
+     "lo": 3.491530288168464,
+     "hi": 9.513449257791047
+    },
+    "tool_agent_per_named": {
+     "k": 2,
+     "n": 134,
+     "pct": 1.492537313432836,
+     "lo": 0.4102578410135577,
+     "hi": 5.278590808450755
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 4.070484581497797,
+     "p": 0.060716552084643785
+    }
+   },
+   "any_act": {
+    "n": 759,
+    "ai_named": {
+     "k": 361,
+     "n": 759,
+     "pct": 47.56258234519104,
+     "lo": 44.03084765390608,
+     "hi": 51.11886625786799
+    },
+    "tool_named": {
+     "k": 186,
+     "n": 759,
+     "pct": 24.50592885375494,
+     "lo": 21.579289934644187,
+     "hi": 27.689339358776614
+    },
+    "ai_agent": {
+     "k": 27,
+     "n": 759,
+     "pct": 3.5573122529644268,
+     "lo": 2.4561265754425214,
+     "hi": 5.126260121874457
+    },
+    "tool_agent": {
+     "k": 2,
+     "n": 759,
+     "pct": 0.2635046113306983,
+     "lo": 0.07229072290251444,
+     "hi": 0.9556553146497112
+    },
+    "ai_agent_per_named": {
+     "k": 27,
+     "n": 361,
+     "pct": 7.479224376731302,
+     "lo": 5.1907638318538805,
+     "hi": 10.663130022355723
+    },
+    "tool_agent_per_named": {
+     "k": 2,
+     "n": 186,
+     "pct": 1.075268817204301,
+     "lo": 0.2953683004673396,
+     "hi": 3.8352332115300314
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 7.437125748502994,
+     "p": 0.000928609685120974
+    }
+   },
+   "all_docs": {
+    "n": 1046,
+    "ai_named": {
+     "k": 415,
+     "n": 1046,
+     "pct": 39.67495219885277,
+     "lo": 36.75310929373864,
+     "hi": 42.67235831966133
+    },
+    "tool_named": {
+     "k": 222,
+     "n": 1046,
+     "pct": 21.223709369024856,
+     "lo": 18.853320854715594,
+     "hi": 23.80469536411209
+    },
+    "ai_agent": {
+     "k": 27,
+     "n": 1046,
+     "pct": 2.581261950286807,
+     "lo": 1.7799612027761935,
+     "hi": 3.7295937624680877
+    },
+    "tool_agent": {
+     "k": 2,
+     "n": 1046,
+     "pct": 0.19120458891013384,
+     "lo": 0.05244976655143729,
+     "hi": 0.6944819610539462
+    },
+    "ai_agent_per_named": {
+     "k": 27,
+     "n": 415,
+     "pct": 6.506024096385542,
+     "lo": 4.509493370725008,
+     "hi": 9.300405168484087
+    },
+    "tool_agent_per_named": {
+     "k": 2,
+     "n": 222,
+     "pct": 0.9009009009009009,
+     "lo": 0.247403017178004,
+     "hi": 3.224765086484031
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 7.654639175257732,
+     "p": 0.0005577729258585342
+    }
+   }
+  },
+  "hn_2026": {
+   "building_self": {
+    "n": 233,
+    "ai_named": {
+     "k": 133,
+     "n": 233,
+     "pct": 57.081545064377686,
+     "lo": 50.66191420103829,
+     "hi": 63.27144885680289
+    },
+    "tool_named": {
+     "k": 76,
+     "n": 233,
+     "pct": 32.61802575107296,
+     "lo": 26.922575913524692,
+     "hi": 38.87735112631966
+    },
+    "ai_agent": {
+     "k": 11,
+     "n": 233,
+     "pct": 4.721030042918455,
+     "lo": 2.6562747469758,
+     "hi": 8.25464630743356
+    },
+    "tool_agent": {
+     "k": 1,
+     "n": 233,
+     "pct": 0.4291845493562232,
+     "lo": 0.07579987871743477,
+     "hi": 2.3906587163942348
+    },
+    "ai_agent_per_named": {
+     "k": 11,
+     "n": 133,
+     "pct": 8.270676691729323,
+     "lo": 4.68079420631385,
+     "hi": 14.203521674237091
+    },
+    "tool_agent_per_named": {
+     "k": 1,
+     "n": 76,
+     "pct": 1.3157894736842106,
+     "lo": 0.2326420140567463,
+     "hi": 7.083844629497491
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 6.762295081967213,
+     "p": 0.05934059129768829
+    }
+   },
+   "any_act": {
+    "n": 372,
+    "ai_named": {
+     "k": 209,
+     "n": 372,
+     "pct": 56.18279569892473,
+     "lo": 51.10296880872524,
+     "hi": 61.13622983240442
+    },
+    "tool_named": {
+     "k": 105,
+     "n": 372,
+     "pct": 28.225806451612904,
+     "lo": 23.892408662542383,
+     "hi": 33.00432655782705
+    },
+    "ai_agent": {
+     "k": 22,
+     "n": 372,
+     "pct": 5.913978494623656,
+     "lo": 3.937574337288347,
+     "hi": 8.791617960743592
+    },
+    "tool_agent": {
+     "k": 1,
+     "n": 372,
+     "pct": 0.26881720430107525,
+     "lo": 0.047467387372550005,
+     "hi": 1.5068044122366473
+    },
+    "ai_agent_per_named": {
+     "k": 22,
+     "n": 209,
+     "pct": 10.526315789473685,
+     "lo": 7.0546722212718596,
+     "hi": 15.42288855632049
+    },
+    "tool_agent_per_named": {
+     "k": 1,
+     "n": 105,
+     "pct": 0.9523809523809523,
+     "lo": 0.16831259050527936,
+     "hi": 5.198752943261222
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 12.235294117647058,
+     "p": 0.0010366426948385404
+    }
+   },
+   "all_docs": {
+    "n": 515,
+    "ai_named": {
+     "k": 234,
+     "n": 515,
+     "pct": 45.43689320388349,
+     "lo": 41.186121171559755,
+     "hi": 49.75523742420436
+    },
+    "tool_named": {
+     "k": 121,
+     "n": 515,
+     "pct": 23.49514563106796,
+     "lo": 20.037971642686866,
+     "hi": 27.344813392283346
+    },
+    "ai_agent": {
+     "k": 22,
+     "n": 515,
+     "pct": 4.271844660194175,
+     "lo": 2.83772219465445,
+     "hi": 6.383126711832617
+    },
+    "tool_agent": {
+     "k": 1,
+     "n": 515,
+     "pct": 0.1941747572815534,
+     "lo": 0.034283957881430134,
+     "hi": 1.091608800139515
+    },
+    "ai_agent_per_named": {
+     "k": 22,
+     "n": 234,
+     "pct": 9.401709401709402,
+     "lo": 6.290771866659458,
+     "hi": 13.824128134013257
+    },
+    "tool_agent_per_named": {
+     "k": 1,
+     "n": 121,
+     "pct": 0.8264462809917356,
+     "lo": 0.1460335796523226,
+     "hi": 4.533175914618817
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 12.452830188679245,
+     "p": 0.0010176493475625335
+    }
+   }
+  },
+  "hn_all": {
+   "building_self": {
+    "n": 1046,
+    "ai_named": {
+     "k": 452,
+     "n": 1046,
+     "pct": 43.21223709369025,
+     "lo": 40.24039854351918,
+     "hi": 46.23375146158637
+    },
+    "tool_named": {
+     "k": 274,
+     "n": 1046,
+     "pct": 26.195028680688335,
+     "lo": 23.62092590780942,
+     "hi": 28.943346645307177
+    },
+    "ai_agent": {
+     "k": 28,
+     "n": 1046,
+     "pct": 2.676864244741874,
+     "lo": 1.8584206384397075,
+     "hi": 3.8416392563101294
+    },
+    "tool_agent": {
+     "k": 4,
+     "n": 1046,
+     "pct": 0.3824091778202677,
+     "lo": 0.14880650199831474,
+     "hi": 0.9791350846181806
+    },
+    "ai_agent_per_named": {
+     "k": 28,
+     "n": 452,
+     "pct": 6.1946902654867255,
+     "lo": 4.320322564558424,
+     "hi": 8.807395484869273
+    },
+    "tool_agent_per_named": {
+     "k": 4,
+     "n": 274,
+     "pct": 1.4598540145985401,
+     "lo": 0.5691254002802331,
+     "hi": 3.692871363343357
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 4.4575471698113205,
+     "p": 0.0023272506523477317
+    }
+   },
+   "any_act": {
+    "n": 2027,
+    "ai_named": {
+     "k": 748,
+     "n": 2027,
+     "pct": 36.901825357671434,
+     "lo": 34.82775597300344,
+     "hi": 39.02544853098149
+    },
+    "tool_named": {
+     "k": 430,
+     "n": 2027,
+     "pct": 21.21361618154909,
+     "lo": 19.48915703011226,
+     "hi": 23.04698168203545
+    },
+    "ai_agent": {
+     "k": 57,
+     "n": 2027,
+     "pct": 2.8120374938332513,
+     "lo": 2.176770211693076,
+     "hi": 3.6258290653751106
+    },
+    "tool_agent": {
+     "k": 5,
+     "n": 2027,
+     "pct": 0.246669955599408,
+     "lo": 0.10540570899629317,
+     "hi": 0.5761639417337292
+    },
+    "ai_agent_per_named": {
+     "k": 57,
+     "n": 748,
+     "pct": 7.620320855614973,
+     "lo": 5.927976449321965,
+     "hi": 9.745750569773545
+    },
+    "tool_agent_per_named": {
+     "k": 5,
+     "n": 430,
+     "pct": 1.1627906976744187,
+     "lo": 0.4976619629761573,
+     "hi": 2.6928112419908166
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 7.011577424023155,
+     "p": 2.2455273684374416e-07
+    }
+   },
+   "all_docs": {
+    "n": 3224,
+    "ai_named": {
+     "k": 879,
+     "n": 3224,
+     "pct": 27.26426799007444,
+     "lo": 25.754807064256628,
+     "hi": 28.827846557903765
+    },
+    "tool_named": {
+     "k": 556,
+     "n": 3224,
+     "pct": 17.245657568238215,
+     "lo": 15.98078459095165,
+     "hi": 18.588495388586377
+    },
+    "ai_agent": {
+     "k": 57,
+     "n": 3224,
+     "pct": 1.7679900744416874,
+     "lo": 1.3671449235680206,
+     "hi": 2.2836414099373163
+    },
+    "tool_agent": {
+     "k": 5,
+     "n": 3224,
+     "pct": 0.15508684863523572,
+     "lo": 0.06626047935035648,
+     "hi": 0.3625585804201106
+    },
+    "ai_agent_per_named": {
+     "k": 57,
+     "n": 879,
+     "pct": 6.484641638225256,
+     "lo": 5.038572648048115,
+     "hi": 8.309416390982213
+    },
+    "tool_agent_per_named": {
+     "k": 5,
+     "n": 556,
+     "pct": 0.8992805755395683,
+     "lo": 0.3847075349308178,
+     "hi": 2.0877060906375573
+    },
+    "fisher_ai_vs_tool": {
+     "odds": 7.641605839416059,
+     "p": 3.5245256537303887e-08
+    }
+   }
+  },
+  "reddit_2022": {
+   "building_self": {
+    "n": 5,
+    "ai_named": {
+     "k": 0,
+     "n": 5,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 43.4491494752081
+    },
+    "tool_named": {
+     "k": 1,
+     "n": 5,
+     "pct": 20.0,
+     "lo": 3.6223160969787447,
+     "hi": 62.44717358814613
+    },
+    "ai_agent": {
+     "k": 0,
+     "n": 5,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 43.4491494752081
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 5,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 43.4491494752081
+    },
+    "ai_agent_per_named": {
+     "k": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 1,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 79.34567085261071
+    }
+   },
+   "any_act": {
+    "n": 6,
+    "ai_named": {
+     "k": 0,
+     "n": 6,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 39.03430336530645
+    },
+    "tool_named": {
+     "k": 1,
+     "n": 6,
+     "pct": 16.666666666666668,
+     "lo": 3.005258587173032,
+     "hi": 56.350943656364606
+    },
+    "ai_agent": {
+     "k": 0,
+     "n": 6,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 39.03430336530645
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 6,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 39.03430336530645
+    },
+    "ai_agent_per_named": {
+     "k": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 1,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 79.34567085261071
+    }
+   },
+   "all_docs": {
+    "n": 21,
+    "ai_named": {
+     "k": 1,
+     "n": 21,
+     "pct": 4.761904761904762,
+     "lo": 0.8455769471923293,
+     "hi": 22.669816586235463
+    },
+    "tool_named": {
+     "k": 2,
+     "n": 21,
+     "pct": 9.523809523809524,
+     "lo": 2.6518208796947245,
+     "hi": 28.914583860740674
+    },
+    "ai_agent": {
+     "k": 0,
+     "n": 21,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 15.464382326420195
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 21,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 15.464382326420195
+    },
+    "ai_agent_per_named": {
+     "k": 0,
+     "n": 1,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 79.34567085261071
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 2,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 65.76280471103807
+    },
+    "fisher_ai_vs_tool": {
+     "odds": NaN,
+     "p": 1.0
+    }
+   }
+  },
+  "reddit_2023": {
+   "building_self": {
+    "n": 87,
+    "ai_named": {
+     "k": 19,
+     "n": 87,
+     "pct": 21.839080459770116,
+     "lo": 14.450701870548615,
+     "hi": 31.609253039976963
+    },
+    "tool_named": {
+     "k": 13,
+     "n": 87,
+     "pct": 14.942528735632184,
+     "lo": 8.945358630236427,
+     "hi": 23.904789319601537
+    },
+    "ai_agent": {
+     "k": 1,
+     "n": 87,
+     "pct": 1.1494252873563218,
+     "lo": 0.20318554244781045,
+     "hi": 6.227348486014921
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 87,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 4.228899535014794
+    },
+    "ai_agent_per_named": {
+     "k": 1,
+     "n": 19,
+     "pct": 5.2631578947368425,
+     "lo": 0.9351752490529969,
+     "hi": 24.63921533654521
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 13,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 22.810184305529166
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 1.0
+    }
+   },
+   "any_act": {
+    "n": 185,
+    "ai_named": {
+     "k": 35,
+     "n": 185,
+     "pct": 18.91891891891892,
+     "lo": 13.929348518945034,
+     "hi": 25.17305264689978
+    },
+    "tool_named": {
+     "k": 26,
+     "n": 185,
+     "pct": 14.054054054054054,
+     "lo": 9.774635086476383,
+     "hi": 19.795968000978924
+    },
+    "ai_agent": {
+     "k": 1,
+     "n": 185,
+     "pct": 0.5405405405405406,
+     "lo": 0.09548003385717804,
+     "hi": 2.99790616918283
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 185,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 2.034297527663396
+    },
+    "ai_agent_per_named": {
+     "k": 1,
+     "n": 35,
+     "pct": 2.857142857142857,
+     "lo": 0.5061361365853362,
+     "hi": 14.53340909327131
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 26,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 12.873304380462175
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 1.0
+    }
+   },
+   "all_docs": {
+    "n": 305,
+    "ai_named": {
+     "k": 47,
+     "n": 305,
+     "pct": 15.40983606557377,
+     "lo": 11.790492403530987,
+     "hi": 19.889695757649367
+    },
+    "tool_named": {
+     "k": 33,
+     "n": 305,
+     "pct": 10.819672131147541,
+     "lo": 7.808501076711518,
+     "hi": 14.805550916284243
+    },
+    "ai_agent": {
+     "k": 1,
+     "n": 305,
+     "pct": 0.32786885245901637,
+     "lo": 0.05789887839208578,
+     "hi": 1.833556158753169
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 305,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 1.2438738822749265
+    },
+    "ai_agent_per_named": {
+     "k": 1,
+     "n": 47,
+     "pct": 2.127659574468085,
+     "lo": 0.3765671010464995,
+     "hi": 11.113236524331144
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 33,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 10.427343003561191
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 1.0
+    }
+   }
+  },
+  "reddit_2024": {
+   "building_self": {
+    "n": 397,
+    "ai_named": {
+     "k": 97,
+     "n": 397,
+     "pct": 24.43324937027708,
+     "lo": 20.46460040736925,
+     "hi": 28.891953403412863
+    },
+    "tool_named": {
+     "k": 53,
+     "n": 397,
+     "pct": 13.350125944584383,
+     "lo": 10.353264207530593,
+     "hi": 17.04948041777775
+    },
+    "ai_agent": {
+     "k": 10,
+     "n": 397,
+     "pct": 2.5188916876574305,
+     "lo": 1.3738402478421978,
+     "hi": 4.574045400753157
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 397,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.9583835609876816
+    },
+    "ai_agent_per_named": {
+     "k": 10,
+     "n": 97,
+     "pct": 10.309278350515465,
+     "lo": 5.696687937241662,
+     "hi": 17.94593574187489
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 53,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 6.758430445307662
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.014665889309574942
+    }
+   },
+   "any_act": {
+    "n": 843,
+    "ai_named": {
+     "k": 183,
+     "n": 843,
+     "pct": 21.708185053380785,
+     "lo": 19.056888959475625,
+     "hi": 24.616166308475307
+    },
+    "tool_named": {
+     "k": 100,
+     "n": 843,
+     "pct": 11.862396204033216,
+     "lo": 9.850722870522697,
+     "hi": 14.220083287323115
+    },
+    "ai_agent": {
+     "k": 15,
+     "n": 843,
+     "pct": 1.7793594306049823,
+     "lo": 1.0812242309993731,
+     "hi": 2.914989464690588
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 843,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.4536385553095171
+    },
+    "ai_agent_per_named": {
+     "k": 15,
+     "n": 183,
+     "pct": 8.19672131147541,
+     "lo": 5.030011834019803,
+     "hi": 13.082442779941971
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 100,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 3.699480747600191
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.0015461897605064587
+    }
+   },
+   "all_docs": {
+    "n": 1357,
+    "ai_named": {
+     "k": 224,
+     "n": 1357,
+     "pct": 16.507000736919675,
+     "lo": 14.626810807883208,
+     "hi": 18.576289391287656
+    },
+    "tool_named": {
+     "k": 126,
+     "n": 1357,
+     "pct": 9.285187914517318,
+     "lo": 7.853838224859548,
+     "hi": 10.946410092064333
+    },
+    "ai_agent": {
+     "k": 15,
+     "n": 1357,
+     "pct": 1.105379513633014,
+     "lo": 0.6710029483636806,
+     "hi": 1.8158110937702456
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 1357,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.28229589689204093
+    },
+    "ai_agent_per_named": {
+     "k": 15,
+     "n": 224,
+     "pct": 6.696428571428571,
+     "lo": 4.099738873237814,
+     "hi": 10.753387158180503
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 126,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 2.958681963253688
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.0015355794779501057
+    }
+   }
+  },
+  "reddit_2025": {
+   "building_self": {
+    "n": 2,
+    "ai_named": {
+     "k": 1,
+     "n": 2,
+     "pct": 50.0,
+     "lo": 9.452865480086615,
+     "hi": 90.54713451991339
+    },
+    "tool_named": {
+     "k": 0,
+     "n": 2,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 65.76280471103807
+    },
+    "ai_agent": {
+     "k": 0,
+     "n": 2,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 65.76280471103807
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 2,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 65.76280471103807
+    },
+    "ai_agent_per_named": {
+     "k": 0,
+     "n": 1,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 79.34567085261071
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    }
+   },
+   "any_act": {
+    "n": 5,
+    "ai_named": {
+     "k": 2,
+     "n": 5,
+     "pct": 40.0,
+     "lo": 11.76182311592533,
+     "hi": 76.9280067791163
+    },
+    "tool_named": {
+     "k": 0,
+     "n": 5,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 43.4491494752081
+    },
+    "ai_agent": {
+     "k": 0,
+     "n": 5,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 43.4491494752081
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 5,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 43.4491494752081
+    },
+    "ai_agent_per_named": {
+     "k": 0,
+     "n": 2,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 65.76280471103807
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    }
+   },
+   "all_docs": {
+    "n": 9,
+    "ai_named": {
+     "k": 3,
+     "n": 9,
+     "pct": 33.333333333333336,
+     "lo": 12.058159868274293,
+     "hi": 64.58026525009102
+    },
+    "tool_named": {
+     "k": 0,
+     "n": 9,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 29.91527535509594
+    },
+    "ai_agent": {
+     "k": 0,
+     "n": 9,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 29.91527535509594
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 9,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 29.91527535509594
+    },
+    "ai_agent_per_named": {
+     "k": 0,
+     "n": 3,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 56.15060804490177
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    }
+   }
+  },
+  "reddit_all": {
+   "building_self": {
+    "n": 491,
+    "ai_named": {
+     "k": 117,
+     "n": 491,
+     "pct": 23.828920570264767,
+     "lo": 20.27280790107342,
+     "hi": 27.791380720093446
+    },
+    "tool_named": {
+     "k": 67,
+     "n": 491,
+     "pct": 13.64562118126273,
+     "lo": 10.890154344278216,
+     "hi": 16.965547359054735
+    },
+    "ai_agent": {
+     "k": 11,
+     "n": 491,
+     "pct": 2.240325865580448,
+     "lo": 1.2554661703147616,
+     "hi": 3.9667301850442054
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 491,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.7763292334355074
+    },
+    "ai_agent_per_named": {
+     "k": 11,
+     "n": 117,
+     "pct": 9.401709401709402,
+     "lo": 5.33099120540203,
+     "hi": 16.05369751106647
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 67,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 5.422802421176257
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.007858996059234019
+    }
+   },
+   "any_act": {
+    "n": 1039,
+    "ai_named": {
+     "k": 220,
+     "n": 1039,
+     "pct": 21.174205967276226,
+     "lo": 18.798503999704394,
+     "hi": 23.762283755598038
+    },
+    "tool_named": {
+     "k": 127,
+     "n": 1039,
+     "pct": 12.223291626564004,
+     "lo": 10.36952294777189,
+     "hi": 14.355382541230465
+    },
+    "ai_agent": {
+     "k": 16,
+     "n": 1039,
+     "pct": 1.5399422521655437,
+     "lo": 0.9500749664663719,
+     "hi": 2.4868420111455682
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 1039,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.36837809308719555
+    },
+    "ai_agent_per_named": {
+     "k": 16,
+     "n": 220,
+     "pct": 7.2727272727272725,
+     "lo": 4.525857589545252,
+     "hi": 11.486179493820842
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 127,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 2.936069262375269
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.0008046158016166663
+    }
+   },
+   "all_docs": {
+    "n": 1692,
+    "ai_named": {
+     "k": 275,
+     "n": 1692,
+     "pct": 16.252955082742318,
+     "lo": 14.571780262137027,
+     "hi": 18.087024663983435
+    },
+    "tool_named": {
+     "k": 161,
+     "n": 1692,
+     "pct": 9.515366430260046,
+     "lo": 8.207495664369574,
+     "hi": 11.006657355582286
+    },
+    "ai_agent": {
+     "k": 16,
+     "n": 1692,
+     "pct": 0.9456264775413712,
+     "lo": 0.5828973166679683,
+     "hi": 1.5306019629817347
+    },
+    "tool_agent": {
+     "k": 0,
+     "n": 1692,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.22653059106463713
+    },
+    "ai_agent_per_named": {
+     "k": 16,
+     "n": 275,
+     "pct": 5.818181818181818,
+     "lo": 3.612652507223014,
+     "hi": 9.241096718143647
+    },
+    "tool_agent_per_named": {
+     "k": 0,
+     "n": 161,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 2.3304796847397746
+    },
+    "fisher_ai_vs_tool": {
+     "odds": Infinity,
+     "p": 0.0008293868956887437
+    }
+   }
+  }
+ },
+ "pr2": {
+  "hn_PRE": {
+   "docs": 2221,
+   "mentions": {
+    "m_ai": 24,
+    "m_gen": 100,
+    "m_toolp": 244,
+    "m_hired": 104
+   },
+   "agent_h": {
+    "acts": {
+     "<AI>": 0,
+     "<GEN>": 1,
+     "<TOOLP>": 5,
+     "<HIRED>": 1
+    },
+    "by_verb_hired": {
+     "build": 1
+    },
+    "agent_per_named": {
+     "<AI>": {
+      "k": 0,
+      "n": 24,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 13.798057582897535
+     },
+     "<GEN>": {
+      "k": 1,
+      "n": 100,
+      "pct": 1.0,
+      "lo": 0.17673865655472645,
+      "hi": 5.4487524760934605
+     },
+     "<TOOLP>": {
+      "k": 5,
+      "n": 244,
+      "pct": 2.0491803278688523,
+      "lo": 0.8783739317213993,
+      "hi": 4.706483493343643
+     },
+     "<HIRED>": {
+      "k": 1,
+      "n": 104,
+      "pct": 0.9615384615384616,
+      "lo": 0.16993291044208914,
+      "hi": 5.246900667694733
+     }
+    }
+   },
+   "agent_hv": {
+    "acts": {
+     "<AI>": 0,
+     "<GEN>": 1,
+     "<TOOLP>": 5,
+     "<HIRED>": 3
+    },
+    "by_verb_hired": {
+     "build": 3
+    },
+    "agent_per_named": {
+     "<AI>": {
+      "k": 0,
+      "n": 24,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 13.798057582897535
+     },
+     "<GEN>": {
+      "k": 1,
+      "n": 100,
+      "pct": 1.0,
+      "lo": 0.17673865655472645,
+      "hi": 5.4487524760934605
+     },
+     "<TOOLP>": {
+      "k": 5,
+      "n": 244,
+      "pct": 2.0491803278688523,
+      "lo": 0.8783739317213993,
+      "hi": 4.706483493343643
+     },
+     "<HIRED>": {
+      "k": 3,
+      "n": 104,
+      "pct": 2.8846153846153846,
+      "lo": 0.9858004291742148,
+      "hi": 8.140176930212146
+     }
+    }
+   }
+  },
+  "hn_POS": {
+   "docs": 3224,
+   "mentions": {
+    "m_ai": 879,
+    "m_gen": 250,
+    "m_toolp": 515,
+    "m_hired": 203
+   },
+   "agent_h": {
+    "acts": {
+     "<AI>": 60,
+     "<GEN>": 7,
+     "<TOOLP>": 5,
+     "<HIRED>": 2
+    },
+    "by_verb_hired": {
+     "write": 1,
+     "create": 1
+    },
+    "agent_per_named": {
+     "<AI>": {
+      "k": 57,
+      "n": 879,
+      "pct": 6.484641638225256,
+      "lo": 5.038572648048115,
+      "hi": 8.309416390982213
+     },
+     "<GEN>": {
+      "k": 7,
+      "n": 250,
+      "pct": 2.8,
+      "lo": 1.3627884857773491,
+      "hi": 5.665846694587097
+     },
+     "<TOOLP>": {
+      "k": 5,
+      "n": 515,
+      "pct": 0.970873786407767,
+      "lo": 0.4153860060653524,
+      "hi": 2.2524031611872344
+     },
+     "<HIRED>": {
+      "k": 2,
+      "n": 203,
+      "pct": 0.9852216748768473,
+      "lo": 0.2705947677076215,
+      "hi": 3.5205188187276018
+     }
+    }
+   },
+   "agent_hv": {
+    "acts": {
+     "<AI>": 60,
+     "<GEN>": 7,
+     "<TOOLP>": 5,
+     "<HIRED>": 2
+    },
+    "by_verb_hired": {
+     "write": 1,
+     "create": 1
+    },
+    "agent_per_named": {
+     "<AI>": {
+      "k": 57,
+      "n": 879,
+      "pct": 6.484641638225256,
+      "lo": 5.038572648048115,
+      "hi": 8.309416390982213
+     },
+     "<GEN>": {
+      "k": 7,
+      "n": 250,
+      "pct": 2.8,
+      "lo": 1.3627884857773491,
+      "hi": 5.665846694587097
+     },
+     "<TOOLP>": {
+      "k": 5,
+      "n": 515,
+      "pct": 0.970873786407767,
+      "lo": 0.4153860060653524,
+      "hi": 2.2524031611872344
+     },
+     "<HIRED>": {
+      "k": 2,
+      "n": 203,
+      "pct": 0.9852216748768473,
+      "lo": 0.2705947677076215,
+      "hi": 3.5205188187276018
+     }
+    }
+   }
+  },
+  "reddit_PRE": {
+   "docs": 226,
+   "mentions": {
+    "m_ai": 2,
+    "m_gen": 13,
+    "m_toolp": 10,
+    "m_hired": 12
+   },
+   "agent_h": {
+    "acts": {
+     "<AI>": 0,
+     "<GEN>": 2,
+     "<TOOLP>": 0,
+     "<HIRED>": 0
+    },
+    "by_verb_hired": {},
+    "agent_per_named": {
+     "<AI>": {
+      "k": 0,
+      "n": 2,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 65.76280471103807
+     },
+     "<GEN>": {
+      "k": 2,
+      "n": 13,
+      "pct": 15.384615384615385,
+      "lo": 4.325726318273798,
+      "hi": 42.23517050863101
+     },
+     "<TOOLP>": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 27.75401687666166
+     },
+     "<HIRED>": {
+      "k": 0,
+      "n": 12,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 24.25007574992425
+     }
+    }
+   },
+   "agent_hv": {
+    "acts": {
+     "<AI>": 0,
+     "<GEN>": 2,
+     "<TOOLP>": 0,
+     "<HIRED>": 0
+    },
+    "by_verb_hired": {},
+    "agent_per_named": {
+     "<AI>": {
+      "k": 0,
+      "n": 2,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 65.76280471103807
+     },
+     "<GEN>": {
+      "k": 2,
+      "n": 13,
+      "pct": 15.384615384615385,
+      "lo": 4.325726318273798,
+      "hi": 42.23517050863101
+     },
+     "<TOOLP>": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 27.75401687666166
+     },
+     "<HIRED>": {
+      "k": 0,
+      "n": 12,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 24.25007574992425
+     }
+    }
+   }
+  },
+  "reddit_POS": {
+   "docs": 1692,
+   "mentions": {
+    "m_ai": 275,
+    "m_gen": 137,
+    "m_toolp": 136,
+    "m_hired": 66
+   },
+   "agent_h": {
+    "acts": {
+     "<AI>": 19,
+     "<GEN>": 3,
+     "<TOOLP>": 0,
+     "<HIRED>": 0
+    },
+    "by_verb_hired": {},
+    "agent_per_named": {
+     "<AI>": {
+      "k": 16,
+      "n": 275,
+      "pct": 5.818181818181818,
+      "lo": 3.612652507223014,
+      "hi": 9.241096718143647
+     },
+     "<GEN>": {
+      "k": 3,
+      "n": 137,
+      "pct": 2.18978102189781,
+      "lo": 0.7474622945937801,
+      "hi": 6.240245882535704
+     },
+     "<TOOLP>": {
+      "k": 0,
+      "n": 136,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 2.747108156657246
+     },
+     "<HIRED>": {
+      "k": 0,
+      "n": 66,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.500446725160935
+     }
+    }
+   },
+   "agent_hv": {
+    "acts": {
+     "<AI>": 19,
+     "<GEN>": 3,
+     "<TOOLP>": 0,
+     "<HIRED>": 0
+    },
+    "by_verb_hired": {},
+    "agent_per_named": {
+     "<AI>": {
+      "k": 16,
+      "n": 275,
+      "pct": 5.818181818181818,
+      "lo": 3.612652507223014,
+      "hi": 9.241096718143647
+     },
+     "<GEN>": {
+      "k": 3,
+      "n": 137,
+      "pct": 2.18978102189781,
+      "lo": 0.7474622945937801,
+      "hi": 6.240245882535704
+     },
+     "<TOOLP>": {
+      "k": 0,
+      "n": 136,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 2.747108156657246
+     },
+     "<HIRED>": {
+      "k": 0,
+      "n": 66,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.500446725160935
+     }
+    }
+   }
+  }
+ },
+ "pr1_acts": {
+  "hn_PRE": {
+   "original": {
+    "<AI>": {},
+    "<GEN>": {
+     "build": 1
+    },
+    "<TOOLP>": {
+     "implement": 1,
+     "build": 2,
+     "configure": 1,
+     "learn": 1
+    }
+   },
+   "wide": {
+    "<AI>": {},
+    "<GEN>": {
+     "design": 1,
+     "build": 1
+    },
+    "<TOOLP>": {
+     "implement": 1,
+     "build": 2,
+     "configure": 1,
+     "learn": 1,
+     "deploy": 1,
+     "design": 2
+    }
+   },
+   "gen_examples": [
+    "Tech stack: Frontend is a mix of hand-crafted HTML and pages or fragments of components designed in Webflow.",
+    "It's not a nocode app built using Airtable."
+   ],
+   "gen_tokens": {
+    "airtable": 1
+   }
+  },
+  "hn_POS": {
+   "original": {
+    "<AI>": {
+     "develop": 1,
+     "write": 19,
+     "build": 22,
+     "create": 10,
+     "learn": 4,
+     "code": 1,
+     "deploy": 2,
+     "fix": 1
+    },
+    "<GEN>": {
+     "build": 4,
+     "craft": 1,
+     "ship": 1,
+     "create": 1
+    },
+    "<TOOLP>": {
+     "craft": 1,
+     "ship": 1,
+     "build": 3
+    }
+   },
+   "wide": {
+    "<AI>": {
+     "develop": 1,
+     "write": 19,
+     "build": 28,
+     "create": 10,
+     "learn": 4,
+     "code": 1,
+     "deploy": 2,
+     "fix": 1
+    },
+    "<GEN>": {
+     "build": 4,
+     "craft": 1,
+     "ship": 1,
+     "create": 2
+    },
+    "<TOOLP>": {
+     "design": 1,
+     "build": 6,
+     "craft": 1,
+     "ship": 1,
+     "deploy": 6,
+     "write": 1
+    }
+   },
+   "gen_examples": [
+    "I worked on the design and layout and built the landing page using Framer (I had built the first one in React but thought it looked to simple and a more complex landing page would take more time, I've",
+    "On the surface, its a SaaS boilerplate carefully crafted to leverage the best of these technologies.",
+    "JS, rather I wanted this boilerplate to be built on Node.JS and express for simplicity and versatility.",
+    "Show HN: I made a Node.js boilerplate to ship your startups and web apps in days.",
+    "Show HN: I created in nocode the perfect SEO tool for beginners.",
+    "Some websites for previous projects / Some graphic design for previous projects This is a scrappy MVP built using a Bubble template /",
+    "You can create product videos from scratch, with ready-made scene templates, or using entire video templates.",
+    "Having worked at Spotify as a software engineer, my starterkit is built with these core principles in mind."
+   ],
+   "gen_tokens": {
+    "framer": 1,
+    "boilerplate": 3,
+    "template": 1,
+    "templates": 1,
+    "starterkit": 1
+   }
+  },
+  "reddit_PRE": {
+   "original": {
+    "<AI>": {},
+    "<GEN>": {
+     "build": 2
+    },
+    "<TOOLP>": {}
+   },
+   "wide": {
+    "<AI>": {},
+    "<GEN>": {
+     "build": 2
+    },
+    "<TOOLP>": {
+     "design": 1
+    }
+   },
+   "gen_examples": [
+    "",
+    ""
+   ],
+   "gen_tokens": {
+    "retool": 1,
+    "nocode": 1
+   }
+  },
+  "reddit_POS": {
+   "original": {
+    "<AI>": {
+     "create": 4,
+     "develop": 1,
+     "build": 4,
+     "write": 8,
+     "design": 1,
+     "learn": 1
+    },
+    "<GEN>": {
+     "build": 2,
+     "create": 1
+    },
+    "<TOOLP>": {}
+   },
+   "wide": {
+    "<AI>": {
+     "create": 4,
+     "develop": 1,
+     "build": 4,
+     "write": 9,
+     "design": 1,
+     "learn": 1
+    },
+    "<GEN>": {
+     "create": 2,
+     "build": 3
+    },
+    "<TOOLP>": {}
+   },
+   "gen_examples": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "gen_tokens": {
+    "template": 2,
+    "softr": 1
+   }
+  }
+ },
+ "pr5": {
+  "hn_PRE": {
+   "docs": 2221,
+   "base": {
+    "other": 1609,
+    "<SELF>": 350,
+    "<TOOL>": 6
+   },
+   "quotes_removed": {
+    "other": 1572,
+    "<SELF>": 341,
+    "<TOOL>": 6
+   },
+   "all_filters": {
+    "other": 1544,
+    "<SELF>": 340,
+    "<TOOL>": 6
+   },
+   "dup": 57,
+   "botlike": 3
+  },
+  "hn_POS": {
+   "docs": 3224,
+   "base": {
+    "other": 3868,
+    "<SELF>": 1551,
+    "<AI>": 60,
+    "<TOOL>": 5
+   },
+   "quotes_removed": {
+    "other": 3828,
+    "<SELF>": 1550,
+    "<AI>": 57,
+    "<TOOL>": 5
+   },
+   "all_filters": {
+    "other": 3705,
+    "<SELF>": 1506,
+    "<AI>": 57,
+    "<TOOL>": 5
+   },
+   "dup": 119,
+   "botlike": 50
+  },
+  "hn_LATE": {
+   "docs": 1561,
+   "base": {
+    "<SELF>": 1043,
+    "other": 2183,
+    "<AI>": 52,
+    "<TOOL>": 3
+   },
+   "quotes_removed": {
+    "<SELF>": 1042,
+    "other": 2174,
+    "<AI>": 50,
+    "<TOOL>": 3
+   },
+   "all_filters": {
+    "<SELF>": 1017,
+    "other": 2102,
+    "<AI>": 50,
+    "<TOOL>": 3
+   },
+   "dup": 55,
+   "botlike": 25
+  },
+  "reddit_PRE": {
+   "docs": 226,
+   "base": {
+    "other": 188,
+    "<SELF>": 61
+   },
+   "quotes_removed": {
+    "other": 189,
+    "<SELF>": 60
+   },
+   "all_filters": {
+    "other": 189,
+    "<SELF>": 58
+   },
+   "dup": 1,
+   "botlike": 7
+  },
+  "reddit_POS": {
+   "docs": 1692,
+   "base": {
+    "<SELF>": 723,
+    "other": 2133,
+    "<AI>": 19
+   },
+   "quotes_removed": {
+    "<SELF>": 723,
+    "other": 2126,
+    "<AI>": 19
+   },
+   "all_filters": {
+    "<SELF>": 685,
+    "other": 2040,
+    "<AI>": 19
+   },
+   "dup": 58,
+   "botlike": 10
+  },
+  "reddit_LATE": {
+   "docs": 9,
+   "base": {
+    "<SELF>": 2,
+    "other": 6
+   },
+   "quotes_removed": {
+    "<SELF>": 2,
+    "other": 6
+   },
+   "all_filters": {
+    "<SELF>": 2,
+    "other": 6
+   },
+   "dup": 0,
+   "botlike": 0
+  }
+ },
+ "pr6": {
+  "hn": {
+   "by_year": {
+    "2019": {
+     "k": 5,
+     "n": 399,
+     "pct": 1.2531328320802004,
+     "lo": 0.53641110864519,
+     "hi": 2.8995796132663503
+    },
+    "2020": {
+     "k": 13,
+     "n": 597,
+     "pct": 2.1775544388609713,
+     "lo": 1.2769022342855743,
+     "hi": 3.689731234502206
+    },
+    "2021": {
+     "k": 9,
+     "n": 581,
+     "pct": 1.549053356282272,
+     "lo": 0.8170526133486131,
+     "hi": 2.917565443916807
+    },
+    "2022": {
+     "k": 23,
+     "n": 731,
+     "pct": 3.146374829001368,
+     "lo": 2.1055855979302027,
+     "hi": 4.6770461964592265
+    },
+    "2023": {
+     "k": 27,
+     "n": 716,
+     "pct": 3.7709497206703912,
+     "lo": 2.6043562927707886,
+     "hi": 5.430967033916638
+    },
+    "2024": {
+     "k": 54,
+     "n": 860,
+     "pct": 6.27906976744186,
+     "lo": 4.844133299364607,
+     "hi": 8.102869947526955
+    },
+    "2025": {
+     "k": 252,
+     "n": 1046,
+     "pct": 24.091778202676863,
+     "lo": 21.597984877991134,
+     "hi": 26.77517922600322
+    },
+    "2026": {
+     "k": 109,
+     "n": 515,
+     "pct": 21.16504854368932,
+     "lo": 17.857212263648044,
+     "hi": 24.89988354362724
+    }
+   },
+   "POS": {
+    "flagged": {
+     "docs": 445,
+     "ai_named": {
+      "k": 222,
+      "n": 445,
+      "pct": 49.8876404494382,
+      "lo": 45.26289174726275,
+      "hi": 54.514312504749554
+     },
+     "ai_agent_per_named": {
+      "k": 12,
+      "n": 222,
+      "pct": 5.405405405405405,
+      "lo": 3.1187927099151325,
+      "hi": 9.209139787906347
+     },
+     "ai_acts": 13,
+     "building": 265
+    },
+    "unflagged": {
+     "docs": 2779,
+     "ai_named": {
+      "k": 657,
+      "n": 2779,
+      "pct": 23.641597697013314,
+      "lo": 22.09894127343536,
+      "hi": 25.25702753197563
+     },
+     "ai_agent_per_named": {
+      "k": 45,
+      "n": 657,
+      "pct": 6.8493150684931505,
+      "lo": 5.158034090176511,
+      "hi": 9.04228259690856
+     },
+     "ai_acts": 47,
+     "building": 781
+    },
+    "fisher": {
+     "odds": 0.7771428571428571,
+     "p": 0.5298224128257132
+    }
+   },
+   "LATE": {
+    "flagged": {
+     "docs": 361,
+     "ai_named": {
+      "k": 201,
+      "n": 361,
+      "pct": 55.6786703601108,
+      "lo": 50.52105570357338,
+      "hi": 60.716697885929584
+     },
+     "ai_agent_per_named": {
+      "k": 12,
+      "n": 201,
+      "pct": 5.970149253731344,
+      "lo": 3.447778782200727,
+      "hi": 10.143991639432379
+     },
+     "ai_acts": 13,
+     "building": 229
+    },
+    "unflagged": {
+     "docs": 1200,
+     "ai_named": {
+      "k": 448,
+      "n": 1200,
+      "pct": 37.333333333333336,
+      "lo": 34.64109418272707,
+      "hi": 40.10641412733631
+     },
+     "ai_agent_per_named": {
+      "k": 37,
+      "n": 448,
+      "pct": 8.258928571428571,
+      "lo": 6.051036034131473,
+      "hi": 11.176594179642558
+     },
+     "ai_acts": 39,
+     "building": 458
+    },
+    "fisher": {
+     "odds": 0.7052767052767053,
+     "p": 0.3393827839067681
+    }
+   }
+  },
+  "reddit": {
+   "by_year": {
+    "2019": {
+     "k": 0,
+     "n": 19,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 16.818436536845052
+    },
+    "2020": {
+     "k": 0,
+     "n": 13,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 22.810184305529166
+    },
+    "2021": {
+     "k": 2,
+     "n": 85,
+     "pct": 2.3529411764705883,
+     "lo": 0.6476375454219536,
+     "hi": 8.178858150288166
+    },
+    "2022": {
+     "k": 4,
+     "n": 130,
+     "pct": 3.076923076923077,
+     "lo": 1.202908970364043,
+     "hi": 7.644564460915918
+    },
+    "2023": {
+     "k": 14,
+     "n": 305,
+     "pct": 4.590163934426229,
+     "lo": 2.753640584282694,
+     "hi": 7.55636946617683
+    },
+    "2024": {
+     "k": 192,
+     "n": 1357,
+     "pct": 14.148857774502579,
+     "lo": 12.395534876936178,
+     "hi": 16.104593279051997
+    },
+    "2025": {
+     "k": 2,
+     "n": 9,
+     "pct": 22.22222222222222,
+     "lo": 6.322376231222723,
+     "hi": 54.74166563271946
+    }
+   },
+   "POS": {
+    "flagged": {
+     "docs": 210,
+     "ai_named": {
+      "k": 55,
+      "n": 210,
+      "pct": 26.19047619047619,
+      "lo": 20.7096851639469,
+      "hi": 32.52672907911901
+     },
+     "ai_agent_per_named": {
+      "k": 2,
+      "n": 55,
+      "pct": 3.6363636363636362,
+      "lo": 1.0029330855724925,
+      "hi": 12.32369297490173
+     },
+     "ai_acts": 3,
+     "building": 78
+    },
+    "unflagged": {
+     "docs": 1482,
+     "ai_named": {
+      "k": 220,
+      "n": 1482,
+      "pct": 14.84480431848853,
+      "lo": 13.125562619303729,
+      "hi": 16.745831478155917
+     },
+     "ai_agent_per_named": {
+      "k": 14,
+      "n": 220,
+      "pct": 6.363636363636363,
+      "lo": 3.828141538224921,
+      "hi": 10.396917610744705
+     },
+     "ai_acts": 16,
+     "building": 413
+    },
+    "fisher": {
+     "odds": 0.555256064690027,
+     "p": 0.7467277210261702
+    }
+   },
+   "LATE": {
+    "flagged": {
+     "docs": 2,
+     "ai_named": {
+      "k": 2,
+      "n": 2,
+      "pct": 100.0,
+      "lo": 34.23719528896193,
+      "hi": 100.0
+     },
+     "ai_agent_per_named": {
+      "k": 0,
+      "n": 2,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 65.76280471103807
+     },
+     "ai_acts": 0,
+     "building": 1
+    },
+    "unflagged": {
+     "docs": 7,
+     "ai_named": {
+      "k": 1,
+      "n": 7,
+      "pct": 14.285714285714286,
+      "lo": 2.567895594897479,
+      "hi": 51.313450331903
+     },
+     "ai_agent_per_named": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 79.34567085261071
+     },
+     "ai_acts": 0,
+     "building": 1
+    },
+    "fisher": {
+     "odds": NaN,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "pr7": {
+  "unknown_thread_titles": 69,
+  "comment_ai_thread": {
+   "n": 76,
+   "ai_named": {
+    "k": 67,
+    "n": 76,
+    "pct": 88.15789473684211,
+    "lo": 79.00058191184284,
+    "hi": 93.64325288104708
+   }
+  },
+  "comment_other_thread": {
+   "n": 311,
+   "ai_named": {
+    "k": 79,
+    "n": 311,
+    "pct": 25.40192926045016,
+    "lo": 20.884236520298455,
+    "hi": 30.51989813026869
+   }
+  },
+  "comment_unknown_thread": {
+   "n": 69,
+   "ai_named": {
+    "k": 31,
+    "n": 69,
+    "pct": 44.927536231884055,
+    "lo": 33.76866594343888,
+    "hi": 56.621440808746684
+   }
+  },
+  "launch": {
+   "n": 456,
+   "ai_named": {
+    "k": 229,
+    "n": 456,
+    "pct": 50.219298245614034,
+    "lo": 45.64744930443843,
+    "hi": 54.78748307227562
+   }
+  },
+  "other_story": {
+   "n": 134,
+   "ai_named": {
+    "k": 46,
+    "n": 134,
+    "pct": 34.32835820895522,
+    "lo": 26.82659929633293,
+    "hi": 42.70364411349401
+   }
+  },
+  "fisher_launch_vs_comment_ai_thread": {
+   "odds": 0.1355118679729108,
+   "p": 1.043782764458375e-10
+  },
+  "fisher_launch_vs_comment_other_thread": {
+   "odds": 2.962582947638432,
+   "p": 3.910079761725512e-12
+  }
+ }
+}

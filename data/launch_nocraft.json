@@ -1,0 +1,392 @@
+{
+ "by_platform_year": {
+  "hn_2007": {
+   "docs": 6,
+   "launch": 0,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0
+  },
+  "hn_2008": {
+   "docs": 44,
+   "launch": 3,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2009": {
+   "docs": 22,
+   "launch": 0,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0
+  },
+  "hn_2010": {
+   "docs": 76,
+   "launch": 3,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2011": {
+   "docs": 106,
+   "launch": 4,
+   "nocraft_any": 1,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2012": {
+   "docs": 160,
+   "launch": 11,
+   "nocraft_any": 1,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2013": {
+   "docs": 140,
+   "launch": 11,
+   "nocraft_any": 1,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2014": {
+   "docs": 134,
+   "launch": 7,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2015": {
+   "docs": 154,
+   "launch": 5,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2016": {
+   "docs": 232,
+   "launch": 19,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2017": {
+   "docs": 436,
+   "launch": 41,
+   "nocraft_any": 1,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2018": {
+   "docs": 387,
+   "launch": 34,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2019": {
+   "docs": 399,
+   "launch": 30,
+   "nocraft_any": 1,
+   "launch_nocraft": 1,
+   "launch_nocraft_ai": 1,
+   "per_1000_docs": 2.506265664160401,
+   "per_100_launch": 3.3333333333333335
+  },
+  "hn_2020": {
+   "docs": 597,
+   "launch": 52,
+   "nocraft_any": 1,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2021": {
+   "docs": 581,
+   "launch": 41,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2022": {
+   "docs": 731,
+   "launch": 52,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2023": {
+   "docs": 716,
+   "launch": 110,
+   "nocraft_any": 1,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2024": {
+   "docs": 860,
+   "launch": 243,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "hn_2025": {
+   "docs": 1046,
+   "launch": 450,
+   "nocraft_any": 2,
+   "launch_nocraft": 1,
+   "launch_nocraft_ai": 1,
+   "per_1000_docs": 0.9560229445506692,
+   "per_100_launch": 0.2222222222222222
+  },
+  "hn_2026": {
+   "docs": 515,
+   "launch": 223,
+   "nocraft_any": 1,
+   "launch_nocraft": 1,
+   "launch_nocraft_ai": 1,
+   "per_1000_docs": 1.941747572815534,
+   "per_100_launch": 0.4484304932735426
+  },
+  "reddit_2015": {
+   "docs": 2,
+   "launch": 0,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0
+  },
+  "reddit_2016": {
+   "docs": 8,
+   "launch": 1,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "reddit_2017": {
+   "docs": 14,
+   "launch": 0,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0
+  },
+  "reddit_2018": {
+   "docs": 17,
+   "launch": 0,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0
+  },
+  "reddit_2019": {
+   "docs": 83,
+   "launch": 6,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "reddit_2020": {
+   "docs": 140,
+   "launch": 12,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "reddit_2021": {
+   "docs": 1138,
+   "launch": 94,
+   "nocraft_any": 1,
+   "launch_nocraft": 1,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.8787346221441125,
+   "per_100_launch": 1.0638297872340425
+  },
+  "reddit_2022": {
+   "docs": 1912,
+   "launch": 210,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  },
+  "reddit_2023": {
+   "docs": 6044,
+   "launch": 610,
+   "nocraft_any": 12,
+   "launch_nocraft": 3,
+   "launch_nocraft_ai": 2,
+   "per_1000_docs": 0.49636002647253474,
+   "per_100_launch": 0.49180327868852464
+  },
+  "reddit_2024": {
+   "docs": 31110,
+   "launch": 3090,
+   "nocraft_any": 24,
+   "launch_nocraft": 12,
+   "launch_nocraft_ai": 7,
+   "per_1000_docs": 0.3857280617164899,
+   "per_100_launch": 0.3883495145631068
+  },
+  "reddit_2025": {
+   "docs": 151,
+   "launch": 19,
+   "nocraft_any": 0,
+   "launch_nocraft": 0,
+   "launch_nocraft_ai": 0,
+   "per_1000_docs": 0.0,
+   "per_100_launch": 0.0
+  }
+ },
+ "examples": {
+  "hn_2019": [
+   [
+    "21438702",
+    true,
+    "I am not a programmer but I use product solution tools to create something that is functional and marketable."
+   ]
+  ],
+  "hn_2025": [
+   [
+    "45798328",
+    true,
+    "I'm not a programmer by trade."
+   ]
+  ],
+  "hn_2026": [
+   [
+    "47129956",
+    true,
+    "Happy to talk about the tech, the architecture, or the \"I didn't know how to code 6 months ago\" journey."
+   ]
+  ],
+  "reddit_2021": [
+   [
+    "reddit_hchll6w",
+    false,
+    "[text removed]"
+   ]
+  ],
+  "reddit_2023": [
+   [
+    "reddit_12bro2e",
+    false,
+    "[text removed]"
+   ],
+   [
+    "reddit_16yy7qg",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_18kxqxh",
+    true,
+    "[text removed]"
+   ]
+  ],
+  "reddit_2024": [
+   [
+    "reddit_ki4nlza",
+    false,
+    "[text removed]"
+   ],
+   [
+    "reddit_1cntooi",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_1dszlag",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_1ffjf3a",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_1fg3z8f",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_m1m4v9u",
+    false,
+    "[text removed]"
+   ],
+   [
+    "reddit_1hg17q9",
+    false,
+    "[text removed]"
+   ],
+   [
+    "reddit_1hgmd59",
+    false,
+    "[text removed]"
+   ],
+   [
+    "reddit_1hi0fnm",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_1hmydhn",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_m3yxpcy",
+    true,
+    "[text removed]"
+   ],
+   [
+    "reddit_1hphm3j",
+    false,
+    "[text removed]"
+   ]
+  ]
+ }
+}

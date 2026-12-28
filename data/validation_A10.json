@@ -1,0 +1,185 @@
+{
+  "overall": {
+    "n": 100,
+    "yes": 71,
+    "no": 20,
+    "unclear": 9,
+    "precision": 0.7802197802197802,
+    "ci95": [
+      0.6811796847423677,
+      0.8602829853732747
+    ],
+    "precision_conservative": 0.71,
+    "ci95_conservative": [
+      0.6107340410925517,
+      0.7964258107492681
+    ]
+  },
+  "by_period": {
+    "POS": {
+      "n": 50,
+      "yes": 37,
+      "no": 6,
+      "unclear": 7,
+      "precision": 0.8604651162790697,
+      "ci95": [
+        0.7206751996858508,
+        0.9470234261331828
+      ],
+      "precision_conservative": 0.74,
+      "ci95_conservative": [
+        0.5965523212719342,
+        0.8536994156034454
+      ]
+    },
+    "PRE": {
+      "n": 50,
+      "yes": 34,
+      "no": 14,
+      "unclear": 2,
+      "precision": 0.7083333333333334,
+      "ci95": [
+        0.5593652200863091,
+        0.8304692013719713
+      ],
+      "precision_conservative": 0.68,
+      "ci95_conservative": [
+        0.5330061598852693,
+        0.8047958053371607
+      ]
+    }
+  },
+  "by_type": {
+    "comment": {
+      "n": 79,
+      "yes": 54,
+      "no": 18,
+      "unclear": 7,
+      "precision": 0.75,
+      "ci95": [
+        0.6339719278620991,
+        0.8446073426456249
+      ],
+      "precision_conservative": 0.6835443037974683,
+      "ci95_conservative": [
+        0.5691927294469133,
+        0.7836576893929444
+      ]
+    },
+    "story": {
+      "n": 21,
+      "yes": 17,
+      "no": 2,
+      "unclear": 2,
+      "precision": 0.8947368421052632,
+      "ci95": [
+        0.668623335543234,
+        0.9869878356282226
+      ],
+      "precision_conservative": 0.8095238095238095,
+      "ci95_conservative": [
+        0.5809339588164719,
+        0.9455364318215932
+      ]
+    }
+  },
+  "by_marker": {
+    "solo founder": {
+      "n": 48,
+      "yes": 39,
+      "no": 7,
+      "unclear": 2,
+      "precision": 0.8478260869565217,
+      "ci95": [
+        0.7113089959399508,
+        0.9365557018749532
+      ],
+      "precision_conservative": 0.8125,
+      "ci95_conservative": [
+        0.6737069760432866,
+        0.9105016181506272
+      ]
+    },
+    "indie hacker": {
+      "n": 27,
+      "yes": 12,
+      "no": 10,
+      "unclear": 5,
+      "precision": 0.5454545454545454,
+      "ci95": [
+        0.3221047545531717,
+        0.7561381340769835
+      ],
+      "precision_conservative": 0.4444444444444444,
+      "ci95_conservative": [
+        0.25479880663173776,
+        0.6467357696779945
+      ]
+    },
+    "solopreneur": {
+      "n": 17,
+      "yes": 15,
+      "no": 1,
+      "unclear": 1,
+      "precision": 0.9375,
+      "ci95": [
+        0.697679261565468,
+        0.9984188882772341
+      ],
+      "precision_conservative": 0.8823529411764706,
+      "ci95_conservative": [
+        0.6355908378987497,
+        0.9854206831596976
+      ]
+    },
+    "building in public": {
+      "n": 7,
+      "yes": 4,
+      "no": 2,
+      "unclear": 1,
+      "precision": 0.6666666666666666,
+      "ci95": [
+        0.22277809550351213,
+        0.9567281317072583
+      ],
+      "precision_conservative": 0.5714285714285714,
+      "ci95_conservative": [
+        0.184051567640083,
+        0.9010117215574921
+      ]
+    },
+    "solo saas": {
+      "n": 2,
+      "yes": 2,
+      "no": 0,
+      "unclear": 0,
+      "precision": 1.0,
+      "ci95": [
+        0.15811388300841897,
+        1.0
+      ],
+      "precision_conservative": 1.0,
+      "ci95_conservative": [
+        0.15811388300841897,
+        1.0
+      ]
+    },
+    "solo entrepreneur": {
+      "n": 1,
+      "yes": 1,
+      "no": 0,
+      "unclear": 0,
+      "precision": 1.0,
+      "ci95": [
+        0.025,
+        1.0
+      ],
+      "precision_conservative": 1.0,
+      "ci95_conservative": [
+        0.025,
+        1.0
+      ]
+    }
+  },
+  "pre_vs_pos_fisher_p": 0.1270954307979918
+}
